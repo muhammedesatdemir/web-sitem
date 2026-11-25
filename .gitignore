@@ -1,2 +1,24 @@
+# Kaynak içerik, CV ve ham görseller (yayına girmez)
 bilgilerim/
+
+# Eski sürüm ve taslak dokümanlar
 index.old.html
+portfolyo_analiz_ve_yol_haritasi.md
+
+# Geçici görsel işleme / yardımcı betikler
+*.py
+*.pyc
+__pycache__/
+scratch/
+tmp/
+
+# Araçlar, editör ve sistem dosyaları
+node_modules/
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.swp

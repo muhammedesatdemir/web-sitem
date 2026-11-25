@@ -1,215 +1,105 @@
 # Muhammed Esat Demir — Kişisel Portfolyo
 
-[muhammedesatdemir.com](https://muhammedesatdemir.com)
+**Canlı site:** [muhammedesatdemir.com](https://muhammedesatdemir.com)
 
-Tek sayfalık, tamamen bağımsız ve yapıtaşı (vanilla) teknolojilerle yazılmış kişisel portfolyo sitesi. Üç farklı ekosistemde (kamu, kurumsal, start-up) geliştirilmiş projeleri, deneyimleri ve AI entegrasyonlu ürünleri tek bir anlatıda sunar.
-
----
-
-## Öne Çıkan Özellikler
-
-- **Tam iki dilli (TR / EN i18n):** Runtime'da `data-i18n` / `data-i18n-html` attribute'ları üzerinden çalışan, minimal sözlük tabanlı sistem. Dil tercihi `localStorage` içinde saklanır.
-- **Açık / koyu tema:** Kullanıcı tercihi `localStorage` ile kalıcılaştırılır. Varsayılan: Dark.
-- **Hero parçacık efekti:** `<canvas>` üzerinde çalışan, DPR-aware, sayfa görünmez olduğunda (`visibilitychange` + `IntersectionObserver`) duraklayan hafif bir animasyon motoru. `prefers-reduced-motion` desteği mevcut.
-- **Scroll-reveal ve aktif nav takibi:** `IntersectionObserver` tabanlı, harici JS bağımlılığı yok.
-- **Sticky nav, mobil hamburger menü, back-to-top:** Tümü optimize edilmiş `main.js` içinde.
-- **Faz tabanlı proje anlatısı:** Faz 01 (Ürün), Faz 02 (Kurumsal Mimari), Faz 03 (AI & Veri).
-- **Collapsible bölümler:** Native `<details>` etiketi ile JS gerektirmeyen genişletme.
-- **SEO-ready:** `og:*`, `twitter:card` ve anlamsal `meta description` etiketleri dahil.
+Üç ekosistemde (kamu, kurumsal, start-up) geliştirilmiş ürünleri, deneyimi, patent ve IEEE yayınını tek sayfada sunan; build adımı, framework veya paket bağımlılığı olmayan statik bir portfolyo sitesidir. Mimari: **Zero-Build Vanilla HTML / CSS / JS**.
 
 ---
 
-## Teknoloji Yığını
+## Öne Çıkanlar
+
+- **Bento proje vitrini (13 proje):** Üç amiral gemisi (DerbyGoal, StartMetrics, Vardiya Planı) tam genişlikli vitrin kartıdır; diğer 10 proje 2'li ızgarada listelenir. Kategori filtreleri (Canlı · Mobil · .NET & Kurumsal · AI & Otomasyon) vardır. Filtre sonrası tek kalan son kart otomatik ortalanır.
+- **Case Study çekmecesi:** Native `<dialog>` ile açılır, `?project=<slug>` ile URL durumunu korur, geri tuşunu destekler. İçinde sistem mimarisi akışı, çözülen mühendislik problemi, bağlantılar ve görsel karuseli bulunur.
+- **Lightbox:** Karusel görselleri fare ile veya klavyeyle (`Tab` → `Enter` / `Space`) büyütülür; `Esc` ile kapanır. Tek görselli projelerde oklar, görselsiz projelerde galeri gizlenir.
+- **Tam iki dilli (TR / EN):** `data-i18n`, `data-i18n-html`, `data-i18n-aria`, `data-i18n-alt` ve `data-i18n-title` ile çalışan, sözlük tabanlı çalışma zamanı i18n. Tercih `localStorage` içinde saklanır.
+- **Açık / koyu tema**, `prefers-reduced-motion` desteği, skip-link, semantik landmark yapısı.
+- **SEO:** Canonical, Open Graph / Twitter kartları, favicon seti ve `Person` JSON-LD (patent ve IEEE Xplore tanımlayıcılarıyla).
+- **Gizlilik odaklı görseller:** Müşteri verisi içeren ekran görüntüleri (WhatsApp CRM) yalnızca ilgili alanlar kutuyla maskelenerek yayınlanır; konuşma akışı okunur kalır.
+
+## Teknoloji
 
 | Alan | Kullanılanlar |
 | :--- | :--- |
-| **Markup** | HTML5 (Semantic) |
-| **Stil** | Pure CSS3 (Custom properties, `clamp()`, Responsive Grid) |
-| **Betik** | Vanilla JavaScript (ES2020, tek IIFE, ~460 satır) |
-| **Fontlar** | Inter + JetBrains Mono (Google Fonts) |
-| **İkonlar** | Font Awesome 6.5 (CDN) |
-| **Hosting** | GitHub Pages (Custom domain: `muhammedesatdemir.com`) |
+| Markup | Semantic HTML5 |
+| Stil | Saf CSS3 (custom properties, `clamp()`, CSS Grid) |
+| Betik | Vanilla JavaScript (ES2020, tek IIFE) |
+| Görseller | WebP |
+| Fontlar | Inter + JetBrains Mono (Google Fonts) |
+| İkonlar | Font Awesome 6.5 (CDN, SRI korumalı) |
+| Hosting | GitHub Pages — `CNAME`: `muhammedesatdemir.com` |
 
-Build step, bundler veya framework **yoktur**. Paket çıkarma adımı gerektirmez; `index.html` doğrudan tarayıcı üzerinden açılabilir.
-
----
-
-## Proje Yapısı
+## Dizin Yapısı
 
 ```text
 .
-├── index.html          # Ana sayfa — tüm bölümler burada
-├── index.old.html      # Eski Bootstrap 3 tabanlı sürüm (arşiv)
-├── CNAME               # GitHub Pages için custom domain
-├── README.md           # Proje dokümantasyonu
-├── assets/
-│   ├── css-new/
-│   │   └── style.css   # Mevcut sürümün stilleri
-│   ├── js-new/
-│   │   └── main.js     # i18n, theme, particles, observers
-│   ├── css/, js/       # Eski sürümün asset'leri (arşiv)
-│   ├── images/         # Proje görselleri
-│   ├── logo/           # Favicon & logo
-│   ├── fonts/          # Lokal font yedekleri
-│   └── download/       # CV ve indirilebilir dosyalar
-└── bilgilerim/         # İçerik kaynak dosyaları (CV, GitHub dump)
+├── index.html                 # Tüm bölümler, JSON-LD ve <dialog> şablonları
+├── CNAME                      # GitHub Pages custom domain
+├── README.md
+├── .github/workflows/pages.yml  # main'e push → GitHub Pages dağıtımı
+└── assets/
+    ├── css-new/style.css      # Tema token'ları, bento ızgara, çekmece, responsive kurallar
+    ├── js-new/main.js         # I18N sözlüğü, projectCases, filtreler, dialog, lightbox, tema
+    └── images/
+        ├── projects/          # WebP proje ekran görüntüleri
+        └── og-image.webp, favicon.svg, favicon-32x32.png, apple-touch-icon.png
 ```
 
-## İçerik Bölümleri
+`bilgilerim/` (CV, ham görseller, notlar) ve taslak dosyalar `.gitignore` ile yayın dışı tutulur.
 
-### Hero
+## Proje Envanteri
 
-İsim, unvan, müsaitlik durumu ve hızlı CTA'lar.
+| Proje | Tür | Bağlantılar |
+| :--- | :--- | :--- |
+| DerbyGoal *(vitrin)* | Canlı · Web + Mobil | derbygoal.com · Google Play |
+| StartMetrics *(vitrin)* | Canlı · ML + GPT-4o | start-metrics.vercel.app · GitHub |
+| Vardiya Planı *(vitrin)* | Canlı · React Native / Expo | Google Play · Web önizleme |
+| Kura — Afinitem | Ticari ürün (özel repo) | — |
+| Orbacle | Mobil, yakında yayında | — |
+| Nasavior | NASA Space Apps 2026 | Canlı uygulama · NASA Space Apps · GitHub |
+| Patent & IEEE — Türkçe Otel Yorumları Duygu Analizi & XAI | Ar-Ge | Patent Başvuru No: **2026/001506** · IEEE Xplore **11727897** · GitHub |
+| Otonom WhatsApp CRM & Satış Asistanı | Ticari ürün (kapalı kaynak) | — |
+| YouTube İçerik Fabrikası | Ticari ürün (özel repo) | — |
+| Script-to-Sub | Ar-Ge | GitHub |
+| YouTube Kanal Yönetimi API & Operasyon Platformu | Kurumsal (NDA) | — |
+| Sosyal Yardım Takip Sistemi | Kamu kurumu, iç kullanım | — |
+| Belgem — Client-Side WYSIWYG Editör | Kamu kurumu, iç kullanım | — |
 
-### Hakkımda
+Ayrıca "Diğer Çalışmalar" altında Full-Stack uygulamalar ve kurumsal araç geliştirme çalışmaları listelenir.
 
-Üç ekosistem anlatısı, teknoloji vurgusu ve müsaitlik durumu.
+## Yeni Proje Ekleme
 
-### Deneyim
+1. Görselleri WebP olarak `assets/images/projects/` altına ekleyin (`<slug>-01.webp`, …).
+2. `index.html` içindeki `#projectGrid`'e bir `.bento-card` ekleyin (`data-project-open="<slug>"` ve `data-categories`).
+3. `main.js` içindeki `projectCases` nesnesine aynı slug ile `images`, `links`, `flow` ve `copy.tr / copy.en` ekleyin.
+4. Kartta kullanılan her `data-i18n*` anahtarını `I18N.tr` ve `I18N.en` içine ekleyin.
 
-Timeline formatında stajlar ve ekip üyelikleri.
+## i18n Kuralları
 
-### Yetenekler
-
-6 kategoriye ayrılmış chip listesi:
-
-* Diller
-* Frontend & Mobil
-* Backend
-* Veritabanı
-* AI & Veri
-* Mimari & DevOps
-
-### Projeler
-
-11 öne çıkan proje (3 faz) + collapsible **"Kurumsal Araç Geliştirme"** alt bölümü.
-
-### Eğitim & Sertifikalar
-
-Üniversite, bursiyerlik programları ve kategorilere ayrılmış 15+ sertifika.
-
-### Referanslar
-
-3 mentor kartı:
-
-* Dr. Buğra Ayan
-* Dr. İlkay Yelmen
-* Oğuzhan Nari
-
-### İletişim
-
-E-posta, LinkedIn ve GitHub kartları.
-
----
+- TR ve EN sözlükleri **aynı anahtar kümesine** sahip olmalıdır.
+- `index.html` içindeki bir çeviri metnini değiştirirken `main.js` içindeki TR + EN anahtarlarını da güncelleyin; aksi halde JS değeri HTML içeriğinin üzerine yazar.
+- Görsel `alt`, `aria-label` ve `title` değerleri için sırasıyla `data-i18n-alt`, `data-i18n-aria`, `data-i18n-title` kullanın.
 
 ## Yerel Geliştirme
 
-Site statik mimaride olduğundan basit bir HTTP sunucusu yeterlidir:
-
-### Python ile çalıştırmak için
-
 ```bash
 python -m http.server 8000
-```
-
-### Node.js ile çalıştırmak için
-
-```bash
+# veya
 npx serve .
 ```
 
-Ardından tarayıcıda http://localhost:8000 adresini açabilirsiniz.
+Ardından `http://localhost:8000` adresini açın. (`index.html` doğrudan tarayıcıda da açılabilir; `?project=` bağlantıları için yerel sunucu önerilir.)
 
----
+## Yayın
 
-## i18n — Çeviri Nasıl Çalışır?
+`main` branch'ine yapılan her push, `.github/workflows/pages.yml` ile GitHub Pages'e dağıtılır. Yayın öncesi kontrol listesi:
 
-`assets/js-new/main.js` içindeki `I18N` sözlüğü TR ve EN anahtarlarını tutar.
-
-Sayfa yüklendiğinde ve dil butonuna tıklandığında `applyI18n(lang)` çalışır.
-
-### `data-i18n`
-
-```html
-data-i18n="key"
-```
-
-Elementin `textContent` değeri ilgili çeviri anahtarıyla güncellenir.
-
-### `data-i18n-html`
-
-```html
-data-i18n-html="key"
-```
-
-Elementin `innerHTML` değeri güncellenir. HTML etiketleri dahil olmak üzere biçimlendirilmiş içerik desteklenir.
-
-> **Önemli:** `index.html` içindeki bir i18n metnini değiştirirken `main.js` içindeki ilgili TR + EN anahtarlarını da güncellemek gerekir. Aksi halde sayfa yüklendiğinde JavaScript sözlüğündeki eski değer HTML içeriğinin üzerine yazılır.
-
----
-
-## Tasarım Kararları
-
-### Framework'süz Tercih
-
-Bundle boyutunu (~20 KB CSS + ~15 KB JS) minimumda tutarak tüm tarayıcılarda hızlı açılış sağlar.
-
-### Dark-First Palet
-
-Modern bir geliştirici portfolyosu görsel dili sunar. Açık tema alternatif olarak mevcuttur.
-
-### Accessibility
-
-Aşağıdaki erişilebilirlik özellikleri kullanılmıştır:
-
-* `prefers-reduced-motion` desteği
-* `aria-*` nitelikleri
-* Skip-link
-* Semantik landmark yapıları
-
-### Performance
-
-Performans için:
-
-* Lazy animation
-* Canvas yalnızca hero görünürken çalışır
-* `requestAnimationFrame` tabanlı render
-* Passive scroll listener'lar
-* `IntersectionObserver` tabanlı görünürlük takibi
-
-kullanılmıştır.
-
----
-
-## Deploy
-
-`main` branch'i otomatik olarak GitHub Pages tarafından servis edilir.
-
-`CNAME` dosyası:
-
-```text
-muhammedesatdemir.com
-```
-
-alan adını GitHub Pages reposuna bağlar.
-
----
-
-## Kaynaklar
-
-* [Font Awesome 6](https://fontawesome.com/) — İkon kütüphanesi (CDN)
-* [Google Fonts](https://fonts.google.com/) — Inter ve JetBrains Mono font aileleri
-
-### Eski Sürüm
-
-Eski sürüm (`index.old.html` + `assets/css/`, `assets/js/`) Browny adlı Bootstrap 3 tabanlı şablona dayanıyordu (ThemeSINE).
-
-Yeni sürüm ise sıfırdan, bağımsız ve framework'süz bir mimariyle yazılmıştır.
-
----
+- [ ] TR / EN sözlük anahtarları eşleşiyor
+- [ ] Tüm görsel yolları geçerli
+- [ ] Müşteri verisi içeren görseller maskelenmiş
+- [ ] `git status` içinde `bilgilerim/` veya taslak dosya yok
 
 ## İletişim
 
-* **E-posta:** [demirmuhammedesat@gmail.com](mailto:demirmuhammedesat@gmail.com)
-* **LinkedIn:** muhammed-esat-demir
-* **GitHub:** @muhammedesatdemir
+- **E-posta:** [demirmuhammedesat@gmail.com](mailto:demirmuhammedesat@gmail.com)
+- **LinkedIn:** [muhammed-esat-demir](https://www.linkedin.com/in/muhammed-esat-demir)
+- **GitHub:** [@muhammedesatdemir](https://github.com/muhammedesatdemir)

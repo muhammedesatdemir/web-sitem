@@ -6,11 +6,58 @@
   <meta name="description" content="Muhammed Esat Demir — Yazılım Mühendisi · Ürün & AI Entegrasyonu. Clean Architecture, React / React Native, FastAPI, .NET 8 ve çoklu-model fallback'li AI pipeline'larıyla üretime çıkan sistemler." />
   <meta name="author" content="Muhammed Esat Demir" />
   <meta name="theme-color" content="#0B0D12" />
+  <link rel="canonical" href="https://muhammedesatdemir.com/" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
 
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://muhammedesatdemir.com/" />
   <meta property="og:title" content="Muhammed Esat Demir — Yazılım Mühendisi" />
   <meta property="og:description" content="Üç ekosistemde (kamu · kurumsal · start-up) üretime çıkan ürünler geliştiren yazılım mühendisi · Ürün & AI Entegrasyonu." />
+  <meta property="og:image" content="https://muhammedesatdemir.com/assets/images/og-image.webp" />
+  <meta property="og:image:alt" content="Muhammed Esat Demir — Yazılım Mühendisi portfolyosu" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:locale:alternate" content="en_US" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://muhammedesatdemir.com/assets/images/og-image.webp" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muhammed Esat Demir",
+    "url": "https://muhammedesatdemir.com/",
+    "jobTitle": "Software Engineer",
+    "description": "Software Engineer working across product engineering, enterprise systems, AI and automation.",
+    "email": "demirmuhammedesat@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/muhammed-esat-demir",
+      "https://github.com/muhammedesatdemir",
+      "https://ieeexplore.ieee.org/document/11727897"
+    ],
+    "identifier": [
+      {
+        "@type": "PropertyValue",
+        "propertyID": "Turkish Patent Application",
+        "value": "2026/001506"
+      },
+      {
+        "@type": "PropertyValue",
+        "propertyID": "IEEE Xplore",
+        "value": "11727897"
+      }
+    ],
+    "knowsAbout": [
+      "Software Engineering",
+      "Enterprise Architecture",
+      "Artificial Intelligence",
+      "Agentic AI",
+      "Cloudflare R2",
+      "Full-stack Development"
+    ]
+  }
+  </script>
 
   <title>Muhammed Esat Demir — Yazılım Mühendisi</title>
 
@@ -28,7 +75,7 @@
 
   <nav class="nav" id="nav">
     <div class="container nav__inner">
-      <a href="#hero" class="nav__brand" aria-label="Ana sayfa">
+      <a href="#hero" class="nav__brand" aria-label="Ana sayfa" data-i18n-aria="a11y.home">
         <span class="nav__brand-mark">MD</span>
         <span class="nav__brand-text">Muhammed Esat Demir</span>
       </a>
@@ -44,14 +91,14 @@
       </ul>
 
       <div class="nav__actions">
-        <div class="lang-switch" role="group" aria-label="Dil seçici">
+        <div class="lang-switch" role="group" aria-label="Dil seçici" data-i18n-aria="a11y.lang">
           <button class="lang-switch__btn is-active" data-lang="tr" aria-pressed="true">TR</button>
           <button class="lang-switch__btn" data-lang="en" aria-pressed="false">EN</button>
         </div>
-        <button class="theme-toggle" id="themeToggle" aria-label="Tema değiştir" title="Tema değiştir">
+        <button class="theme-toggle" id="themeToggle" aria-label="Tema değiştir" title="Tema değiştir" data-i18n-aria="a11y.theme" data-i18n-title="a11y.theme">
           <i class="fa-solid fa-moon" aria-hidden="true"></i>
         </button>
-        <button class="nav__burger" id="navBurger" aria-label="Menüyü aç/kapat" aria-expanded="false">
+        <button class="nav__burger" id="navBurger" aria-label="Menüyü aç/kapat" data-i18n-aria="a11y.menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -70,7 +117,7 @@
       <div class="container hero__inner">
         <div class="hero__badge">
           <span class="status-dot"></span>
-          <span data-i18n="hero.badge">Junior Yazılım Mühendisi · Tam zamanlı rollere açık</span>
+          <span data-i18n="hero.badge">Yazılım Mühendisi · Tam Zamanlı Rollere Açık</span>
         </div>
 
         <h1 class="hero__title">
@@ -103,7 +150,7 @@
         </ul>
       </div>
 
-      <a href="#hakkimda" class="hero__scroll" aria-label="Aşağı kaydır">
+      <a href="#hakkimda" class="hero__scroll" aria-label="Aşağı kaydır" data-i18n-aria="a11y.scroll">
         <span></span>
       </a>
     </section>
@@ -131,7 +178,7 @@
             </p>
             <p data-i18n-html="about.availability">
               <strong>Mevcut durum:</strong> Yazılım Mühendisliği lisansımı Haziran 2026'da tamamladım;
-              junior seviyede <strong>tam zamanlı</strong> rollere açığım.
+              <strong>tam zamanlı</strong> rollere açığım.
             </p>
           </div>
 
@@ -145,12 +192,12 @@
               <span class="stat__label" data-i18n-html="about.stat.intern">Farklı Ekosistem<br><em class="stat__sub">Kamu · Kurumsal · Start-up</em></span>
             </li>
             <li class="stat">
-              <span class="stat__value">3</span>
-              <span class="stat__label" data-i18n="about.stat.shipped">Üretime Çıkan Sistem</span>
+              <span class="stat__value">7+</span>
+              <span class="stat__label" data-i18n="about.stat.shipped">Canlı &amp; Kurumsal Sistem</span>
             </li>
             <li class="stat">
-              <span class="stat__value">15+</span>
-              <span class="stat__label" data-i18n="about.stat.certs">Sertifika & Program</span>
+              <span class="stat__value">1</span>
+              <span class="stat__label" data-i18n-html="about.stat.certs">Patent &amp; IEEE Yayını<br><em class="stat__sub">Patent No: 2026/001506 · <a href="https://ieeexplore.ieee.org/document/11727897" target="_blank" rel="noopener">IEEE Xplore: 11727897</a></em></span>
             </li>
           </ul>
         </div>
@@ -170,10 +217,10 @@
             <div class="timeline__dot"></div>
             <div class="timeline__card">
               <div class="timeline__meta">
-                <span class="timeline__date"><span data-i18n="date.jun2026now">Mart 2026 — Ekim 2026</span></span>
+                <span class="timeline__date"><span data-i18n="date.jun2026now">Haziran 2026 — Ekim 2026</span></span>
                 <span class="timeline__loc" data-i18n="exp.merzigo.dev.loc">İstanbul · Uzaktan · Tam Zamanlı</span>
               </div>
-              <h3 class="timeline__role" data-i18n="exp.role.dev">Yazılım Geliştirici</h3>
+              <h3 class="timeline__role" data-i18n="exp.role.dev">Yazılım Mühendisi</h3>
               <p class="timeline__company" data-i18n="exp.merzigo.dev.company">Merzigo</p>
               <p class="timeline__desc" data-i18n-html="exp.merzigo.dev.desc">
                 Helpdesk ve kurumsal operasyon platformlarında state-machine tabanlı onay akışları, denetim izi
@@ -181,7 +228,9 @@
                 TypeScript ve modern frontend pratikleriyle React Query, Redux, React Hook Form, i18n, Ant Design
                 ve Tailwind CSS kullanarak yeniden kullanılabilir arayüzler ürettim; legacy JS/JSX ekranlarını TSX'e
                 taşıdım, güvenli dosya yükleme akışlarını kurguladım ve URL tabanlı filtreleme, arama ve sayfalama
-                yapılarıyla kullanıcı deneyimini güçlendirdim.
+                yapılarıyla kullanıcı deneyimini güçlendirdim. Cloudflare R2 ve S3 presigned URL'leriyle büyük
+                dosyalarda bant genişliği maliyetini azalttım; Claude Code, MCP ve Agentic AI iş akışlarını
+                geliştirme süreçlerine entegre ettim.
               </p>
               <div class="chips">
                 <span class="chip">React</span>
@@ -200,12 +249,14 @@
             <div class="timeline__dot"></div>
             <div class="timeline__card">
               <div class="timeline__meta">
-                <span class="timeline__date"><span data-i18n="date.mar2026now">Ocak 2026 — Mart 2026</span></span>
+                <span class="timeline__date"><span data-i18n="date.mar2026now">Mart 2026 — Haziran 2026</span></span>
                 <span class="timeline__loc" data-i18n="exp.merzigo.loc">İstanbul · Uzaktan · Yarı Zamanlı</span>
               </div>
               <h3 class="timeline__role" data-i18n="exp.role.intern">Yazılım Stajyeri</h3>
               <p class="timeline__company" data-i18n="exp.merzigo.company">Merzigo</p>
               <p class="timeline__desc" data-i18n-html="exp.merzigo.intern.desc">
+                Staj döneminin ilk haftalarından itibaren üretim seviyesinde sorumluluk alarak tam zamanlı
+                geliştirici görevlerini üstlendim ve Haziran ayında kadroya geçiş yaptım.
                 .NET 8, C# ve PostgreSQL ile Clean Architecture ve CQRS prensiplerine uygun intranet servislerinin
                 backend omurgasını geliştirdim. Ocelot API Gateway üzerinde çoklu ortam yönlendirmelerini,
                 SuccessFactors API entegrasyonundaki asenkron veri akışlarını, EF Core 8 migration süreçlerini ve
@@ -462,6 +513,14 @@
           </p>
         </header>
 
+        <div class="project-filters" role="group" aria-label="Proje filtreleri" data-i18n-aria="filters.label">
+          <button type="button" class="project-filter is-active" data-filter="all" aria-pressed="true" data-i18n="filter.all">Tümü</button>
+          <button type="button" class="project-filter" data-filter="live" aria-pressed="false" data-i18n="filter.live">Canlı Ürünler</button>
+          <button type="button" class="project-filter" data-filter="mobile" aria-pressed="false" data-i18n="filter.mobile">Mobil</button>
+          <button type="button" class="project-filter" data-filter="enterprise" aria-pressed="false" data-i18n="filter.enterprise">.NET &amp; Kurumsal</button>
+          <button type="button" class="project-filter" data-filter="ai" aria-pressed="false" data-i18n="filter.ai">AI &amp; Otomasyon</button>
+        </div>
+
         <aside class="proj-disclaimer" role="note">
           <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
           <p data-i18n-html="proj.disclaimer">
@@ -472,415 +531,213 @@
           </p>
         </aside>
 
-        <div class="projects">
-
-          <article class="project project--featured">
-            <header class="project__head">
-              <div class="project__titles">
-                <span class="project__phase" data-i18n="proj.phase.live">Faz 01 · Canlıda</span>
-                <h3 class="project__name">DerbyGoal</h3>
-                <p class="project__subtitle" data-i18n="proj.derby.subtitle">8.912 futbolculuk veri üzerinde 10 oyun modlu futbol kart &amp; tahmin oyunu · Web · derbygoal.com</p>
+        <div class="bento-grid" id="projectGrid">
+          <article class="bento-card bento-card--showcase bento-card--derby" data-categories="live mobile">
+            <button type="button" class="bento-card__open bento-card__showcase-copy" data-project-open="derbygoal" aria-label="DerbyGoal mimarisini incele" data-i18n-aria="bento.aria.derbygoal">
+              <span class="bento-card__eyebrow" data-i18n="bento.live">Canlı Ürün · Web + Mobil</span>
+              <span class="bento-card__title">DerbyGoal</span>
+              <span class="bento-card__summary" data-i18n="bento.derby.summary">8.912 futbolcu ve 6.240 kulüpten oluşan doğrulanmış veri setiyle 10 oyun modu. Ably hibrit push ve Neon Postgres üzerinde sunucu-otoriteli, hileye dayanıklı multiplayer; seedable PRNG ile deterministik oyun motoru.</span>
+              <span class="metric-row"><span class="metric"><strong>8,912</strong><small data-i18n="bento.derby.metric1">oyuncu</small></span><span class="metric"><strong>10</strong><small data-i18n="bento.derby.metric2">oyun modu</small></span><span class="metric"><strong>9</strong><small data-i18n="bento.derby.metric3">online mod</small></span></span>
+              <span class="bento-card__tags"><span data-i18n="bento.derby.tag1">Ably Hibrit Push</span><span data-i18n="bento.derby.tag2">Seedable PRNG Motor</span></span>
+            </button>
+            <button type="button" class="bento-card__showcase-visual" data-project-open="derbygoal" aria-label="DerbyGoal görselini aç" data-i18n-aria="bento.aria.derbygoal.visual">
+              <span class="device-frame device-frame--phone"><img src="assets/images/projects/derbygoal-01.webp" alt="DerbyGoal mobil oyun ekranı" data-i18n-alt="bento.alt.derbygoal" loading="lazy" decoding="async" /></span>
+            </button>
+            <div class="bento-card__actions">
+              <button type="button" class="bento-card__action" data-project-open="derbygoal"><span data-i18n="bento.open">Mimarisi İncele</span><span aria-hidden="true">↗</span></button>
+              <div class="bento-card__links">
+                <a href="https://derbygoal.com" target="_blank" rel="noopener" data-i18n="bento.web">Web'i Aç</a>
+                <a href="https://play.google.com/store/apps/details?id=com.derbygoal.app" target="_blank" rel="noopener" data-i18n="bento.play">Google Play</a>
               </div>
-              <a class="badge badge--live" href="https://derbygoal.com" target="_blank" rel="noopener" title="derbygoal.com">
-                <span class="badge__pulse"></span>
-                <span data-i18n="proj.derby.badge">Canlı · Online Multiplayer</span>
-              </a>
-            </header>
-            <p class="project__desc" data-i18n-html="proj.derby.desc">
-              8.912 futbolcu ve 6.240 kulüplük veri seti üzerinde <strong>10 oyun modu</strong> sunan; hot-seat,
-              bota karşı <strong>ve gerçek zamanlı online</strong> oynanabilen bir dijital futbol oyunu. Dokuz mod
-              <strong>sunucu-otoriteli</strong> online çalışır (doğru cevap reveal'a kadar client'a sızmaz = hile
-              koruması); Neon Postgres + Ably hibrit push üzerine kurulu mod-agnostik bir multiplayer altyapısına
-              sahiptir.
-            </p>
-            <ul class="project__highlights">
-              <li data-i18n="proj.derby.h1">Next.js 14 App Router · TypeScript · saf TS event-sourced oyun motoru (seedable PRNG)</li>
-              <li data-i18n="proj.derby.h2">Sunucu-otoriteli online: atomik matchmaking, optimistic-lock (version), versiyon-tabanlı GET</li>
-              <li data-i18n="proj.derby.h3">Ably hibrit push + Neon Postgres + Better-Auth · arkadaşını davet et (özel maç linki)</li>
-              <li data-i18n="proj.derby.h4">Veri pipeline: Transfermarkt JSON API'den ~34K istekle çekilmiş, doğrulanmış veri seti</li>
-            </ul>
-            <div class="chips chips--mono">
-              <span class="chip">Next.js 14</span>
-              <span class="chip">TypeScript</span>
-              <span class="chip">Neon Postgres</span>
-              <span class="chip">Drizzle ORM</span>
-              <span class="chip">Ably</span>
-              <span class="chip">Better-Auth</span>
-              <span class="chip">Vercel</span>
             </div>
           </article>
 
-          <article class="project project--featured">
-            <header class="project__head">
-              <div class="project__titles">
-                <span class="project__phase" data-i18n="proj.phase.live">Faz 01 · Canlıda</span>
-                <h3 class="project__name">Vardiya Planı</h3>
-                <p class="project__subtitle" data-i18n="proj.vardiya.subtitle">Vardiyalı çalışanlar için local-first mobil uygulama · Google Play'de yayında</p>
+          <article class="bento-card bento-card--showcase bento-card--startmetrics" data-categories="live ai">
+            <button type="button" class="bento-card__open bento-card__showcase-copy" data-project-open="startmetrics" aria-label="StartMetrics mimarisini incele" data-i18n-aria="bento.aria.startmetrics">
+              <span class="bento-card__eyebrow" data-i18n="bento.live">Canlı Ürün · Web + Mobil</span>
+              <span class="bento-card__title">StartMetrics</span>
+              <span class="bento-card__summary" data-i18n="bento.startmetrics.summary">%40 kural tabanlı ve makine öğrenmesi: 50.000 girişim verisiyle eğitilmiş, veri sızıntısız Random Forest (0.9305 ROC-AUC). %60 GPT-4o hibrit karar motoru ve PDF sertifikasyonu.</span>
+              <span class="metric-row"><span class="metric"><strong>50K</strong><small data-i18n="bento.startmetrics.metric1">girişim verisi</small></span><span class="metric"><strong>0.9305</strong><small>ROC-AUC</small></span><span class="metric"><strong>GPT-4o</strong><small data-i18n="bento.startmetrics.metric3">hibrit motor</small></span></span>
+            </button>
+            <button type="button" class="bento-card__showcase-visual" data-project-open="startmetrics" aria-label="StartMetrics görselini aç" data-i18n-aria="bento.aria.startmetrics.visual">
+              <span class="browser-frame"><span class="browser-frame__bar"><i></i><i></i><i></i><b>start-metrics.vercel.app</b></span><img src="assets/images/projects/startmetrics-03.webp" alt="StartMetrics ürün ve analiz paneli" data-i18n-alt="bento.alt.startmetrics" loading="lazy" decoding="async" /></span>
+            </button>
+            <div class="bento-card__actions">
+              <button type="button" class="bento-card__action" data-project-open="startmetrics"><span data-i18n="bento.open">Mimarisi İncele</span><span aria-hidden="true">↗</span></button>
+              <div class="bento-card__links">
+                <a href="https://start-metrics.vercel.app/" target="_blank" rel="noopener" data-i18n="bento.liveLink">Canlı Ürünü Aç</a>
+                <a href="https://github.com/YZTABOOTCAMPGROUP123/StartMetrics" target="_blank" rel="noopener noreferrer" data-i18n="bento.repo">GitHub Repo</a>
               </div>
-              <a class="badge badge--live" href="https://play.google.com/store/apps/details?id=com.demrivo.vardiyaplani" target="_blank" rel="noopener" title="Google Play'de aç">
-                <span class="badge__pulse"></span>
-                <span data-i18n="proj.vardiya.badge">Google Play · Android</span>
-              </a>
-            </header>
-            <p class="project__desc" data-i18n-html="proj.vardiya.desc">
-              Google Play'de yayında olan, yerel-öncelikli (local-first) ve ağ bağımlılığı olmayan bir
-              React Native / Expo uygulaması. Döngüsel şablonlardan ay bazında vardiya üretimi, ay geçişlerinde
-              cycle süreklilik matematiği, aralık revize / kilitli gün koruması ve Vitest ile yazılmış birim
-              testler içeriyor.
-            </p>
-            <ul class="project__highlights">
-              <li data-i18n="proj.vardiya.h1">Zustand store · dosya repository'den senkron hidrasyon</li>
-              <li data-i18n="proj.vardiya.h2">Özel zamanlama motoru: döngü ofseti (cycle offset) matematiği, gece aşan vardiya kuralı</li>
-              <li data-i18n="proj.vardiya.h3">Açık / koyu tema, Türkçeye duyarlı dizge işleme ve CSV dışa aktarım</li>
-              <li data-i18n="proj.vardiya.h4">Vitest birim testleri ve arayüz tabanlı repository (File + Memory)</li>
-            </ul>
-            <div class="chips chips--mono">
-              <span class="chip">React Native</span>
-              <span class="chip">Expo</span>
-              <span class="chip">Zustand</span>
-              <span class="chip">TypeScript</span>
-              <span class="chip">Vitest</span>
             </div>
           </article>
 
-          <article class="project project--featured">
-            <header class="project__head">
-              <div class="project__titles">
-                <span class="project__phase" data-i18n="proj.phase.soon">Faz 01 · Yakında Canlıya</span>
-                <h3 class="project__name" data-i18n="proj.kura.name">Kura — Afinitem</h3>
-                <p class="project__subtitle" data-i18n="proj.kura.subtitle">Aile Hekimliği ek yerleştirme (kura) platformu · Web + Mobil</p>
+          <article class="bento-card bento-card--showcase bento-card--shift" data-categories="live mobile">
+            <button type="button" class="bento-card__open bento-card__showcase-copy" data-project-open="vardiya-plani" aria-label="Vardiya Planı mimarisini incele" data-i18n-aria="bento.aria.vardiya-plani">
+              <span class="bento-card__eyebrow" data-i18n="bento.live">Canlı Ürün · Web + Mobil</span>
+              <span class="bento-card__title" data-i18n="bento.shift.title">Vardiya Planı</span>
+              <span class="bento-card__summary" data-i18n="bento.shift.summary">Ağ bağlantısı olmadan çalışan, local-first vardiya planlayıcı.</span>
+              <span class="metric-row"><span class="metric"><strong>100%</strong><small data-i18n="bento.shift.metric1">offline-first</small></span><span class="metric"><strong>CSV</strong><small data-i18n="bento.shift.metric2">dışa aktarım</small></span><span class="metric"><strong>Vitest</strong><small data-i18n="bento.shift.metric3">testli</small></span></span>
+            </button>
+            <button type="button" class="bento-card__showcase-visual" data-project-open="vardiya-plani" aria-label="Vardiya Planı görselini aç" data-i18n-aria="bento.aria.vardiya-plani.visual">
+              <span class="device-frame device-frame--phone"><img src="assets/images/projects/vardiya-plani-01.webp" alt="Vardiya Planı mobil takvim ekranı" data-i18n-alt="bento.alt.vardiya-plani" loading="lazy" decoding="async" /></span>
+            </button>
+            <div class="bento-card__actions">
+              <button type="button" class="bento-card__action" data-project-open="vardiya-plani"><span data-i18n="bento.open">Mimarisi İncele</span><span aria-hidden="true">↗</span></button>
+              <div class="bento-card__links">
+                <a href="https://play.google.com/store/apps/details?id=com.demrivo.vardiyaplani" target="_blank" rel="noopener" data-i18n="bento.play">Google Play</a>
+                <a href="https://muhammedesatdemir.github.io/vardiya_plani/" target="_blank" rel="noopener noreferrer" data-i18n="bento.preview">Web Önizleme</a>
               </div>
-              <span class="badge badge--live" title="Hedef platformlar">
-                <span class="badge__pulse"></span>
-                <span data-i18n="proj.kura.badge">Web + iOS + Android</span>
-              </span>
-            </header>
-            <p class="project__desc" data-i18n-html="proj.kura.desc">
-              Resmi hekim listesi ve boş pozisyon listesini içeri alıp, hekimlerden sıralı tercihleri toplayan ve
-              <strong>cascading (zincirleme) atama</strong> mantığıyla dinamik bir yerleştirme simülasyonu
-              çalıştıran uçtan uca bir platform. FastAPI backend, web ve React Native mobil olmak üzere
-              üç uygulama paketinden oluşan tek bir monorepo.
-            </p>
-            <ul class="project__highlights">
-              <li data-i18n="proj.kura.h1">Monorepo: FastAPI backend · Web frontend · React Native mobil</li>
-              <li data-i18n="proj.kura.h2">Dinamik cascading yerleştirme algoritması</li>
-              <li data-i18n="proj.kura.h3">CSV + PDF admin içeri aktarımları, dönem yaşam döngüsü yönetimi</li>
-              <li data-i18n="proj.kura.h4">Async SQLAlchemy + httpx ile I/O-bound istekler için asenkron iş akışı</li>
-            </ul>
-            <div class="chips chips--mono">
-              <span class="chip">FastAPI</span>
-              <span class="chip">PostgreSQL</span>
-              <span class="chip">React Native</span>
-              <span class="chip">Monorepo</span>
-              <span class="chip">Async SQLAlchemy</span>
             </div>
           </article>
 
-          <article class="project project--featured">
-            <header class="project__head">
-              <div class="project__titles">
-                <span class="project__phase" data-i18n="proj.phase.soon">Faz 01 · Yakında Canlıya</span>
-                <h3 class="project__name">Orbacle</h3>
-                <p class="project__subtitle" data-i18n="proj.orbacle.subtitle">Minimalist mistik kehanet mobil uygulaması · iOS / Android</p>
-              </div>
-              <span class="badge badge--live" title="Hedef platformlar">
-                <span class="badge__pulse"></span>
-                <span data-i18n="proj.orbacle.badge">iOS + Android</span>
-              </span>
-            </header>
-            <p class="project__desc" data-i18n-html="proj.orbacle.desc">
-              Expo SDK 54 ve katı tipli (strict) TypeScript ile geliştirilmiş, tamamen çevrim-dışı
-              çalışan bir mobil ürün. Reanimated tabanlı animasyonlu kristal küre, tam i18n (TR/EN),
-              AsyncStorage geçmişi, erişilebilirlik öznitelikleri ve EAS derleme hattı ile mağazaya
-              çıkmaya hazır.
-            </p>
-            <ul class="project__highlights">
-              <li data-i18n="proj.orbacle.h1">Expo SDK 54 · React 19 · katı tipli (strict) TypeScript</li>
-              <li data-i18n="proj.orbacle.h2">Reanimated 4 ile katmanlı animasyonlu küre (idle nabız + açılış sekansı)</li>
-              <li data-i18n="proj.orbacle.h3">İki dilli, AsyncStorage üzerinde yerel geçmiş, tam erişilebilirlik</li>
-              <li data-i18n="proj.orbacle.h4">EAS derleme profilleri (geliştirme / ön izleme / canlı)</li>
-            </ul>
-            <div class="chips chips--mono">
-              <span class="chip">React Native</span>
-              <span class="chip">Expo</span>
-              <span class="chip">TypeScript</span>
-              <span class="chip">Reanimated</span>
-              <span class="chip">EAS</span>
+          <article class="bento-card bento-card--kura" data-categories="mobile enterprise">
+            <button type="button" class="bento-card__open" data-project-open="kura" aria-label="Kura mimarisini incele" data-i18n-aria="bento.aria.kura">
+              <span class="bento-card__eyebrow" data-i18n="bento.kura.eyebrow">Afinitem · Ürün</span>
+              <span class="bento-card__title">Kura — Afinitem</span>
+              <span class="bento-card__summary" data-i18n="bento.kura.summary">Aile hekimliği yerleştirmesi için cascading atama ve monorepo.</span>
+              <span class="metric-row"><span class="metric"><strong>3</strong><small data-i18n="bento.kura.metric1">uygulama paketi</small></span><span class="metric"><strong>1</strong><small data-i18n="bento.kura.metric2">monorepo</small></span><span class="metric"><strong>Async</strong><small data-i18n="bento.kura.metric3">FastAPI</small></span></span>
+              <span class="bento-card__media"><span class="device-frame device-frame--phone"><img src="assets/images/projects/kura-main.webp" alt="Kura temiz mobil atama ekranı" data-i18n-alt="bento.alt.kura" loading="lazy" decoding="async" /></span></span>
+            </button>
+            <div class="bento-card__actions">
+              <button type="button" class="bento-card__action" data-project-open="kura"><span data-i18n="bento.open">Mimarisi İncele</span><span aria-hidden="true">↗</span></button>
+              <span class="project-access-badge" data-i18n="bento.badge.kura">Ticari Ürün · Özel Repo</span>
             </div>
           </article>
 
-          <article class="project project--featured">
-            <header class="project__head">
-              <div class="project__titles">
-                <span class="project__phase" data-i18n="proj.phase.ent">Faz 02 · Kurumsal Mimari</span>
-                <h3 class="project__name" data-i18n="proj.ytapi.name">YouTube Kanal Yönetimi API</h3>
-                <p class="project__subtitle" data-i18n="proj.ytapi.subtitle">Merzigo · İçerik yönetimi için kurumsal REST API</p>
-              </div>
-              <span class="badge badge--enterprise">
-                <i class="fa-solid fa-building" aria-hidden="true"></i>
-                <span data-i18n="proj.ytapi.badge">Kurumsal / Merzigo</span>
-              </span>
-            </header>
-            <p class="project__desc" data-i18n-html="proj.ytapi.desc">
-              YouTube kanallarının veritabanında listelenmesi, filtrelenmesi, sıralanması ve Excel / CSV
-              import-export işlemlerini sağlayan RESTful API. <strong>Clean Architecture</strong> prensipleriyle
-              API · Application · Domain · Infrastructure katmanlı mimari; FluentValidation, CsvHelper,
-              ClosedXML ve Swagger entegrasyonları.
-            </p>
-            <ul class="project__highlights">
-              <li data-i18n="proj.ytapi.h1">DI · Repository pattern · xUnit birim testleri</li>
-              <li data-i18n="proj.ytapi.h2">Dosya ve klasör bazlı toplu CSV / Excel import, filtreli export</li>
-              <li data-i18n="proj.ytapi.h3">FluentValidation ile veri doğrulama; global hata middleware'i</li>
-              <li data-i18n="proj.ytapi.h4">12 endpoint, sayfalama + arama + filtreleme + sıralama</li>
-            </ul>
-            <div class="chips chips--mono">
-              <span class="chip">.NET 8</span>
-              <span class="chip">C# 12</span>
-              <span class="chip">PostgreSQL</span>
-              <span class="chip">EF Core 8</span>
-              <span class="chip">FluentValidation</span>
-              <span class="chip">xUnit</span>
-              <span class="chip">Swagger</span>
+          <article class="bento-card bento-card--orbacle" data-categories="mobile">
+            <button type="button" class="bento-card__open" data-project-open="orbacle" aria-label="Orbacle mimarisini incele" data-i18n-aria="bento.aria.orbacle">
+              <span class="bento-card__eyebrow" data-i18n="bento.orbacle.eyebrow">Mobil Ürün · iOS + Android</span>
+              <span class="bento-card__title">Orbacle</span>
+              <span class="bento-card__summary" data-i18n="bento.orbacle.summary">Expo SDK 54 ve katı tipli TypeScript ile geliştirilmiş, tamamen çevrim dışı çalışan mistik kehanet uygulaması. Reanimated ile katmanlı animasyonlu kristal küre, TR/EN arayüz ve yerel geçmiş.</span>
+              <span class="metric-row"><span class="metric"><strong>Expo 54</strong><small data-i18n="bento.m.sdk">SDK</small></span><span class="metric"><strong>TR/EN</strong><small data-i18n="bento.m.bilingual">iki dilli</small></span><span class="metric"><strong>100%</strong><small data-i18n="bento.m.offline">çevrim dışı</small></span></span>
+              <span class="bento-card__media"><span class="device-frame device-frame--phone"><img src="assets/images/projects/orbacle-01.webp" alt="Orbacle mobil kristal küre ekranı" data-i18n-alt="bento.alt.orbacle" loading="lazy" decoding="async" /></span></span>
+            </button>
+            <div class="bento-card__actions">
+              <button type="button" class="bento-card__action" data-project-open="orbacle"><span data-i18n="bento.open">Mimarisi İncele</span><span aria-hidden="true">↗</span></button>
+              <span class="project-access-badge" data-i18n="bento.badge.soon">Yakında Yayında · Mobil</span>
             </div>
           </article>
 
-          <article class="project project--featured">
-            <header class="project__head">
-              <div class="project__titles">
-                <span class="project__phase" data-i18n="proj.phase.ent">Faz 02 · Kurumsal Mimari</span>
-                <h3 class="project__name" data-i18n="proj.sosyalyardim.name">Sosyal Yardım Takip Sistemi</h3>
-                <p class="project__subtitle" data-i18n="proj.sosyalyardim.subtitle">T.C. İletişim Başkanlığı · Full-Stack başvuru yönetimi</p>
+          <article class="bento-card bento-card--nasavior" data-categories="live ai">
+            <button type="button" class="bento-card__open" data-project-open="nasavior" aria-label="Nasavior projesini incele" data-i18n-aria="bento.aria.nasavior">
+              <span class="bento-card__eyebrow">NASA Space Apps Challenge 2026 · Galactic Problem Solver</span>
+              <span class="bento-card__title">Nasavior</span>
+              <span class="bento-card__summary" data-i18n="bento.nasavior.summary">NASA Space Apps 2026 Galactic Problem Solver: 26 mikro-yerçekimi yanma deneyi, ISS/Ay/Mars yangın güvenliği atlası, Rank-BM25 kaynak atıflı arama ve 98 pytest doğrulama testi.</span>
+              <span class="metric-row"><span class="metric"><strong>26</strong><small data-i18n="bento.nasavior.metric1">NASA deneyleri</small></span><span class="metric"><strong>55</strong><small data-i18n="bento.nasavior.metric2">ölçüm</small></span><span class="metric"><strong>98</strong><small data-i18n="bento.nasavior.metric3">test</small></span></span>
+              <span class="bento-card__media"><span class="browser-frame"><span class="browser-frame__bar"><i></i><i></i><i></i><b>nasavior.streamlit.app</b></span><img src="assets/images/projects/nasavior-mission-control.webp" alt="Nasavior Mission Control ISS 0g yanma analizi" data-i18n-alt="bento.alt.nasavior" loading="lazy" decoding="async" /></span></span>
+            </button>
+            <div class="bento-card__actions">
+              <button type="button" class="bento-card__action" data-project-open="nasavior"><span data-i18n="bento.open">Mimarisi İncele</span><span aria-hidden="true">↗</span></button>
+              <div class="bento-card__links">
+                <a href="https://nasavior.streamlit.app/" target="_blank" rel="noopener noreferrer" data-i18n="bento.liveApp">Canlı Uygulama</a>
+                <a href="https://www.spaceappschallenge.org/2026/find-a-team/nasavior" target="_blank" rel="noopener noreferrer" data-i18n="bento.nasa">NASA Space Apps</a>
+                <a href="https://github.com/muhammedesatdemir/nasavior" target="_blank" rel="noopener noreferrer" data-i18n="bento.repo">GitHub Repo</a>
               </div>
-              <span class="badge badge--gov">
-                <i class="fa-solid fa-landmark" aria-hidden="true"></i>
-                <span data-i18n="proj.sosyalyardim.badge">Devlet / Cumhurbaşkanlığı</span>
-              </span>
-            </header>
-            <p class="project__desc" data-i18n-html="proj.sosyalyardim.desc">
-              Cumhurbaşkanlığı İletişim Başkanlığı Bilgi İşlem Dairesi stajımda geliştirdiğim; sosyal
-              yardım başvurularının dijital yönetimi için Django REST Framework + React + Material-UI
-              tabanlı <strong>full-stack uygulama</strong>. Admin / Sosyal Çalışan / Yardım Alan /
-              Gönüllü olmak üzere dört rol, JWT kimlik doğrulama ve başvuru yaşam döngüsü yönetimi.
-            </p>
-            <ul class="project__highlights">
-              <li data-i18n="proj.sosyalyardim.h1">Django 5 · DRF · PostgreSQL · JWT · rol tabanlı yetkilendirme (RBAC)</li>
-              <li data-i18n="proj.sosyalyardim.h2">React 18 · Material-UI · Context API · Axios</li>
-              <li data-i18n="proj.sosyalyardim.h3">Başvuru yaşam döngüsü: Beklemede → İncelemede → Onay / Red / İade</li>
-              <li data-i18n="proj.sosyalyardim.h4">Kurum içi kullanım için teslim edildi (kamu altyapısında dağıtım dairece yönetilir)</li>
-            </ul>
-            <div class="chips chips--mono">
-              <span class="chip">Django</span>
-              <span class="chip">DRF</span>
-              <span class="chip">React</span>
-              <span class="chip">Material-UI</span>
-              <span class="chip">JWT</span>
-              <span class="chip">PostgreSQL</span>
             </div>
           </article>
 
-          <article class="project project--featured">
-            <header class="project__head">
-              <div class="project__titles">
-                <span class="project__phase" data-i18n="proj.phase.ent">Faz 02 · Kurumsal Mimari</span>
-                <h3 class="project__name">Belgem</h3>
-                <p class="project__subtitle" data-i18n="proj.belgem.subtitle">T.C. İletişim Başkanlığı için güvenli WYSIWYG editör</p>
+          <article class="bento-card bento-card--patent" data-categories="ai enterprise">
+            <button type="button" class="bento-card__open" data-project-open="patent-ieee" aria-label="Patent ve IEEE yayını incele" data-i18n-aria="bento.aria.patent-ieee">
+              <span class="bento-card__eyebrow" data-i18n="bento.research">Ar-Ge · Otel Duygu Analizi + XAI</span>
+              <span class="bento-card__title" data-i18n="bento.patent.title">Patent &amp; IEEE Xplore — Türkçe Otel Yorumları Duygu Analizi &amp; XAI</span>
+              <span class="bento-card__summary" data-i18n="bento.patent.summary">BERTurk ve LIME/SHAP tabanlı açıklanabilir yapay zeka ile Türkçe otel yorumlarında duygu analizi ve sahte yorum tespiti. Resmi Patent Başvuru No: 2026/001506.</span>
+              <span class="metric-row"><span class="metric"><strong>2026/001506</strong><small data-i18n="bento.patent.metric1">patent no.</small></span><span class="metric"><strong>11727897</strong><small>IEEE Xplore</small></span><span class="metric"><strong>IEEE</strong><small data-i18n="bento.patent.metric3">yayın</small></span></span>
+              <span class="diagram diagram--patent" data-project-flow="patent-ieee" aria-hidden="true"></span>
+            </button>
+            <div class="bento-card__actions">
+              <button type="button" class="bento-card__action" data-project-open="patent-ieee"><span data-i18n="bento.open">Mimarisi İncele</span><span aria-hidden="true">↗</span></button>
+              <div class="bento-card__links">
+                <a href="https://ieeexplore.ieee.org/document/11727897" target="_blank" rel="noopener noreferrer" data-i18n="bento.ieee">IEEE Xplore Bildiri</a>
+                <a href="https://github.com/muhammedesatdemir/turkish-hotel-sentiment-xai" target="_blank" rel="noopener noreferrer" data-i18n="bento.repo">GitHub Repo</a>
               </div>
-              <span class="badge badge--gov">
-                <i class="fa-solid fa-landmark" aria-hidden="true"></i>
-                <span data-i18n="proj.belgem.badge">Devlet / Cumhurbaşkanlığı</span>
-              </span>
-            </header>
-            <p class="project__desc" data-i18n-html="proj.belgem.desc">
-              Cumhurbaşkanlığı İletişim Başkanlığı için geliştirilen, <strong>saf JavaScript (Vanilla JS)</strong>
-              tabanlı, sunucu bağımsız (client-side) ve güvenli bir WYSIWYG metin editörü. Kurumsal veri
-              güvenliği ve dijital belge yönetimi ihtiyaçları için tasarlandı.
-            </p>
-            <ul class="project__highlights">
-              <li data-i18n="proj.belgem.h1">Sunucu bağımsız, client-side çalışan güvenli editör</li>
-              <li data-i18n="proj.belgem.h2">Kurumsal ihtiyaçlara göre özelleştirilmiş UI ve metin işleme</li>
-              <li data-i18n="proj.belgem.h3">Bağımlılık minimumu — bakım ve güvenlik avantajı</li>
-            </ul>
-            <div class="chips chips--mono">
-              <span class="chip">Vanilla JS</span>
-              <span class="chip">HTML5</span>
-              <span class="chip">CSS3</span>
-              <span class="chip">Client-Side</span>
             </div>
           </article>
 
-          <article class="project project--featured">
-            <header class="project__head">
-              <div class="project__titles">
-                <span class="project__phase" data-i18n="proj.phase.deep">Faz 03 · Derin Teknoloji</span>
-                <h3 class="project__name" data-i18n="proj.icerikfabrikasi.name">İçerik Fabrikası — Video Üretim Pipeline'ı</h3>
-                <p class="project__subtitle" data-i18n="proj.icerikfabrikasi.subtitle">Senaryodan MP4'e uçtan uca AI orkestrasyonu</p>
-              </div>
-              <span class="badge badge--ai">
-                <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
-                <span data-i18n="proj.icerikfabrikasi.badge">Uçtan Uca AI</span>
-              </span>
-            </header>
-            <p class="project__desc" data-i18n-html="proj.icerikfabrikasi.desc">
-              9:16 dikey kısa-form video bölümlerinin üretimini otomatikleştiren Streamlit uygulaması.
-              Gemini 2.5 Flash yazar, Together AI FLUX.1 Schnell görsel üreteci, InsightFace yüz değişimi,
-              Playwright / HTML konuşma balonu kompozitörü ve MoviePy video birleştiricisini zincirler.
-            </p>
-            <ul class="project__highlights">
-              <li data-i18n="proj.icerikfabrikasi.h1">Story Bible → Screenwriter → Render Engine → Video Assembler (4 sekme)</li>
-              <li data-i18n="proj.icerikfabrikasi.h2">3 API anahtarlı Gemini rotasyonu + retry/backoff mimarisi</li>
-              <li data-i18n="proj.icerikfabrikasi.h3">Per-episode manifest.json, atomik YAML yazımı, Türkçe slug</li>
-              <li data-i18n="proj.icerikfabrikasi.h4">Opsiyonel InsightFace inswapper_128 yüz değişimi (CPU)</li>
-            </ul>
-            <div class="chips chips--mono">
-              <span class="chip">Python</span>
-              <span class="chip">Streamlit</span>
-              <span class="chip">Gemini 2.5</span>
-              <span class="chip">Together AI</span>
-              <span class="chip">InsightFace</span>
-              <span class="chip">Playwright</span>
-              <span class="chip">MoviePy</span>
+          <article class="bento-card bento-card--whatsapp" data-categories="ai enterprise">
+            <button type="button" class="bento-card__open" data-project-open="whatsapp-crm" aria-label="WhatsApp CRM case study" data-i18n-aria="bento.aria.whatsapp-crm">
+              <span class="bento-card__eyebrow" data-i18n="bento.kura.eyebrow">Afinitem · Ürün</span>
+              <span class="bento-card__title" data-i18n="bento.whatsapp.title">Otonom WhatsApp CRM &amp; Satış Asistanı · Afinitem</span>
+              <span class="bento-card__summary" data-i18n="bento.whatsapp.summary">n8n + OpenAI + Supabase orkestrasyonuyla çalışan, doğrulanmış CRM verisi kullanan sıfır halüsinasyonlu koşullu satış asistanı.</span>
+              <span class="metric-row"><span class="metric"><strong>n8n</strong><small data-i18n="bento.m.orchestration">Orkestrasyon</small></span><span class="metric"><strong>OpenAI</strong><small data-i18n="bento.m.assistant">Asistan</small></span><span class="metric"><strong>Supabase</strong><small data-i18n="bento.m.crmdata">CRM verisi</small></span></span>
+              <span class="bento-card__media"><span class="device-frame device-frame--phone"><img src="assets/images/projects/whatsapp-automation-01.webp" alt="Kurumsal müşteri için maskelenmiş WhatsApp CRM ekranı" data-i18n-alt="bento.alt.whatsapp-automation" loading="lazy" decoding="async" /></span></span>
+            </button>
+            <div class="bento-card__actions">
+              <button type="button" class="bento-card__action" data-project-open="whatsapp-crm"><span data-i18n="bento.open">Mimarisi İncele</span><span aria-hidden="true">↗</span></button>
+              <span class="project-access-badge" data-i18n="bento.badge.closed">Ticari Ürün · Kapalı Kaynak</span>
             </div>
           </article>
 
-          <article class="project project--featured">
-            <header class="project__head">
-              <div class="project__titles">
-                <span class="project__phase" data-i18n="proj.phase.deep">Faz 03 · Derin Teknoloji</span>
-                <h3 class="project__name">Script-to-Sub</h3>
-                <p class="project__subtitle" data-i18n="proj.scripttosub.subtitle">Türkçe video içerikleri için iki modlu altyazı orkestrasyonu</p>
-              </div>
-              <span class="badge badge--ai">
-                <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
-                <span data-i18n="proj.scripttosub.badge">Hata Toleranslı AI</span>
-              </span>
-            </header>
-            <p class="project__desc" data-i18n-html="proj.scripttosub.desc">
-              <strong>Mod A</strong> (script-aware): Whisper sadece zamanlama kaynağı, görüntülenen metin her
-              zaman kullanıcının yazdığı script. <strong>Mod B</strong> (autonomous): Whisper transkribe eder,
-              Gemini Flash fonetik/TDK/sayı düzeltmesi yapar, kelime timestamp'leri ile yeniden hizalanır.
-              Demucs vokal izolasyonu + ASS render + FFmpeg libass ile piksel-mükemmel çıktı.
-            </p>
-            <ul class="project__highlights">
-              <li data-i18n="proj.scripttosub.h1">3 anahtar × 3 model = 9 kombinasyonlu Gemini fallback matrisi</li>
-              <li data-i18n="proj.scripttosub.h2">Akıllı hata sınıflandırması: 429 quota / 503 overload / 401 auth</li>
-              <li data-i18n="proj.scripttosub.h3">Türkçe stemmer + yabancı kökenli özel isimler için genişletilebilir fonetik sözlük</li>
-              <li data-i18n="proj.scripttosub.h4">9 alt modüllü modüler yapı · tek kaynak yapılandırma</li>
-            </ul>
-            <div class="chips chips--mono">
-              <span class="chip">faster-whisper</span>
-              <span class="chip">Demucs v4</span>
-              <span class="chip">Gemini Flash</span>
-              <span class="chip">FFmpeg · libass</span>
-              <span class="chip">rapidfuzz</span>
-              <span class="chip">Streamlit</span>
+          <article class="bento-card bento-card--video" data-categories="ai">
+            <button type="button" class="bento-card__open" data-project-open="youtube-automation" aria-label="YouTube içerik otomasyonunu incele" data-i18n-aria="bento.aria.youtube-automation">
+              <span class="bento-card__eyebrow" data-i18n="bento.kura.eyebrow">Afinitem · Ürün</span>
+              <span class="bento-card__title" data-i18n="bento.video.title">YouTube İçerik Fabrikası — Video Üretim Pipeline'ı</span>
+              <span class="bento-card__summary" data-i18n="bento.video.summary">Gemini 2.5 Flash + FLUX.1 Schnell + InsightFace + MoviePy ile uçtan uca 9:16 dikey video üretim otomasyonu.</span>
+              <span class="metric-row"><span class="metric"><strong>9:16</strong><small data-i18n="bento.m.verticalvideo">dikey video</small></span><span class="metric"><strong>Gemini 2.5</strong><small data-i18n="bento.m.story">senaryo</small></span><span class="metric"><strong>MoviePy</strong><small data-i18n="bento.m.render">render</small></span></span>
+              <span class="bento-card__media"><span class="browser-frame"><span class="browser-frame__bar"><i></i><i></i><i></i><b data-i18n="bento.local">Yerel uygulama önizlemesi</b></span><img src="assets/images/projects/youtube-automation-01.webp" alt="YouTube otomasyon iş akışı" data-i18n-alt="bento.alt.youtube-automation" loading="lazy" decoding="async" /></span></span>
+            </button>
+            <div class="bento-card__actions">
+              <button type="button" class="bento-card__action" data-project-open="youtube-automation"><span data-i18n="bento.open">Mimarisi İncele</span><span aria-hidden="true">↗</span></button>
+              <span class="project-access-badge" data-i18n="bento.badge.private">Ticari Ürün · Özel Repo</span>
             </div>
           </article>
 
-          <article class="project project--featured">
-            <header class="project__head">
-              <div class="project__titles">
-                <span class="project__phase" data-i18n="proj.phase.deep">Faz 03 · Derin Teknoloji</span>
-                <h3 class="project__name" data-i18n="proj.whatsappcrm.name">Otonom WhatsApp CRM &amp; Satış Asistanı</h3>
-                <p class="project__subtitle" data-i18n="proj.whatsappcrm.subtitle">Afinitem · n8n orkestrasyonlu, FastAPI'ye taşınabilir otonom AI iş akışı</p>
-              </div>
-              <span class="badge badge--ai">
-                <i class="fa-solid fa-robot" aria-hidden="true"></i>
-                <span data-i18n="proj.whatsappcrm.badge">Otonom AI · Canlıda</span>
-              </span>
-            </header>
-            <p class="project__desc" data-i18n-html="proj.whatsappcrm.desc">
-              Standart bir "soru-cevap" botundan öte; <strong>CRM ile entegre</strong>, asenkron çalışan ve
-              kendi inisiyatifiyle ancak <strong>sıfır halüsinasyonla</strong> satış kapatabilen bir yapay zeka
-              ekosistemi. Eksik veride fiyat uydurmaz — profili tamamlayana kadar müşteriyi yönlendirir ve
-              CRM'den doğrulanmış teklifi sunar.
-            </p>
-            <ul class="project__highlights">
-              <li data-i18n-html="proj.whatsappcrm.h1"><strong>Şartlı satış + sıfır halüsinasyon:</strong> CRM doğrulamasıyla fiyat ve teklif üretir</li>
-              <li data-i18n-html="proj.whatsappcrm.h2"><strong>Asenkron veri madencisi:</strong> Ana sohbeti yavaşlatmadan arka planda karar değişikliklerini veritabanına işler</li>
-              <li data-i18n-html="proj.whatsappcrm.h3"><strong>Vision AI + belge tanıma:</strong> Dekont ve belgeleri okur, hukuki sınırları bilerek onayı insana bırakır</li>
-              <li data-i18n-html="proj.whatsappcrm.h4"><strong>Admin override:</strong> Bir temsilci sohbete dahil olduğunda AI kendini 45 dk askıya alır</li>
-            </ul>
-            <div class="chips chips--mono">
-              <span class="chip">n8n</span>
-              <span class="chip">OpenAI</span>
-              <span class="chip">Supabase</span>
-              <span class="chip">Vision AI</span>
-              <span class="chip">CRM Entegrasyonu</span>
-              <span class="chip">Webhook</span>
+          <article class="bento-card bento-card--script" data-categories="ai">
+            <button type="button" class="bento-card__open" data-project-open="script-to-sub" aria-label="Script-to-Sub mimarisini incele" data-i18n-aria="bento.aria.script-to-sub">
+              <span class="bento-card__eyebrow" data-i18n="bento.badge.rd">Ar-Ge · Açık Kaynak</span>
+              <span class="bento-card__title" data-i18n="bento.script.title">Script-to-Sub — İki Modlu Türkçe Altyazı Orkestrasyonu</span>
+              <span class="bento-card__summary" data-i18n="bento.script.summary">faster-whisper + Demucs v4, 3×3 Gemini Flash fallback matrisi ve FFmpeg libass ile Türkçe altyazı üretimi.</span>
+              <span class="metric-row"><span class="metric"><strong>3×3</strong><small data-i18n="bento.m.geminifallback">Gemini yedekleme</small></span><span class="metric"><strong>2</strong><small data-i18n="bento.script.metric2">işleme modu</small></span><span class="metric"><strong>Demucs v4</strong><small data-i18n="bento.m.audio">ses</small></span></span>
+              <span class="bento-card__media"><span class="browser-frame"><span class="browser-frame__bar"><i></i><i></i><i></i><b data-i18n="bento.local">Yerel uygulama önizlemesi</b></span><img src="assets/images/projects/script-to-sub-01.webp" alt="Script-to-Sub altyazı uygulaması" data-i18n-alt="bento.alt.script-to-sub" loading="lazy" decoding="async" /></span></span>
+            </button>
+            <div class="bento-card__actions">
+              <button type="button" class="bento-card__action" data-project-open="script-to-sub"><span data-i18n="bento.open">Mimarisi İncele</span><span aria-hidden="true">↗</span></button>
+              <span class="project-access-badge" data-i18n="bento.badge.rd">Ar-Ge · Açık Kaynak</span>
             </div>
           </article>
 
-          <article class="project project--featured">
-            <header class="project__head">
-              <div class="project__titles">
-                <span class="project__phase" data-i18n="proj.phase.deep">Faz 03 · Derin Teknoloji</span>
-                <h3 class="project__name" data-i18n="proj.youtubefactory.name">Otonom YouTube İçerik Fabrikası</h3>
-                <p class="project__subtitle" data-i18n="proj.youtubefactory.subtitle">Afinitem · Uçtan uca video üretim &amp; yayınlama pipeline'ı</p>
-              </div>
-              <span class="badge badge--ai">
-                <i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i>
-                <span data-i18n="proj.youtubefactory.badge">Uçtan Uca AI · Otomasyon</span>
-              </span>
-            </header>
-            <p class="project__desc" data-i18n-html="proj.youtubefactory.desc">
-              İnsan müdahalesi olmadan çalışan, senaryo üretiminden YouTube'a yayınlamaya kadar tüm süreci
-              otomatize eden bir içerik üretim mimarisi. Gemini, Pixabay, TTS ve YouTube Data API'ları
-              <strong>tek bir n8n orkestrasyonunda</strong> zincirlenerek günlük/haftalık kadrajda kanal
-              beslemesi gerçekleştirilir.
-            </p>
-            <ul class="project__highlights">
-              <li data-i18n="proj.youtubefactory.h1">AI destekli senaryo üretimi + TTS ile seslendirme ve segment zamanlama</li>
-              <li data-i18n="proj.youtubefactory.h2">Gemini anahtar-kelime çıkarımı → Pixabay API üzerinden konuya uygun stok video toplama</li>
-              <li data-i18n="proj.youtubefactory.h3">Döngüsel (loop) video birleştirme + altyazı + arka plan müziği entegrasyonu</li>
-              <li data-i18n="proj.youtubefactory.h4">SEO uyumlu metadata (başlık, açıklama, etiket) + YouTube Data API ile otomatik yayınlama</li>
-            </ul>
-            <div class="chips chips--mono">
-              <span class="chip">n8n</span>
-              <span class="chip">Gemini API</span>
-              <span class="chip">Pixabay API</span>
-              <span class="chip">YouTube Data API</span>
-              <span class="chip">TTS</span>
-              <span class="chip">FFmpeg</span>
+          <article class="bento-card bento-card--enterprise" data-categories="enterprise">
+            <button type="button" class="bento-card__open" data-project-open="merzigo-enterprise" aria-label="Kurumsal sistem mimarisini incele" data-i18n-aria="bento.aria.merzigo-enterprise">
+              <span class="bento-card__eyebrow" data-i18n="bento.merzigo">Merzigo · Enterprise Engineering</span>
+              <span class="bento-card__title" data-i18n="bento.enterprise.title">YouTube Kanal Yönetimi API &amp; Operasyon Platformu</span>
+              <span class="bento-card__summary" data-i18n="bento.enterprise.summary">.NET 8, Clean Architecture, CQRS, Ocelot API Gateway, Cloudflare R2/S3 presigned URL ve state-machine onay akışları.</span>
+              <span class="metric-row"><span class="metric"><strong>.NET 8</strong><small data-i18n="bento.m.api">API</small></span><span class="metric"><strong>R2 / S3</strong><small data-i18n="bento.enterprise.metric2">presigned upload</small></span><span class="metric"><strong>CQRS</strong><small data-i18n="bento.enterprise.metric3">mimari</small></span></span>
+              <span class="diagram diagram--enterprise" data-project-flow="merzigo-enterprise" aria-hidden="true"></span>
+            </button>
+            <div class="bento-card__actions">
+              <button type="button" class="bento-card__action" data-project-open="merzigo-enterprise"><span data-i18n="bento.open">Mimarisi İncele</span><span aria-hidden="true">↗</span></button>
+              <span class="project-access-badge" data-i18n="bento.badge.nda">Kurumsal · Kapalı Kaynak (NDA)</span>
             </div>
           </article>
 
-          <article class="project project--featured">
-            <header class="project__head">
-              <div class="project__titles">
-                <span class="project__phase" data-i18n="proj.phase.deep">Faz 03 · Derin Teknoloji</span>
-                <h3 class="project__name" data-i18n="proj.berturk.name">BERTurk — Türkçe Duygu Analizi (Bitirme Projesi)</h3>
-                <p class="project__subtitle" data-i18n="proj.berturk.subtitle">Otel yorumları · çok-modelli karşılaştırma · metrik bütünlüğü · XAI</p>
-              </div>
-              <span class="badge badge--research">
-                <i class="fa-solid fa-flask" aria-hidden="true"></i>
-                <span data-i18n="proj.berturk.badge">Ar-Ge · Tamamlandı</span>
-              </span>
-            </header>
-            <p class="project__desc" data-i18n-html="proj.berturk.desc">
-              Türkçe otel yorumları üzerinde üç sınıflı (negatif / nötr / pozitif) duygu analizi ve
-              <strong>açıklanabilir AI (XAI)</strong> üzerine, iki kişilik tamamlanmış lisans bitirme projesi.
-              Odak noktası yalnızca yüksek doğruluk değil; <strong>veri sızıntısını engelleyen dürüst bir
-              değerlendirme çerçevesi</strong> kurmaktı: sentetik (yapay zekâ üretimi) örnekler yalnızca eğitim
-              setinde tutuldu, test seti %100 gerçek kullanıcı yorumuyla izole edildi. Sentetik veri teste
-              karıştığında metriğin yapay biçimde şiştiği (<em>metric leakage</em>) deneysel olarak gösterildi.
-            </p>
-            <ul class="project__highlights">
-              <li data-i18n="proj.berturk.h1">Dört Transformer mimarisinin eş protokolde karşılaştırılması (BERTurk · ELECTRA-tr · mBERT · XLM-RoBERTa)</li>
-              <li data-i18n-html="proj.berturk.h2"><code>ai_only_in_train</code> izolasyonu + üç yöntemli sızıntı denetimi (exact-match · normalized · Jaccard)</li>
-              <li data-i18n="proj.berturk.h3">Sınıf dengesizliği için Weighted Cross Entropy + karşıtlık bağlaçlı 751 insan-yazımı nötr yorum</li>
-              <li data-i18n="proj.berturk.h4">İstatistiksel doğrulama (multi-seed · McNemar · 5-fold CV) + LIME / SHAP ile dilbilimsel açıklanabilirlik</li>
-              <li data-i18n="proj.berturk.h5">FastAPI + React tabanlı uçtan uca demo (tek yorum tahmini, LIME açıklaması, metrik panosu)</li>
-            </ul>
-            <div class="chips chips--mono">
-              <span class="chip">BERTurk</span>
-              <span class="chip">PyTorch · Hugging Face</span>
-              <span class="chip">XAI · LIME / SHAP</span>
-              <span class="chip">FastAPI</span>
-              <span class="chip">React</span>
+          <article class="bento-card bento-card--public" data-categories="enterprise">
+            <button type="button" class="bento-card__open" data-project-open="social-aid" aria-label="Sosyal Yardım Takip Sistemi case study" data-i18n-aria="bento.aria.social-aid">
+              <span class="bento-card__eyebrow" data-i18n="bento.badge.public">Kamu Kurumu · İç Kullanım</span>
+              <span class="bento-card__title" data-i18n="bento.social.title">Sosyal Yardım Takip Sistemi · T.C. İletişim Başkanlığı</span>
+              <span class="bento-card__summary" data-i18n="bento.social.summary">Django 5 + DRF + React 18 ile rol tabanlı erişim ve başvuruların uçtan uca yaşam döngüsü yönetimi.</span>
+              <span class="metric-row"><span class="metric"><strong>Django 5</strong><small data-i18n="bento.m.api">API</small></span><span class="metric"><strong>DRF</strong><small data-i18n="bento.m.rest">REST</small></span><span class="metric"><strong>RBAC</strong><small data-i18n="bento.m.access">erişim</small></span></span>
+              <span class="diagram diagram--enterprise" data-project-flow="social-aid" aria-hidden="true"></span>
+            </button>
+            <div class="bento-card__actions">
+              <button type="button" class="bento-card__action" data-project-open="social-aid"><span data-i18n="bento.open">Mimarisi İncele</span><span aria-hidden="true">↗</span></button>
+              <span class="project-access-badge" data-i18n="bento.badge.public">Kamu Kurumu · İç Kullanım</span>
             </div>
           </article>
 
+          <article class="bento-card bento-card--belgem" data-categories="enterprise">
+            <button type="button" class="bento-card__open" data-project-open="belgem" aria-label="Belgem WYSIWYG editor case study" data-i18n-aria="bento.aria.belgem">
+              <span class="bento-card__eyebrow" data-i18n="bento.badge.public">Kamu Kurumu · İç Kullanım</span>
+              <span class="bento-card__title" data-i18n="bento.belgem.title">Belgem — Güvenli Client-Side WYSIWYG Editör</span>
+              <span class="bento-card__summary" data-i18n="bento.belgem.summary">T.C. İletişim Başkanlığı için sıfır dış bağımlılıklı, kurumsal veri güvenliği odaklı saf Vanilla JS belge editörü.</span>
+              <span class="metric-row"><span class="metric"><strong>0</strong><small data-i18n="bento.m.externaldeps">harici bağımlılık</small></span><span class="metric"><strong>Vanilla JS</strong><small data-i18n="bento.m.clientside">istemci tarafı</small></span><span class="metric"><strong>WYSIWYG</strong><small data-i18n="bento.m.editor">editör</small></span></span>
+              <span class="diagram diagram--enterprise" data-project-flow="belgem" aria-hidden="true"></span>
+            </button>
+            <div class="bento-card__actions">
+              <button type="button" class="bento-card__action" data-project-open="belgem"><span data-i18n="bento.open">Mimarisi İncele</span><span aria-hidden="true">↗</span></button>
+              <span class="project-access-badge" data-i18n="bento.badge.public">Kamu Kurumu · İç Kullanım</span>
+            </div>
+          </article>
         </div>
+
 
         <div class="minor">
           <h3 class="minor__title" data-i18n="minor.title">Diğer Çalışmalar</h3>
@@ -1034,6 +891,21 @@
 
           <div class="edu-block">
             <h3 class="edu__heading" data-i18n="edu.col.certs">Sertifikalar & Programlar</h3>
+            <div class="certs-featured">
+              <h4 class="cert-group__title" data-i18n="cert.featured">Seçili Başarılar</h4>
+              <ul class="cert-list" role="list">
+                <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.nasa"><strong>NASA Space Apps Challenge 2026 — Galactic Problem Solver</strong><em>Nasavior · NASA</em></span></li>
+                <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.mcp"><strong>AI Agent Geliştirme ve MCP Temelleri</strong><em>Siber Kulüpler Birliği · 2026</em></span></li>
+                <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.idap"><strong>10th International Artificial Intelligence and Data Processing Symposium (IDAP'26)</strong><em>İnönü Üniversitesi · IEEE · 2026</em></span></li>
+                <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.roketsan1"><strong>LEVEL UP AI | ROKETSAN Yapay Zekâ Hackathonu</strong><em>Coderspace · 2026</em></span></li>
+                <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.garanti"><strong>Garanti BBVA — Teknoloji Serisi (GenAI · ML · Prompt)</strong><em>Coderspace · 2025</em></span></li>
+                <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.devsecops"><strong>DevSecOps Eğitimi — 2025 Siber Yaz Kampı</strong><em>Siber Kulüpler Birliği · 2025</em></span></li>
+                <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.clouddevops"><strong>Cloud &amp; DevOps MiniCamp</strong><em>Globally Check · 2025</em></span></li>
+                <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.webdev"><strong>Web Uygulamaları Geliştirme Eğitimi</strong><em>Yapay Zeka ve Teknoloji Akademisi · 2026</em></span></li>
+              </ul>
+            </div>
+            <details class="certs-archive">
+              <summary data-i18n="cert.archive">Diğer Sertifikaları Gör (10)</summary>
             <div class="certs-cols">
               <div class="certs-col">
                 <div class="cert-group">
@@ -1042,37 +914,9 @@
                     <span data-i18n="edu.cert.grp.tech">AI & Teknik</span>
                   </h4>
                   <ul class="cert-list" role="list">
-                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.mcp"><strong>AI Agent Geliştirme ve MCP Temelleri</strong><em>Siber Kulüpler Birliği · 2026</em></span></li>
-                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.idap"><strong>Certificate of Participation: 10th International Artificial Intelligence and Data Processing Symposium (IDAP'26)</strong><em>İnönü Üniversitesi · IEEE · 2026</em></span></li>
-                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.roketsan1"><strong>LEVEL UP AI | ROKETSAN Yapay Zekâ Hackathonu - AI Workshop</strong><em>Coderspace · 2026</em></span></li>
                     <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.foundations"><strong>Foundations: Data, Data, Everywhere</strong><em>Google · Coursera · 2026</em></span></li>
-                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.webdev"><strong>Web Uygulamaları Geliştirme Eğitimi</strong><em>Yapay Zeka ve Teknoloji Akademisi · 2026</em></span></li>
                     <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.promptpro"><strong>Start Writing Prompts like a Pro</strong><em>Google · 2026</em></span></li>
-                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.garanti"><strong>Garanti BBVA — Teknoloji Serisi (GenAI · ML · Prompt)</strong><em>Coderspace · 2025</em></span></li>
-                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.clouddevops"><strong>Cloud & DevOps MiniCamp</strong><em>Globally Check · 2025</em></span></li>
-                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.devsecops"><strong>DevSecOps Eğitimi — 2025 Siber Yaz Kampı</strong><em>Siber Kulüpler Birliği · 2025</em></span></li>
                     <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.ttt"><strong>Train the Trainer: AI & ML on Google Cloud</strong><em>Google for Developers · 2024</em></span></li>
-                  </ul>
-                </div>
-              </div>
-
-              <div class="certs-col">
-                <div class="cert-group">
-                  <h4 class="cert-group__title">
-                    <i class="fa-solid fa-rocket" aria-hidden="true"></i>
-                    <span data-i18n="edu.cert.grp.biz">Ürün, Proje Yönetimi & İş</span>
-                  </h4>
-                  <ul class="cert-list" role="list">
-                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.gpm"><strong>Google Proje Yönetimi Professional Certificate</strong><em>Google · 2026</em></span></li>
-                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.gpmagile"><strong>Çevik Proje Yönetimi</strong><em>Google · 2026</em></span></li>
-                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.gpmcapstone"><strong>Proje Yönetimini Gerçek Dünyada Uygulamak</strong><em>Google · 2026</em></span></li>
-                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.gpmexecute"><strong>Projeyi Yürütme: Projeyi Hayata Geçirme</strong><em>Google · 2026</em></span></li>
-                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.gpmplan"><strong>Proje Planlaması: Her Şeyi Bir Araya Getirmek</strong><em>Google · 2026</em></span></li>
-                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.pm"><strong>Proje Yönetiminin Temelleri</strong><em>Google · Coursera · 2026</em></span></li>
-                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.entrep"><strong>Temel Girişimcilik Eğitimi</strong><em>Yapay Zeka ve Teknoloji Akademisi · 2026</em></span></li>
-                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.finance"><strong>Girişimciler için Finans Eğitimi</strong><em>Yapay Zeka ve Teknoloji Akademisi · 2026</em></span></li>
-                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.law"><strong>Girişimciler için Hukuk Eğitimi</strong><em>Yapay Zeka ve Teknoloji Akademisi · 2026</em></span></li>
-                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.hr"><strong>Girişimciler için İK Eğitimi</strong><em>Yapay Zeka ve Teknoloji Akademisi · 2026</em></span></li>
                   </ul>
                 </div>
 
@@ -1087,9 +931,26 @@
                   </ul>
                 </div>
               </div>
+
+              <div class="certs-col">
+                <div class="cert-group">
+                  <h4 class="cert-group__title">
+                    <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+                    <span data-i18n="edu.cert.grp.biz">Ürün, Proje Yönetimi & İş</span>
+                  </h4>
+                  <ul class="cert-list" role="list">
+                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.gpm"><strong>Google Proje Yönetimi Professional Certificate</strong><em>Google · 2026</em><small>5 Uzmanlık Modülü: Temeller, Planlama, Yürütme, Çevik Yönetim, Uygulama</small></span></li>
+                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.entrep"><strong>Temel Girişimcilik Eğitimi</strong><em>Yapay Zeka ve Teknoloji Akademisi · 2026</em></span></li>
+                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.finance"><strong>Girişimciler için Finans Eğitimi</strong><em>Yapay Zeka ve Teknoloji Akademisi · 2026</em></span></li>
+                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.law"><strong>Girişimciler için Hukuk Eğitimi</strong><em>Yapay Zeka ve Teknoloji Akademisi · 2026</em></span></li>
+                    <li class="cert"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span data-i18n-html="cert.hr"><strong>Girişimciler için İK Eğitimi</strong><em>Yapay Zeka ve Teknoloji Akademisi · 2026</em></span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+              </details>
             </div>
           </div>
-        </div>
       </div>
     </section>
 
@@ -1188,7 +1049,7 @@
           <span class="section__kicker" data-i18n="contact.kicker">07 — İletişim</span>
           <h2 class="section__title" data-i18n-html="contact.title">Birlikte çalışalım mı? <span class="accent">Açığım.</span></h2>
           <p class="section__lede" data-i18n="contact.lede">
-            Junior seviyede tam zamanlı roller, freelance çalışmalar ve teknik işbirlikleri için en hızlı iletişim kanalı e-postadır.
+            Tam zamanlı roller, freelance çalışmalar ve teknik işbirlikleri için en hızlı iletişim kanalı e-postadır.
           </p>
         </header>
 
@@ -1220,6 +1081,42 @@
 
   </main>
 
+  <dialog class="case-dialog" id="caseDialog" aria-labelledby="caseTitle">
+    <div class="case-dialog__inner">
+      <header class="case-dialog__header">
+        <div>
+          <span class="case-dialog__eyebrow" id="caseEyebrow"></span>
+          <h2 class="case-dialog__title" id="caseTitle"></h2>
+        </div>
+        <button type="button" class="case-dialog__close" id="caseClose" aria-label="Çekmeceyi kapat" data-i18n-aria="case.close">×</button>
+      </header>
+      <div class="case-dialog__body">
+        <div class="case-carousel" aria-label="Proje ekran görüntüleri" data-i18n-aria="case.screenshots">
+          <button type="button" class="case-carousel__control case-carousel__control--prev" aria-label="Önceki ekran görüntüsü" data-i18n-aria="case.previous">‹</button>
+          <div class="case-carousel__track" id="caseCarousel" tabindex="0"></div>
+          <button type="button" class="case-carousel__control case-carousel__control--next" aria-label="Sonraki ekran görüntüsü" data-i18n-aria="case.next">›</button>
+        </div>
+        <div class="case-dialog__columns">
+          <section class="case-dialog__section">
+            <h3 data-i18n="case.architecture">Sistem Mimarisi</h3>
+            <div class="case-diagram" id="caseDiagram"></div>
+          </section>
+          <section class="case-dialog__section case-problem">
+            <h3 data-i18n="case.problemTitle">Çözülen En Zor Mühendislik Problemi</h3>
+            <p id="caseProblem"></p>
+          </section>
+        </div>
+        <p class="case-dialog__summary" id="caseSummary"></p>
+        <nav class="case-dialog__links" id="caseLinks" aria-label="Proje bağlantıları" data-i18n-aria="case.links"></nav>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="case-lightbox" id="caseLightbox" aria-label="Görsel önizlemesi" data-i18n-aria="a11y.preview">
+    <button type="button" class="case-lightbox__close" id="caseLightboxClose" aria-label="Görseli kapat" data-i18n-aria="lightbox.close">×</button>
+    <img id="caseLightboxImage" alt="" />
+  </dialog>
+
   <footer class="footer">
     <div class="container footer__inner">
       <p class="footer__copy" data-i18n-html="footer.copy">© <span id="year"></span> Muhammed Esat Demir. Tüm hakları saklıdır.</p>
@@ -1227,7 +1124,7 @@
     </div>
   </footer>
 
-  <button class="to-top" id="toTop" aria-label="Yukarı çık" title="Yukarı çık">
+  <button class="to-top" id="toTop" aria-label="Yukarı çık" title="Yukarı çık" data-i18n-aria="a11y.top" data-i18n-title="a11y.top">
     <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
   </button>
 

@@ -17,7 +17,7 @@
       'nav.references': 'Referanslar',
       'nav.contact': 'İletişim',
 
-      'hero.badge': 'Junior Yazılım Mühendisi · Tam zamanlı rollere açık',
+      'hero.badge': 'Yazılım Mühendisi · Tam Zamanlı Rollere Açık',
       'hero.role': 'Yazılım Mühendisi · <span class="accent">Ürün, Backend & AI</span>',
       'hero.lede': 'Kamu, kurumsal ve start-up ortamlarında üretime çıkan ürünler geliştirdim. Clean Architecture, React / React Native, FastAPI ve .NET 8 ile ölçeklenebilir sistemler kuruyor; Gemini, Whisper ve iş akışı otomasyonunu birleştiren çoklu-model AI akışları tasarlıyorum.',
       'hero.cta.projects': 'Öne Çıkan Projeleri Gör',
@@ -30,28 +30,160 @@
       'about.kicker': '01 — Hakkımda',
       'about.title': 'Koddan çok, <span class="accent">ürün etkisi</span> yaratmayı önemsiyorum.',
       'about.p1': 'Kamu (T.C. İletişim Başkanlığı), kurumsal (Merzigo) ve start-up (Afinitem) ortamlarında uçtan uca ürün geliştiren; backend, frontend ve mobil taraflarında canlı sistemler teslim etmiş bir Yazılım Mühendisiyim.',
-      'about.availability': '<strong>Mevcut durum:</strong> Yazılım Mühendisliği lisansımı Haziran 2026\'da tamamladım; junior seviyede <strong>tam zamanlı</strong> rollere açığım.',
+      'about.availability': '<strong>Mevcut durum:</strong> Yazılım Mühendisliği lisansımı Haziran 2026\'da tamamladım; <strong>tam zamanlı</strong> rollere açığım.',
       'about.p2': 'Kurumsal tarafta <strong>.NET 8, Clean Architecture, CQRS ve Ocelot</strong> ile servisler; web ve mobilde <strong>React, React Native, TypeScript, React Query, Redux ve React Hook Form</strong> ile üretim kalitesinde arayüzler geliştiriyorum. Ayrıca <strong>FastAPI, PostgreSQL, Azure DevOps ve GitHub Actions</strong> ile ölçeklenebilir iş akışları kuruyor; <strong>Gemini, Whisper, OpenAI ve n8n</strong> ile hata toleranslı AI otomasyonları tasarlıyorum.',
       'about.stat.gpa': 'AGNO · 4.00',
       'about.stat.intern': 'Farklı Ekosistem<br><em class="stat__sub">Kamu · Kurumsal · Start-up</em>',
-      'about.stat.shipped': 'Üretime Çıkan Sistem',
-      'about.stat.certs': 'Sertifika & Program',
+      'about.stat.shipped': 'Canlı & Kurumsal Sistem',
+      'about.stat.certs': 'Patent & IEEE Yayını<br><em class="stat__sub">Patent No: 2026/001506 · <a href="https://ieeexplore.ieee.org/document/11727897" target="_blank" rel="noopener">IEEE Xplore: 11727897</a></em>',
+
+      'filter.all': 'Tümü',
+      'filter.live': 'Canlı Ürünler',
+      'filter.mobile': 'Mobil',
+      'filter.enterprise': '.NET & Kurumsal',
+      'filter.ai': 'AI & Otomasyon',
+      'filters.label': 'Proje filtreleri',
+      'bento.live': 'Canlı Ürün · Web + Mobil',
+      'bento.kura.eyebrow': 'Afinitem · Ürün',
+      'bento.merzigo': 'Merzigo · Kurumsal Mühendislik',
+      'bento.research': 'Ar-Ge · Otel Duygu Analizi + XAI',
+      'bento.badge.kura': 'Ticari Ürün · Özel Repo',
+      'bento.badge.closed': 'Ticari Ürün · Kapalı Kaynak',
+      'bento.badge.private': 'Ticari Ürün · Özel Repo',
+      'bento.badge.rd': 'Ar-Ge · Açık Kaynak',
+      'bento.badge.nda': 'Kurumsal · Kapalı Kaynak (NDA)',
+      'bento.badge.public': 'Kamu Kurumu · İç Kullanım',
+      'bento.aria.derbygoal': 'DerbyGoal mimarisini incele',
+      'bento.aria.derbygoal.visual': 'DerbyGoal görselini aç',
+      'bento.aria.startmetrics': 'StartMetrics mimarisini incele',
+      'bento.aria.startmetrics.visual': 'StartMetrics görselini aç',
+      'bento.aria.vardiya-plani': 'Vardiya Planı mimarisini incele',
+      'bento.aria.vardiya-plani.visual': 'Vardiya Planı görselini aç',
+      'bento.aria.kura': 'Kura mimarisini incele',
+      'bento.aria.nasavior': 'Nasavior projesini incele',
+      'bento.aria.patent-ieee': 'Patent ve IEEE yayını incele',
+      'bento.aria.whatsapp-crm': 'WhatsApp CRM vaka incelemesi',
+      'bento.aria.youtube-automation': 'YouTube içerik otomasyonunu incele',
+      'bento.aria.script-to-sub': 'Script-to-Sub mimarisini incele',
+      'bento.aria.merzigo-enterprise': 'Kurumsal sistem mimarisini incele',
+      'bento.aria.social-aid': 'Sosyal Yardım Takip Sistemi vaka incelemesi',
+      'bento.aria.belgem': 'Belgem WYSIWYG editör vaka incelemesi',
+      'bento.alt.derbygoal': 'DerbyGoal mobil oyun ekranı',
+      'bento.alt.startmetrics': 'StartMetrics ürün ve analiz paneli',
+      'bento.alt.vardiya-plani': 'Vardiya Planı mobil takvim ekranı',
+      'bento.alt.kura': 'Kura temiz mobil atama ekranı',
+      'bento.alt.nasavior': 'Nasavior Mission Control ISS 0g yanma analizi',
+      'bento.alt.whatsapp-automation': 'Kurumsal müşteri için maskelenmiş WhatsApp CRM ekranı',
+      'bento.alt.youtube-automation': 'YouTube otomasyon iş akışı',
+      'bento.alt.script-to-sub': 'Script-to-Sub altyazı uygulaması',
+      'bento.m.orchestration': 'Orkestrasyon',
+      'bento.m.assistant': 'Asistan',
+      'bento.m.crmdata': 'CRM verisi',
+      'bento.m.verticalvideo': 'dikey video',
+      'bento.m.story': 'senaryo',
+      'bento.m.render': 'render',
+      'bento.m.geminifallback': 'Gemini yedekleme',
+      'bento.m.audio': 'ses',
+      'bento.m.api': 'API',
+      'bento.m.rest': 'REST',
+      'bento.m.access': 'erişim',
+      'bento.m.externaldeps': 'harici bağımlılık',
+      'bento.m.clientside': 'istemci tarafı',
+      'bento.m.editor': 'editör',
+      'bento.preview': 'Web Önizleme',
+      'bento.aria.orbacle': 'Orbacle mimarisini incele',
+      'bento.alt.orbacle': 'Orbacle mobil kristal küre ekranı',
+      'bento.orbacle.eyebrow': 'Mobil Ürün · iOS + Android',
+      'bento.orbacle.summary': 'Expo SDK 54 ve katı tipli TypeScript ile geliştirilmiş, tamamen çevrim dışı çalışan mistik kehanet uygulaması. Reanimated ile katmanlı animasyonlu kristal küre, TR/EN arayüz ve yerel geçmiş.',
+      'bento.m.sdk': 'SDK',
+      'bento.m.bilingual': 'iki dilli',
+      'bento.m.offline': 'çevrim dışı',
+      'bento.badge.soon': 'Yakında Yayında · Mobil',
+      'bento.open': 'Mimarisi İncele',
+      'bento.web': 'Web\'i Aç',
+      'bento.play': 'Google Play',
+      'bento.liveLink': 'Canlı Ürünü Aç',
+      'bento.ieee': 'IEEE Xplore\'da Gör',
+      'bento.repo': 'GitHub Repo',
+      'bento.nasa': 'NASA Space Apps',
+      'bento.liveApp': 'Canlı Uygulama',
+      'bento.local': 'Yerel uygulama önizlemesi',
+      'bento.derby.summary': '8.912 futbolcu ve 6.240 kulüpten oluşan doğrulanmış veri setiyle 10 oyun modu. Ably hibrit push ve Neon Postgres üzerinde sunucu-otoriteli, hileye dayanıklı multiplayer; seedable PRNG ile deterministik oyun motoru.',
+      'bento.derby.tag1': 'Ably Hibrit Push',
+      'bento.derby.tag2': 'Seedable PRNG Motor',
+      'bento.derby.metric1': 'oyuncu',
+      'bento.derby.metric2': 'oyun modu',
+      'bento.derby.metric3': 'online mod',
+      'bento.startmetrics.summary': '%40 kural tabanlı ve makine öğrenmesi: 50.000 girişim verisiyle eğitilmiş, veri sızıntısız Random Forest (0.9305 ROC-AUC). %60 GPT-4o hibrit karar motoru ve PDF sertifikasyonu.',
+      'bento.startmetrics.metric1': 'girişim verisi',
+      'bento.startmetrics.metric3': 'hibrit motor',
+      'bento.shift.title': 'Vardiya Planı',
+      'bento.shift.summary': 'Ağ bağlantısı olmadan çalışan, local-first vardiya planlayıcı.',
+      'bento.shift.metric1': 'offline-first',
+      'bento.shift.metric2': 'dışa aktarım',
+      'bento.shift.metric3': 'testli',
+      'bento.kura.summary': 'Aile hekimliği yerleştirmesi için cascading atama ve monorepo.',
+      'bento.kura.metric1': 'uygulama paketi',
+      'bento.kura.metric2': 'monorepo',
+      'bento.kura.metric3': 'FastAPI',
+      'bento.nasavior.summary': 'NASA Space Apps 2026 Galactic Problem Solver: 26 mikro-yerçekimi yanma deneyi, ISS/Ay/Mars yangın güvenliği atlası, Rank-BM25 kaynak atıflı arama ve 98 pytest doğrulama testi.',
+      'bento.nasavior.metric1': 'NASA deneyi',
+      'bento.nasavior.metric2': 'ölçüm',
+      'bento.nasavior.metric3': 'test',
+      'bento.patent.title': 'Patent & IEEE Xplore — Türkçe Otel Yorumları Duygu Analizi & XAI',
+      'bento.patent.summary': 'BERTurk ve LIME/SHAP tabanlı açıklanabilir yapay zeka ile Türkçe otel yorumlarında duygu analizi ve sahte yorum tespiti. Resmi Patent Başvuru No: 2026/001506.',
+      'bento.patent.metric1': 'patent no.',
+      'bento.patent.metric3': 'yayın',
+      'bento.whatsapp.title': 'Otonom WhatsApp CRM & Satış Asistanı · Afinitem',
+      'bento.whatsapp.summary': 'n8n + OpenAI + Supabase orkestrasyonuyla çalışan, doğrulanmış CRM verisi kullanan sıfır halüsinasyonlu koşullu satış asistanı.',
+      'bento.video.summary': 'Gemini 2.5 Flash + FLUX.1 Schnell + InsightFace + MoviePy ile uçtan uca 9:16 dikey video üretim otomasyonu.',
+      'bento.script.title': 'Script-to-Sub — İki Modlu Türkçe Altyazı Orkestrasyonu',
+      'bento.script.summary': 'faster-whisper + Demucs v4, 3×3 Gemini Flash fallback matrisi ve FFmpeg libass ile Türkçe altyazı üretimi.',
+      'bento.enterprise.title': 'YouTube Kanal Yönetimi API & Operasyon Platformu',
+      'bento.enterprise.summary': '.NET 8, Clean Architecture, CQRS, Ocelot API Gateway, Cloudflare R2/S3 presigned URL ve state-machine onay akışları.',
+      'bento.enterprise.metric2': 'imzalı yükleme',
+      'bento.enterprise.metric3': 'mimari',
+      'bento.social.title': 'Sosyal Yardım Takip Sistemi · T.C. İletişim Başkanlığı',
+      'bento.social.summary': 'Django 5 + DRF + React 18 ile RBAC tabanlı başvuru yaşam döngüsü ve kurum içi takip platformu.',
+      'bento.belgem.title': 'Belgem · Güvenli Client-Side WYSIWYG Editör',
+      'bento.belgem.summary': 'T.C. İletişim Başkanlığı için sıfır dış bağımlılıklı, veri güvenliğini önceliklendiren saf Vanilla JS belge editörü.',
+      'bento.script.metric2': 'işleme modu',
+      'bento.video.title': 'YouTube İçerik Fabrikası — Video Üretim Pipeline\'ı',
+      'cert.featured': 'Seçili Başarılar',
+      'cert.archive': 'Diğer Sertifikaları Gör (10)',
+      'cert.nasa': '<strong>NASA Space Apps Challenge 2026 — Galactic Problem Solver</strong><em>Nasavior · NASA</em>',
+      'case.close': 'Çekmeceyi kapat',
+      'case.previous': 'Önceki ekran görüntüsü',
+      'case.next': 'Sonraki ekran görüntüsü',
+      'case.screenshots': 'Proje ekran görüntüleri',
+      'case.links': 'Proje bağlantıları',
+      'case.architecture': 'Sistem Mimarisi',
+      'case.problemTitle': 'Çözülen En Zor Mühendislik Problemi',
+      'lightbox.close': 'Görseli kapat',
+      'a11y.home': 'Ana sayfa',
+      'a11y.lang': 'Dil seçici',
+      'a11y.theme': 'Tema değiştir',
+      'a11y.menu': 'Menüyü aç/kapat',
+      'a11y.scroll': 'Aşağı kaydır',
+      'a11y.preview': 'Görsel önizlemesi',
+      'a11y.top': 'Yukarı çık',
+      'case.zoom': 'Görseli büyüt',
 
       'exp.kicker': '02 — Deneyim',
       'exp.title': 'Uçtan uca geliştirme · <span class="accent">backend\'den mobile</span>.',
       'exp.role.intern': 'Yazılım Stajyeri',
-      'exp.role.dev': 'Yazılım Geliştirici',
+      'exp.role.dev': 'Yazılım Mühendisi',
       'exp.role.afinitem': 'Yazılım Geliştirici',
       'exp.role.gdg': 'Proje Koordinatörü · Core Team',
-      'date.mar2026now': 'Ocak 2026 — Mart 2026',
-      'date.jun2026now': 'Mart 2026 — Ekim 2026',
+      'date.mar2026now': 'Mart 2026 — Haziran 2026',
+      'date.jun2026now': 'Haziran 2026 — Ekim 2026',
       'date.oct2025now': 'Ekim 2025 — Haziran 2026',
 
       /* --- experience items --- */
-      'exp.merzigo.loc': 'İstanbul · Uzaktan · Yarı Zamanlı',
+      'exp.merzigo.loc': 'İstanbul · Uzaktan · Yazılım Stajyeri',
       'exp.merzigo.company': 'Merzigo',
-      'exp.merzigo.intern.desc': '.NET 8, C# ve PostgreSQL ile Clean Architecture ve CQRS prensiplerine uygun intranet servislerinin backend omurgasını geliştirdim. Ocelot API Gateway üzerinde çoklu ortam yönlendirmelerini, SuccessFactors API entegrasyonundaki asenkron veri akışlarını, EF Core 8 migration süreçlerini ve rol bazlı yetkilendirme / TreeView filtreleme senaryolarını yönettim. Azure DevOps, Pull Request ve StyleCop disiplinleriyle temiz, bakımı kolay kod üretimine katkı sağladım.',
-      'exp.merzigo.dev.desc': 'Helpdesk ve kurumsal operasyon platformlarında state-machine tabanlı onay akışları, denetim izi mimarisi, event-driven bildirimler ve kategori bazlı görev atama mekanizmaları geliştirdim. React, TypeScript ve modern frontend pratikleriyle React Query, Redux, React Hook Form, i18n, Ant Design ve Tailwind CSS kullanarak yeniden kullanılabilir arayüzler ürettim; legacy JS/JSX ekranlarını TSX\'e taşıdım, güvenli dosya yükleme akışlarını kurguladım ve URL tabanlı filtreleme, arama ve sayfalama yapılarıyla kullanıcı deneyimini güçlendirdim.',
+      'exp.merzigo.intern.desc': 'Staj döneminin ilk haftalarından itibaren üretim seviyesinde sorumluluk alarak tam zamanlı geliştirici görevlerini üstlendim ve Haziran ayında kadroya geçiş yaptım. .NET 8, C# ve PostgreSQL ile Clean Architecture ve CQRS prensiplerine uygun intranet servislerinin backend omurgasını geliştirdim. Ocelot API Gateway üzerinde çoklu ortam yönlendirmelerini, SuccessFactors API entegrasyonundaki asenkron veri akışlarını, EF Core 8 migration süreçlerini ve rol bazlı yetkilendirme / TreeView filtreleme senaryolarını yönettim. Azure DevOps, Pull Request ve StyleCop disiplinleriyle temiz, bakımı kolay kod üretimine katkı sağladım.',
+      'exp.merzigo.dev.desc': 'Helpdesk ve kurumsal operasyon platformlarında state-machine tabanlı onay akışları, denetim izi mimarisi, event-driven bildirimler ve kategori bazlı görev atama mekanizmaları geliştirdim. React, TypeScript ve modern frontend pratikleriyle React Query, Redux, React Hook Form, i18n, Ant Design ve Tailwind CSS kullanarak yeniden kullanılabilir arayüzler ürettim; legacy JS/JSX ekranlarını TSX\'e taşıdım, güvenli dosya yükleme akışlarını kurguladım ve URL tabanlı filtreleme, arama ve sayfalama yapılarıyla kullanıcı deneyimini güçlendirdim. Cloudflare R2 / S3 presigned URL ile büyük dosya aktarım bant genişliğini optimize ettim ve Claude Code + MCP + Agentic AI iş akışlarını geliştirme süreçlerine entegre ettim.',
       'exp.merzigo.dev.loc': 'İstanbul · Uzaktan · Tam Zamanlı',
       'exp.merzigo.dev.company': 'Merzigo',
       'exp.afinitem.loc': 'İstanbul · Ofiste · Yarı Zamanlı',
@@ -135,16 +267,7 @@
       'cert.finance': '<strong>Girişimciler için Finans Eğitimi</strong><em>Yapay Zeka ve Teknoloji Akademisi · 2026</em>',
       'cert.law': '<strong>Girişimciler için Hukuk Eğitimi</strong><em>Yapay Zeka ve Teknoloji Akademisi · 2026</em>',
       'cert.hr': '<strong>Girişimciler için İK Eğitimi</strong><em>Yapay Zeka ve Teknoloji Akademisi · 2026</em>',
-      'cert.gpm': '<strong>Google Proje Yönetimi Professional Certificate</strong><em>Google · 2026</em>',
-      'cert.gpmagile': '<strong>Çevik Proje Yönetimi</strong><em>Google · 2026</em>',
-      'cert.gpmcapstone': '<strong>Proje Yönetimini Gerçek Dünyada Uygulamak</strong><em>Google · 2026</em>',
-      'cert.gpmexecute': '<strong>Projeyi Yürütme: Projeyi Hayata Geçirme</strong><em>Google · 2026</em>',
-      'cert.gpmplan': '<strong>Proje Planlaması: Her Şeyi Bir Araya Getirmek</strong><em>Google · 2026</em>',
-      'cert.pm': '<strong>Proje Yönetiminin Temelleri</strong><em>Google · Coursera · 2026</em>',
-      'cert.entrep': '<strong>Temel Girişimcilik Eğitimi</strong><em>Yapay Zeka ve Teknoloji Akademisi · 2026</em>',
-      'cert.finance': '<strong>Girişimciler için Finans Eğitimi</strong><em>Yapay Zeka ve Teknoloji Akademisi · 2026</em>',
-      'cert.law': '<strong>Girişimciler için Hukuk Eğitimi</strong><em>Yapay Zeka ve Teknoloji Akademisi · 2026</em>',
-      'cert.hr': '<strong>Girişimciler için İK Eğitimi</strong><em>Yapay Zeka ve Teknoloji Akademisi · 2026</em>',
+      'cert.gpm': '<strong>Google Proje Yönetimi Professional Certificate</strong><em>Google · 2026</em><small>5 Uzmanlık Modülü: Temeller, Planlama, Yürütme, Çevik Yönetim, Uygulama</small>',
       'cert.leadership': '<strong>Temel Liderlik Programı</strong><em>BireBir İnsan Akademisi · 2026</em>',
       'cert.technova': '<strong>TechNova Zirvesi Organizasyon Sertifikası</strong><em>GDG on Campus İstinye · 2025</em>',
 
@@ -172,133 +295,11 @@
 
       'contact.kicker': '07 — İletişim',
       'contact.title': 'Birlikte çalışalım mı? <span class="accent">Açığım.</span>',
-      'contact.lede': 'Junior seviyede tam zamanlı roller, freelance çalışmalar ve teknik işbirlikleri için en hızlı iletişim kanalı e-postadır.',
+      'contact.lede': 'Tam zamanlı roller, freelance çalışmalar ve teknik işbirlikleri için en hızlı iletişim kanalı e-postadır.',
       'contact.label.email': 'E-posta',
-      'contact.label.phone': 'Telefon',
 
       'footer.copy': '© <span id="year"></span> Muhammed Esat Demir. Tüm hakları saklıdır.',
       'footer.built': 'İstanbul, Türkiye',
-
-      /* --- projects: shared phase labels --- */
-      'proj.phase.live': 'Faz 01 · Canlıda',
-      'proj.phase.soon': 'Faz 01 · Yakında Canlıya',
-      'proj.phase.ent': 'Faz 02 · Kurumsal Mimari',
-      'proj.phase.deep': 'Faz 03 · Derin Teknoloji',
-
-      /* --- DerbyGoal --- */
-      'proj.derby.subtitle': '8.912 futbolculuk veri üzerinde 10 oyun modlu futbol kart & tahmin oyunu · Web · derbygoal.com',
-      'proj.derby.badge': 'Canlı · Online Multiplayer',
-      'proj.derby.desc': '8.912 futbolcu ve 6.240 kulüplük veri seti üzerinde <strong>10 oyun modu</strong> sunan; hot-seat, bota karşı <strong>ve gerçek zamanlı online</strong> oynanabilen bir dijital futbol oyunu. Dokuz mod <strong>sunucu-otoriteli</strong> online çalışır (doğru cevap reveal\'a kadar client\'a sızmaz = hile koruması); Neon Postgres + Ably hibrit push üzerine kurulu mod-agnostik bir multiplayer altyapısına sahiptir.',
-      'proj.derby.h1': 'Next.js 14 App Router · TypeScript · saf TS event-sourced oyun motoru (seedable PRNG)',
-      'proj.derby.h2': 'Sunucu-otoriteli online: atomik matchmaking, optimistic-lock (version), versiyon-tabanlı GET',
-      'proj.derby.h3': 'Ably hibrit push + Neon Postgres + Better-Auth · arkadaşını davet et (özel maç linki)',
-      'proj.derby.h4': 'Veri pipeline: Transfermarkt JSON API\'den ~34K istekle çekilmiş, doğrulanmış veri seti',
-
-      /* --- Vardiya Planı --- */
-      'proj.vardiya.subtitle': 'Vardiyalı çalışanlar için local-first mobil uygulama · Google Play\'de yayında',
-      'proj.vardiya.badge': 'Google Play · Android',
-      'proj.vardiya.desc': 'Google Play\'de yayında olan, yerel-öncelikli (local-first) ve ağ bağımlılığı olmayan bir React Native / Expo uygulaması. Döngüsel şablonlardan ay bazında vardiya üretimi, ay geçişlerinde cycle süreklilik matematiği, aralık revize / kilitli gün koruması ve Vitest ile yazılmış birim testler içeriyor.',
-      'proj.vardiya.h1': 'Zustand store · dosya repository\'den senkron hidrasyon',
-      'proj.vardiya.h2': 'Özel zamanlama motoru: döngü ofseti (cycle offset) matematiği, gece aşan vardiya kuralı',
-      'proj.vardiya.h3': 'Açık / koyu tema, Türkçeye duyarlı dizge işleme ve CSV dışa aktarım',
-      'proj.vardiya.h4': 'Vitest birim testleri ve arayüz tabanlı repository (File + Memory)',
-
-      /* --- Kura — Afinitem --- */
-      'proj.kura.name': 'Kura — Afinitem',
-      'proj.kura.subtitle': 'Aile Hekimliği ek yerleştirme (kura) platformu · Web + Mobil',
-      'proj.kura.badge': 'Web + iOS + Android',
-      'proj.kura.desc': 'Resmi hekim listesi ve boş pozisyon listesini içeri alıp, hekimlerden sıralı tercihleri toplayan ve <strong>cascading (zincirleme) atama</strong> mantığıyla dinamik bir yerleştirme simülasyonu çalıştıran uçtan uca bir platform. FastAPI backend, web ve React Native mobil olmak üzere üç uygulama paketinden oluşan tek bir monorepo.',
-      'proj.kura.h1': 'Monorepo: FastAPI backend · Web frontend · React Native mobil',
-      'proj.kura.h2': 'Dinamik cascading yerleştirme algoritması',
-      'proj.kura.h3': 'CSV + PDF admin içeri aktarımları, dönem yaşam döngüsü yönetimi',
-      'proj.kura.h4': 'Async SQLAlchemy + httpx ile I/O-bound istekler için asenkron iş akışı',
-
-      /* --- Orbacle --- */
-      'proj.orbacle.subtitle': 'Minimalist mistik kehanet mobil uygulaması · iOS / Android',
-      'proj.orbacle.badge': 'iOS + Android',
-      'proj.orbacle.desc': 'Expo SDK 54 ve katı tipli (strict) TypeScript ile geliştirilmiş, tamamen çevrim-dışı çalışan bir mobil ürün. Reanimated tabanlı animasyonlu kristal küre, tam i18n (TR/EN), AsyncStorage geçmişi, erişilebilirlik öznitelikleri ve EAS derleme hattı ile mağazaya çıkmaya hazır.',
-      'proj.orbacle.h1': 'Expo SDK 54 · React 19 · katı tipli (strict) TypeScript',
-      'proj.orbacle.h2': 'Reanimated 4 ile katmanlı animasyonlu küre (idle nabız + açılış sekansı)',
-      'proj.orbacle.h3': 'İki dilli, AsyncStorage üzerinde yerel geçmiş, tam erişilebilirlik',
-      'proj.orbacle.h4': 'EAS derleme profilleri (geliştirme / ön izleme / canlı)',
-
-      /* --- YouTube Kanal Yönetimi API --- */
-      'proj.ytapi.name': 'YouTube Kanal Yönetimi API',
-      'proj.ytapi.subtitle': 'Merzigo · İçerik yönetimi için kurumsal REST API',
-      'proj.ytapi.badge': 'Kurumsal / Merzigo',
-      'proj.ytapi.desc': 'YouTube kanallarının veritabanında listelenmesi, filtrelenmesi, sıralanması ve Excel / CSV import-export işlemlerini sağlayan RESTful API. <strong>Clean Architecture</strong> prensipleriyle API · Application · Domain · Infrastructure katmanlı mimari; FluentValidation, CsvHelper, ClosedXML ve Swagger entegrasyonları.',
-      'proj.ytapi.h1': 'DI · Repository pattern · xUnit birim testleri',
-      'proj.ytapi.h2': 'Dosya ve klasör bazlı toplu CSV / Excel import, filtreli export',
-      'proj.ytapi.h3': 'FluentValidation ile veri doğrulama; global hata middleware\'i',
-      'proj.ytapi.h4': '12 endpoint, sayfalama + arama + filtreleme + sıralama',
-
-      /* --- Sosyal Yardım Takip Sistemi --- */
-      'proj.sosyalyardim.name': 'Sosyal Yardım Takip Sistemi',
-      'proj.sosyalyardim.subtitle': 'T.C. İletişim Başkanlığı · Full-Stack başvuru yönetimi',
-      'proj.sosyalyardim.badge': 'Devlet / Cumhurbaşkanlığı',
-      'proj.sosyalyardim.desc': 'Cumhurbaşkanlığı İletişim Başkanlığı Bilgi İşlem Dairesi stajımda geliştirdiğim; sosyal yardım başvurularının dijital yönetimi için Django REST Framework + React + Material-UI tabanlı <strong>full-stack uygulama</strong>. Admin / Sosyal Çalışan / Yardım Alan / Gönüllü olmak üzere dört rol, JWT kimlik doğrulama ve başvuru yaşam döngüsü yönetimi.',
-      'proj.sosyalyardim.h1': 'Django 5 · DRF · PostgreSQL · JWT · rol tabanlı yetkilendirme (RBAC)',
-      'proj.sosyalyardim.h2': 'React 18 · Material-UI · Context API · Axios',
-      'proj.sosyalyardim.h3': 'Başvuru yaşam döngüsü: Beklemede → İncelemede → Onay / Red / İade',
-      'proj.sosyalyardim.h4': 'Kurum içi kullanım için teslim edildi (kamu altyapısında dağıtım dairece yönetilir)',
-
-      /* --- Belgem --- */
-      'proj.belgem.subtitle': 'T.C. İletişim Başkanlığı için güvenli WYSIWYG editör',
-      'proj.belgem.badge': 'Devlet / Cumhurbaşkanlığı',
-      'proj.belgem.desc': 'Cumhurbaşkanlığı İletişim Başkanlığı için geliştirilen, <strong>saf JavaScript (Vanilla JS)</strong> tabanlı, sunucu bağımsız (client-side) ve güvenli bir WYSIWYG metin editörü. Kurumsal veri güvenliği ve dijital belge yönetimi ihtiyaçları için tasarlandı.',
-      'proj.belgem.h1': 'Sunucu bağımsız, client-side çalışan güvenli editör',
-      'proj.belgem.h2': 'Kurumsal ihtiyaçlara göre özelleştirilmiş UI ve metin işleme',
-      'proj.belgem.h3': 'Bağımlılık minimumu — bakım ve güvenlik avantajı',
-
-      /* --- İçerik Fabrikası --- */
-      'proj.icerikfabrikasi.name': 'İçerik Fabrikası — Video Üretim Pipeline\'ı',
-      'proj.icerikfabrikasi.subtitle': 'Senaryodan MP4\'e uçtan uca AI orkestrasyonu',
-      'proj.icerikfabrikasi.badge': 'Uçtan Uca AI',
-      'proj.icerikfabrikasi.desc': '9:16 dikey kısa-form video bölümlerinin üretimini otomatikleştiren Streamlit uygulaması. Gemini 2.5 Flash yazar, Together AI FLUX.1 Schnell görsel üreteci, InsightFace yüz değişimi, Playwright / HTML konuşma balonu kompozitörü ve MoviePy video birleştiricisini zincirler.',
-      'proj.icerikfabrikasi.h1': 'Story Bible → Screenwriter → Render Engine → Video Assembler (4 sekme)',
-      'proj.icerikfabrikasi.h2': '3 API anahtarlı Gemini rotasyonu + retry/backoff mimarisi',
-      'proj.icerikfabrikasi.h3': 'Per-episode manifest.json, atomik YAML yazımı, Türkçe slug',
-      'proj.icerikfabrikasi.h4': 'Opsiyonel InsightFace inswapper_128 yüz değişimi (CPU)',
-
-      /* --- Script-to-Sub --- */
-      'proj.scripttosub.subtitle': 'Türkçe video içerikleri için iki modlu altyazı orkestrasyonu',
-      'proj.scripttosub.badge': 'Hata Toleranslı AI',
-      'proj.scripttosub.desc': '<strong>Mod A</strong> (script-aware): Whisper sadece zamanlama kaynağı, görüntülenen metin her zaman kullanıcının yazdığı script. <strong>Mod B</strong> (autonomous): Whisper transkribe eder, Gemini Flash fonetik/TDK/sayı düzeltmesi yapar, kelime timestamp\'leri ile yeniden hizalanır. Demucs vokal izolasyonu + ASS render + FFmpeg libass ile piksel-mükemmel çıktı.',
-      'proj.scripttosub.h1': '3 anahtar × 3 model = 9 kombinasyonlu Gemini fallback matrisi',
-      'proj.scripttosub.h2': 'Akıllı hata sınıflandırması: 429 quota / 503 overload / 401 auth',
-      'proj.scripttosub.h3': 'Türkçe stemmer + yabancı kökenli özel isimler için genişletilebilir fonetik sözlük',
-      'proj.scripttosub.h4': '9 alt modüllü modüler yapı · tek kaynak yapılandırma',
-
-      /* --- Otonom WhatsApp CRM --- */
-      'proj.whatsappcrm.name': 'Otonom WhatsApp CRM & Satış Asistanı',
-      'proj.whatsappcrm.subtitle': 'Afinitem · n8n orkestrasyonlu, FastAPI\'ye taşınabilir otonom AI iş akışı',
-      'proj.whatsappcrm.badge': 'Otonom AI · Canlıda',
-      'proj.whatsappcrm.desc': 'Standart bir "soru-cevap" botundan öte; <strong>CRM ile entegre</strong>, asenkron çalışan ve kendi inisiyatifiyle ancak <strong>sıfır halüsinasyonla</strong> satış kapatabilen bir yapay zeka ekosistemi. Eksik veride fiyat uydurmaz — profili tamamlayana kadar müşteriyi yönlendirir ve CRM\'den doğrulanmış teklifi sunar.',
-      'proj.whatsappcrm.h1': '<strong>Şartlı satış + sıfır halüsinasyon:</strong> CRM doğrulamasıyla fiyat ve teklif üretir',
-      'proj.whatsappcrm.h2': '<strong>Asenkron veri madencisi:</strong> Ana sohbeti yavaşlatmadan arka planda karar değişikliklerini veritabanına işler',
-      'proj.whatsappcrm.h3': '<strong>Vision AI + belge tanıma:</strong> Dekont ve belgeleri okur, hukuki sınırları bilerek onayı insana bırakır',
-      'proj.whatsappcrm.h4': '<strong>Admin override:</strong> Bir temsilci sohbete dahil olduğunda AI kendini 45 dk askıya alır',
-
-      /* --- Otonom YouTube İçerik Fabrikası --- */
-      'proj.youtubefactory.name': 'Otonom YouTube İçerik Fabrikası',
-      'proj.youtubefactory.subtitle': 'Afinitem · Uçtan uca video üretim & yayınlama pipeline\'ı',
-      'proj.youtubefactory.badge': 'Uçtan Uca AI · Otomasyon',
-      'proj.youtubefactory.desc': 'İnsan müdahalesi olmadan çalışan, senaryo üretiminden YouTube\'a yayınlamaya kadar tüm süreci otomatize eden bir içerik üretim mimarisi. Gemini, Pixabay, TTS ve YouTube Data API\'ları <strong>tek bir n8n orkestrasyonunda</strong> zincirlenerek günlük/haftalık kadrajda kanal beslemesi gerçekleştirilir.',
-      'proj.youtubefactory.h1': 'AI destekli senaryo üretimi + TTS ile seslendirme ve segment zamanlama',
-      'proj.youtubefactory.h2': 'Gemini anahtar-kelime çıkarımı → Pixabay API üzerinden konuya uygun stok video toplama',
-      'proj.youtubefactory.h3': 'Döngüsel (loop) video birleştirme + altyazı + arka plan müziği entegrasyonu',
-      'proj.youtubefactory.h4': 'SEO uyumlu metadata (başlık, açıklama, etiket) + YouTube Data API ile otomatik yayınlama',
-
-      /* --- BERTurk --- */
-      'proj.berturk.name': 'BERTurk — Türkçe Duygu Analizi (Bitirme Projesi)',
-      'proj.berturk.subtitle': 'Otel yorumları · çok-modelli karşılaştırma · metrik bütünlüğü · XAI',
-      'proj.berturk.badge': 'Ar-Ge · Tamamlandı',
-      'proj.berturk.desc': 'Türkçe otel yorumları üzerinde üç sınıflı (negatif / nötr / pozitif) duygu analizi ve <strong>açıklanabilir AI (XAI)</strong> üzerine, iki kişilik tamamlanmış lisans bitirme projesi. Odak noktası yalnızca yüksek doğruluk değil; <strong>veri sızıntısını engelleyen dürüst bir değerlendirme çerçevesi</strong> kurmaktı: sentetik (yapay zekâ üretimi) örnekler yalnızca eğitim setinde tutuldu, test seti %100 gerçek kullanıcı yorumuyla izole edildi. Sentetik veri teste karıştığında metriğin yapay biçimde şiştiği (<em>metric leakage</em>) deneysel olarak gösterildi.',
-      'proj.berturk.h1': 'Dört Transformer mimarisinin eş protokolde karşılaştırılması (BERTurk · ELECTRA-tr · mBERT · XLM-RoBERTa)',
-      'proj.berturk.h2': '<code>ai_only_in_train</code> izolasyonu + üç yöntemli sızıntı denetimi (exact-match · normalized · Jaccard)',
-      'proj.berturk.h3': 'Sınıf dengesizliği için Weighted Cross Entropy + karşıtlık bağlaçlı 751 insan-yazımı nötr yorum',
-      'proj.berturk.h4': 'İstatistiksel doğrulama (multi-seed · McNemar · 5-fold CV) + LIME / SHAP ile dilbilimsel açıklanabilirlik',
-      'proj.berturk.h5': 'FastAPI + React tabanlı uçtan uca demo (tek yorum tahmini, LIME açıklaması, metrik panosu)',
 
       /* --- Full-Stack minor cards --- */
       'fs.intranet.name': 'Kurumsal İntranet Platformu',
@@ -350,7 +351,7 @@
       'nav.references': 'References',
       'nav.contact': 'Contact',
 
-      'hero.badge': 'Junior Software Engineer · Open to full-time roles',
+      'hero.badge': 'Software Engineer · Open to Full-Time Roles',
       'hero.role': 'Software Engineer · <span class="accent">Product, Backend & AI</span>',
       'hero.lede': 'I have shipped products across public, corporate, and start-up environments. I design scalable systems with Clean Architecture, React / React Native, FastAPI, and .NET 8; and multi-model AI workflows that combine Gemini, Whisper, and automation.',
       'hero.cta.projects': 'View Featured Projects',
@@ -363,28 +364,160 @@
       'about.kicker': '01 — About',
       'about.title': 'I care more about <span class="accent">product impact</span> than writing code for its own sake.',
       'about.p1': 'I\'m a Software Engineer who has delivered live systems end to end across public sector (T.C. Presidential Communications), corporate (Merzigo), and start-up (Afinitem) environments, spanning backend, frontend, and mobile.',
-      'about.availability': '<strong>Current status:</strong> I completed my Software Engineering degree in June 2026 and am open to <strong>full-time</strong> junior roles.',
+      'about.availability': '<strong>Current status:</strong> I completed my Software Engineering degree in June 2026 and am open to <strong>full-time</strong> roles.',
       'about.p2': 'On the corporate side, I build services with <strong>.NET 8, Clean Architecture, CQRS, and Ocelot</strong>; production-grade interfaces with <strong>React, React Native, TypeScript, React Query, Redux, and React Hook Form</strong>. I also design scalable workflows with <strong>FastAPI, PostgreSQL, Azure DevOps, and GitHub Actions</strong>, and fault-tolerant AI automations with <strong>Gemini, Whisper, OpenAI, and n8n</strong>.',
       'about.stat.gpa': 'GPA · 4.00',
       'about.stat.intern': 'Ecosystems<br><em class="stat__sub">Public · Corporate · Start-up</em>',
       'about.stat.shipped': 'Production Systems',
-      'about.stat.certs': 'Certificates & Programs',
+      'about.stat.certs': 'Patent & IEEE Publication<br><em class="stat__sub">Patent No: 2026/001506 · <a href="https://ieeexplore.ieee.org/document/11727897" target="_blank" rel="noopener">IEEE Xplore: 11727897</a></em>',
+
+      'filter.all': 'All',
+      'filter.live': 'Live Products',
+      'filter.mobile': 'Mobile',
+      'filter.enterprise': '.NET & Enterprise',
+      'filter.ai': 'AI & Automation',
+      'filters.label': 'Project filters',
+      'bento.live': 'Live Product · Web + Mobile',
+      'bento.kura.eyebrow': 'Afinitem · Product',
+      'bento.merzigo': 'Merzigo · Enterprise Engineering',
+      'bento.research': 'R&D · Hotel Sentiment Analysis + XAI',
+      'bento.badge.kura': 'Commercial Product · Private Repo',
+      'bento.badge.closed': 'Commercial Product · Closed Source',
+      'bento.badge.private': 'Commercial Product · Private Repo',
+      'bento.badge.rd': 'R&D · Open Source',
+      'bento.badge.nda': 'Enterprise · Closed Source (NDA)',
+      'bento.badge.public': 'Public Sector · Internal Use',
+      'bento.aria.derbygoal': 'Explore DerbyGoal architecture',
+      'bento.aria.derbygoal.visual': 'Open DerbyGoal image',
+      'bento.aria.startmetrics': 'Explore StartMetrics architecture',
+      'bento.aria.startmetrics.visual': 'Open StartMetrics image',
+      'bento.aria.vardiya-plani': 'Explore Shift Planner architecture',
+      'bento.aria.vardiya-plani.visual': 'Open Shift Planner image',
+      'bento.aria.kura': 'Explore Kura architecture',
+      'bento.aria.nasavior': 'Explore the Nasavior project',
+      'bento.aria.patent-ieee': 'Explore the patent and IEEE publication',
+      'bento.aria.whatsapp-crm': 'WhatsApp CRM case study',
+      'bento.aria.youtube-automation': 'Explore the YouTube content automation',
+      'bento.aria.script-to-sub': 'Explore Script-to-Sub architecture',
+      'bento.aria.merzigo-enterprise': 'Explore the enterprise system architecture',
+      'bento.aria.social-aid': 'Social Assistance Tracking System case study',
+      'bento.aria.belgem': 'Belgem WYSIWYG editor case study',
+      'bento.alt.derbygoal': 'DerbyGoal mobile game screen',
+      'bento.alt.startmetrics': 'StartMetrics product and analysis dashboard',
+      'bento.alt.vardiya-plani': 'Shift Planner mobile calendar screen',
+      'bento.alt.kura': 'Kura clean mobile placement screen',
+      'bento.alt.nasavior': 'Nasavior Mission Control ISS 0g combustion analysis',
+      'bento.alt.whatsapp-automation': 'Masked WhatsApp CRM screen for a corporate client',
+      'bento.alt.youtube-automation': 'YouTube automation workflow',
+      'bento.alt.script-to-sub': 'Script-to-Sub subtitle application',
+      'bento.m.orchestration': 'Orchestration',
+      'bento.m.assistant': 'Assistant',
+      'bento.m.crmdata': 'CRM data',
+      'bento.m.verticalvideo': 'vertical video',
+      'bento.m.story': 'story',
+      'bento.m.render': 'render',
+      'bento.m.geminifallback': 'Gemini fallback',
+      'bento.m.audio': 'audio',
+      'bento.m.api': 'API',
+      'bento.m.rest': 'REST',
+      'bento.m.access': 'access',
+      'bento.m.externaldeps': 'external deps',
+      'bento.m.clientside': 'client-side',
+      'bento.m.editor': 'editor',
+      'bento.preview': 'Web Preview',
+      'bento.aria.orbacle': 'Explore Orbacle architecture',
+      'bento.alt.orbacle': 'Orbacle mobile crystal ball screen',
+      'bento.orbacle.eyebrow': 'Mobile Product · iOS + Android',
+      'bento.orbacle.summary': 'A fully offline mystical divination app built with Expo SDK 54 and strict TypeScript. Layered, Reanimated-driven crystal ball, TR/EN interface and local history.',
+      'bento.m.sdk': 'SDK',
+      'bento.m.bilingual': 'bilingual',
+      'bento.m.offline': 'offline',
+      'bento.badge.soon': 'Coming Soon · Mobile',
+      'bento.open': 'Explore Architecture',
+      'bento.web': 'Open Website',
+      'bento.play': 'Google Play',
+      'bento.liveLink': 'Open Live Product',
+      'bento.ieee': 'View on IEEE Xplore',
+      'bento.repo': 'GitHub Repo',
+      'bento.nasa': 'NASA Space Apps',
+      'bento.liveApp': 'Open Live App',
+      'bento.local': 'Local application preview',
+      'bento.derby.summary': 'Ten game modes built on a verified dataset of 8,912 players and 6,240 clubs. Server-authoritative, cheat-resistant multiplayer runs on Ably hybrid push and Neon Postgres, with a deterministic seedable-PRNG game engine.',
+      'bento.derby.tag1': 'Ably Hybrid Push',
+      'bento.derby.tag2': 'Seedable PRNG Engine',
+      'bento.derby.metric1': 'players',
+      'bento.derby.metric2': 'game modes',
+      'bento.derby.metric3': 'online modes',
+      'bento.startmetrics.summary': '40% rules and ML: leakage-free Random Forest trained on 50,000 startup records (0.9305 ROC-AUC). 60% GPT-4o hybrid decision engine with PDF certification.',
+      'bento.startmetrics.metric1': 'startup records',
+      'bento.startmetrics.metric3': 'hybrid engine',
+      'bento.shift.title': 'Shift Planner',
+      'bento.shift.summary': 'A local-first shift planner that works without a network connection.',
+      'bento.shift.metric1': 'offline-first',
+      'bento.shift.metric2': 'export',
+      'bento.shift.metric3': 'tested',
+      'bento.kura.summary': 'Cascading placement and monorepo architecture for family-medicine assignments.',
+      'bento.kura.metric1': 'app packages',
+      'bento.kura.metric2': 'monorepo',
+      'bento.kura.metric3': 'FastAPI',
+      'bento.nasavior.summary': 'NASA Space Apps 2026 Galactic Problem Solver: a fire-safety atlas for 26 microgravity combustion experiments across ISS/Moon/Mars, with Rank-BM25 cited search and 98 pytest validation tests.',
+      'bento.nasavior.metric1': 'NASA experiments',
+      'bento.nasavior.metric2': 'measurements',
+      'bento.nasavior.metric3': 'tests',
+      'bento.patent.title': 'Patent & IEEE Xplore — Turkish Hotel Review Sentiment & XAI',
+      'bento.patent.summary': 'BERTurk and LIME/SHAP explainable AI for Turkish hotel-review sentiment analysis and fake-review detection. Official patent application no. 2026/001506.',
+      'bento.patent.metric1': 'patent no.',
+      'bento.patent.metric3': 'publication',
+      'bento.whatsapp.title': 'Autonomous WhatsApp CRM & Sales Assistant · Afinitem',
+      'bento.whatsapp.summary': 'An n8n + OpenAI + Supabase workflow designed to ground conditional sales steps in verified CRM data and avoid hallucinations.',
+      'bento.video.summary': 'End-to-end 9:16 vertical video automation with Gemini 2.5 Flash, FLUX.1 Schnell, InsightFace, and MoviePy.',
+      'bento.script.title': 'Script-to-Sub — Dual-Mode Turkish Subtitle Orchestration',
+      'bento.script.summary': 'Turkish subtitle generation with faster-whisper, Demucs v4, a 3×3 Gemini Flash fallback matrix, and FFmpeg libass.',
+      'bento.enterprise.title': 'YouTube Channel Management API & Operations Platform',
+      'bento.enterprise.summary': '.NET 8, Clean Architecture, CQRS, Ocelot API Gateway, Cloudflare R2/S3 presigned URLs, and state-machine approval workflows.',
+      'bento.enterprise.metric2': 'presigned upload',
+      'bento.enterprise.metric3': 'architecture',
+      'bento.social.title': 'Social Assistance Tracking System · T.C. Presidential Communications',
+      'bento.social.summary': 'An RBAC-based application lifecycle and internal tracking platform built with Django 5, DRF, and React 18.',
+      'bento.belgem.title': 'Belgem · Secure Client-Side WYSIWYG Editor',
+      'bento.belgem.summary': 'A dependency-free Vanilla JS document editor for T.C. Presidential Communications, designed around institutional data security.',
+      'bento.script.metric2': 'processing modes',
+      'bento.video.title': 'YouTube Content Factory — Video Production Pipeline',
+      'cert.featured': 'Selected Highlights',
+      'cert.archive': 'View Other Certificates (10)',
+      'cert.nasa': '<strong>NASA Space Apps Challenge 2026 — Galactic Problem Solver</strong><em>Nasavior · NASA</em>',
+      'case.close': 'Close case study',
+      'case.previous': 'Previous screenshot',
+      'case.next': 'Next screenshot',
+      'case.screenshots': 'Project screenshots',
+      'case.links': 'Project links',
+      'case.architecture': 'System Architecture',
+      'case.problemTitle': 'The Hardest Engineering Problem Solved',
+      'lightbox.close': 'Close image',
+      'a11y.home': 'Home',
+      'a11y.lang': 'Language selector',
+      'a11y.theme': 'Toggle theme',
+      'a11y.menu': 'Open/close menu',
+      'a11y.scroll': 'Scroll down',
+      'a11y.preview': 'Image preview',
+      'a11y.top': 'Back to top',
+      'case.zoom': 'Enlarge image',
 
       'exp.kicker': '02 — Experience',
       'exp.title': 'End-to-end development · <span class="accent">backend to mobile</span>.',
       'exp.role.intern': 'Software Intern',
-      'exp.role.dev': 'Software Developer',
+      'exp.role.dev': 'Software Engineer',
       'exp.role.afinitem': 'Software Developer',
       'exp.role.gdg': 'Project Coordinator · Core Team',
-      'date.mar2026now': 'Jan 2026 — Mar 2026',
-      'date.jun2026now': 'Mar 2026 — Oct 2026',
+      'date.mar2026now': 'Mar 2026 — Jun 2026',
+      'date.jun2026now': 'Jun 2026 — Oct 2026',
       'date.oct2025now': 'Oct 2025 — Jun 2026',
 
       /* --- experience items --- */
-      'exp.merzigo.loc': 'Istanbul · Remote · Part-time',
+      'exp.merzigo.loc': 'Istanbul · Remote · Software Intern',
       'exp.merzigo.company': 'Merzigo',
-      'exp.merzigo.intern.desc': 'Built the backend backbone of intranet services with .NET 8, C#, and PostgreSQL under Clean Architecture and CQRS. On Ocelot API Gateway, I managed multi-environment routing, asynchronous data flows for SuccessFactors API integration, EF Core 8 migration processes, and role-based authorization / TreeView filtering scenarios. I also contributed to clean, maintainable code delivery through Azure DevOps, pull requests, and StyleCop discipline.',
-      'exp.merzigo.dev.desc': 'I worked on helpdesk and corporate operations platforms, building state-machine-based approval flows, audit-trail architecture, event-driven notifications, and category-based task assignment mechanisms. Using React, TypeScript, and modern frontend practices, I delivered reusable interfaces with React Query, Redux, React Hook Form, i18n, Ant Design, and Tailwind CSS; migrated legacy JS/JSX screens to TSX; designed secure file-upload flows; and strengthened the user experience with URL-based filtering, search, and pagination.',
+      'exp.merzigo.intern.desc': 'From the first weeks of my internship, I took production-level ownership, performed full-time developer responsibilities, and transitioned to a full-time role in June. I built the backend backbone of intranet services with .NET 8, C#, and PostgreSQL under Clean Architecture and CQRS. On Ocelot API Gateway, I managed multi-environment routing, asynchronous data flows for SuccessFactors API integration, EF Core 8 migration processes, and role-based authorization / TreeView filtering scenarios. I also contributed to clean, maintainable code delivery through Azure DevOps, pull requests, and StyleCop discipline.',
+      'exp.merzigo.dev.desc': 'I worked on helpdesk and corporate operations platforms, building state-machine-based approval flows, audit-trail architecture, event-driven notifications, and category-based task assignment mechanisms. Using React, TypeScript, and modern frontend practices, I delivered reusable interfaces with React Query, Redux, React Hook Form, i18n, Ant Design, and Tailwind CSS; migrated legacy JS/JSX screens to TSX; designed secure file-upload flows; and strengthened the user experience with URL-based filtering, search, and pagination. I optimized bandwidth for large-file transfers with Cloudflare R2 / S3 presigned URLs and integrated Claude Code + MCP + Agentic AI workflows into development.',
       'exp.merzigo.dev.loc': 'Istanbul · Remote · Full-time',
       'exp.merzigo.dev.company': 'Merzigo',
       'exp.afinitem.loc': 'Istanbul · On-site · Part-time',
@@ -468,16 +601,7 @@
       'cert.finance': '<strong>Finance for Entrepreneurs</strong><em>AI & Technology Academy · 2026</em>',
       'cert.law': '<strong>Law for Entrepreneurs</strong><em>AI & Technology Academy · 2026</em>',
       'cert.hr': '<strong>HR for Entrepreneurs</strong><em>AI & Technology Academy · 2026</em>',
-      'cert.gpm': '<strong>Google Project Management Professional Certificate</strong><em>Google · 2026</em>',
-      'cert.gpmagile': '<strong>Agile Project Management</strong><em>Google · 2026</em>',
-      'cert.gpmcapstone': '<strong>Project Management Capstone: Applying Project Management in the Real World</strong><em>Google · 2026</em>',
-      'cert.gpmexecute': '<strong>Project Execution: Running the Project</strong><em>Google · 2026</em>',
-      'cert.gpmplan': '<strong>Project Planning: Putting It All Together</strong><em>Google · 2026</em>',
-      'cert.pm': '<strong>Foundations of Project Management</strong><em>Google · Coursera · 2026</em>',
-      'cert.entrep': '<strong>Fundamentals of Entrepreneurship</strong><em>AI & Technology Academy · 2026</em>',
-      'cert.finance': '<strong>Finance for Entrepreneurs</strong><em>AI & Technology Academy · 2026</em>',
-      'cert.law': '<strong>Law for Entrepreneurs</strong><em>AI & Technology Academy · 2026</em>',
-      'cert.hr': '<strong>HR for Entrepreneurs</strong><em>AI & Technology Academy · 2026</em>',
+      'cert.gpm': '<strong>Google Project Management Professional Certificate</strong><em>Google · 2026</em><small>5 Specialization Modules: Foundations, Planning, Execution, Agile, Applied Project</small>',
       'cert.leadership': '<strong>Fundamentals of Leadership Program</strong><em>BireBir Human Academy · 2026</em>',
       'cert.technova': '<strong>TechNova Summit Organization Certificate</strong><em>GDG on Campus Istinye · 2025</em>',
 
@@ -505,133 +629,11 @@
 
       'contact.kicker': '07 — Contact',
       'contact.title': 'Want to work together? <span class="accent">I\'m open.</span>',
-      'contact.lede': 'For junior full-time roles, freelance work, and technical collaboration, email is the fastest way to reach me.',
+      'contact.lede': 'For full-time roles, freelance work, and technical collaboration, email is the fastest way to reach me.',
       'contact.label.email': 'Email',
-      'contact.label.phone': 'Phone',
 
       'footer.copy': '© <span id="year"></span> Muhammed Esat Demir. All rights reserved.',
       'footer.built': 'Istanbul, Türkiye',
-
-      /* --- projects: shared phase labels --- */
-      'proj.phase.live': 'Phase 01 · Live',
-      'proj.phase.soon': 'Phase 01 · Coming Soon',
-      'proj.phase.ent': 'Phase 02 · Enterprise Architecture',
-      'proj.phase.deep': 'Phase 03 · Deep Tech',
-
-      /* --- DerbyGoal --- */
-      'proj.derby.subtitle': 'A football card & prediction game with 10 game modes built on a dataset of 8,912 players · Web · derbygoal.com',
-      'proj.derby.badge': 'Live · Online Multiplayer',
-      'proj.derby.desc': 'A digital football game offering <strong>10 game modes</strong> on a dataset of 8,912 players and 6,240 clubs, playable hot-seat, against bots, <strong>and in real-time online</strong>. Nine modes run <strong>server-authoritative</strong> online (the correct answer never leaks to the client until reveal = anti-cheat protection), built on a mode-agnostic multiplayer backbone combining Neon Postgres + Ably hybrid push.',
-      'proj.derby.h1': 'Next.js 14 App Router · TypeScript · pure-TS event-sourced game engine (seedable PRNG)',
-      'proj.derby.h2': 'Server-authoritative online: atomic matchmaking, optimistic-lock (version), version-based GET',
-      'proj.derby.h3': 'Ably hybrid push + Neon Postgres + Better-Auth · invite a friend (private match link)',
-      'proj.derby.h4': 'Data pipeline: a validated dataset scraped from the Transfermarkt JSON API across ~34K requests',
-
-      /* --- Vardiya Planı --- */
-      'proj.vardiya.subtitle': 'A local-first mobile app for shift workers · live on Google Play',
-      'proj.vardiya.badge': 'Google Play · Android',
-      'proj.vardiya.desc': 'A local-first, network-independent React Native / Expo app live on Google Play. It generates monthly shifts from cyclic templates, handles cycle-continuity math across month transitions, supports range revision / locked-day protection, and ships with unit tests written in Vitest.',
-      'proj.vardiya.h1': 'Zustand store · synchronous hydration from a file repository',
-      'proj.vardiya.h2': 'Custom scheduling engine: cycle-offset math, overnight (past-midnight) shift rule',
-      'proj.vardiya.h3': 'Light / dark theme, Turkish-aware string handling and CSV export',
-      'proj.vardiya.h4': 'Vitest unit tests and an interface-based repository (File + Memory)',
-
-      /* --- Kura — Afinitem --- */
-      'proj.kura.name': 'Kura — Afinitem',
-      'proj.kura.subtitle': 'Family-medicine supplementary placement (lottery) platform · Web + Mobile',
-      'proj.kura.badge': 'Web + iOS + Android',
-      'proj.kura.desc': 'An end-to-end platform that ingests the official physician list and the open-position list, collects ranked preferences from physicians, and runs a dynamic placement simulation using <strong>cascading assignment</strong> logic. A single monorepo of three application packages: a FastAPI backend, a web frontend, and a React Native mobile app.',
-      'proj.kura.h1': 'Monorepo: FastAPI backend · Web frontend · React Native mobile',
-      'proj.kura.h2': 'Dynamic cascading placement algorithm',
-      'proj.kura.h3': 'CSV + PDF admin imports, term lifecycle management',
-      'proj.kura.h4': 'Async workflow for I/O-bound requests with Async SQLAlchemy + httpx',
-
-      /* --- Orbacle --- */
-      'proj.orbacle.subtitle': 'A minimalist mystical divination mobile app · iOS / Android',
-      'proj.orbacle.badge': 'iOS + Android',
-      'proj.orbacle.desc': 'A fully offline mobile product built with Expo SDK 54 and strict TypeScript. Store-ready with a Reanimated-based animated crystal ball, full i18n (TR/EN), AsyncStorage history, accessibility attributes, and an EAS build pipeline.',
-      'proj.orbacle.h1': 'Expo SDK 54 · React 19 · strict TypeScript',
-      'proj.orbacle.h2': 'Layered animated orb with Reanimated 4 (idle pulse + opening sequence)',
-      'proj.orbacle.h3': 'Bilingual, local history on AsyncStorage, full accessibility',
-      'proj.orbacle.h4': 'EAS build profiles (development / preview / production)',
-
-      /* --- YouTube Kanal Yönetimi API --- */
-      'proj.ytapi.name': 'YouTube Channel Management API',
-      'proj.ytapi.subtitle': 'Merzigo · Enterprise REST API for content management',
-      'proj.ytapi.badge': 'Enterprise / Merzigo',
-      'proj.ytapi.desc': 'A RESTful API for listing, filtering, sorting YouTube channels in a database and handling Excel / CSV import-export operations. A layered API · Application · Domain · Infrastructure architecture following <strong>Clean Architecture</strong> principles, with FluentValidation, CsvHelper, ClosedXML, and Swagger integrations.',
-      'proj.ytapi.h1': 'DI · Repository pattern · xUnit unit tests',
-      'proj.ytapi.h2': 'Bulk file- and folder-based CSV / Excel import, filtered export',
-      'proj.ytapi.h3': 'Data validation with FluentValidation; global error middleware',
-      'proj.ytapi.h4': '12 endpoints, pagination + search + filtering + sorting',
-
-      /* --- Sosyal Yardım Takip Sistemi --- */
-      'proj.sosyalyardim.name': 'Social Aid Tracking System',
-      'proj.sosyalyardim.subtitle': 'T.C. Presidential Communications · Full-stack application management',
-      'proj.sosyalyardim.badge': 'Government / Presidency',
-      'proj.sosyalyardim.desc': 'A <strong>full-stack application</strong> I built during my internship at the Presidential Communications IT Department, based on Django REST Framework + React + Material-UI for the digital management of social aid applications. Four roles (Admin / Social Worker / Aid Recipient / Volunteer), JWT authentication, and application lifecycle management.',
-      'proj.sosyalyardim.h1': 'Django 5 · DRF · PostgreSQL · JWT · role-based access control (RBAC)',
-      'proj.sosyalyardim.h2': 'React 18 · Material-UI · Context API · Axios',
-      'proj.sosyalyardim.h3': 'Application lifecycle: Pending → Under Review → Approved / Rejected / Returned',
-      'proj.sosyalyardim.h4': 'Delivered for internal use (deployment on public infrastructure is managed by the department)',
-
-      /* --- Belgem --- */
-      'proj.belgem.subtitle': 'A secure WYSIWYG editor for T.C. Presidential Communications',
-      'proj.belgem.badge': 'Government / Presidency',
-      'proj.belgem.desc': 'A secure, client-side, server-independent WYSIWYG text editor built on <strong>pure JavaScript (Vanilla JS)</strong> for the Presidential Communications office. Designed for corporate data security and digital document management needs.',
-      'proj.belgem.h1': 'A secure, server-independent editor running fully client-side',
-      'proj.belgem.h2': 'UI and text processing customized to corporate needs',
-      'proj.belgem.h3': 'Minimal dependencies — a maintenance and security advantage',
-
-      /* --- İçerik Fabrikası --- */
-      'proj.icerikfabrikasi.name': 'Content Factory — Video Production Pipeline',
-      'proj.icerikfabrikasi.subtitle': 'End-to-end AI orchestration from script to MP4',
-      'proj.icerikfabrikasi.badge': 'End-to-End AI',
-      'proj.icerikfabrikasi.desc': 'A Streamlit app that automates the production of 9:16 vertical short-form video episodes. It chains Gemini 2.5 Flash as the writer, the Together AI FLUX.1 Schnell image generator, InsightFace face swapping, a Playwright / HTML speech-bubble compositor, and a MoviePy video assembler.',
-      'proj.icerikfabrikasi.h1': 'Story Bible → Screenwriter → Render Engine → Video Assembler (4 tabs)',
-      'proj.icerikfabrikasi.h2': 'Gemini rotation across 3 API keys + retry/backoff architecture',
-      'proj.icerikfabrikasi.h3': 'Per-episode manifest.json, atomic YAML writes, Turkish slugs',
-      'proj.icerikfabrikasi.h4': 'Optional InsightFace inswapper_128 face swap (CPU)',
-
-      /* --- Script-to-Sub --- */
-      'proj.scripttosub.subtitle': 'Dual-mode subtitle orchestration for Turkish video content',
-      'proj.scripttosub.badge': 'Fault-Tolerant AI',
-      'proj.scripttosub.desc': '<strong>Mode A</strong> (script-aware): Whisper is used only as a timing source, while the displayed text is always the user-written script. <strong>Mode B</strong> (autonomous): Whisper transcribes, Gemini Flash applies phonetic/TDK/number corrections, and the result is re-aligned using word timestamps. Pixel-perfect output via Demucs vocal isolation + ASS rendering + FFmpeg libass.',
-      'proj.scripttosub.h1': '3 keys × 3 models = a 9-combination Gemini fallback matrix',
-      'proj.scripttosub.h2': 'Smart error classification: 429 quota / 503 overload / 401 auth',
-      'proj.scripttosub.h3': 'Turkish stemmer + an extensible phonetic dictionary for foreign-origin proper nouns',
-      'proj.scripttosub.h4': 'Modular structure with 9 sub-modules · single-source configuration',
-
-      /* --- Otonom WhatsApp CRM --- */
-      'proj.whatsappcrm.name': 'Autonomous WhatsApp CRM & Sales Assistant',
-      'proj.whatsappcrm.subtitle': 'Afinitem · An autonomous AI workflow orchestrated with n8n, portable to FastAPI',
-      'proj.whatsappcrm.badge': 'Autonomous AI · Live',
-      'proj.whatsappcrm.desc': 'More than a standard "Q&A" bot; an AI ecosystem that is <strong>integrated with the CRM</strong>, runs asynchronously, and can close sales on its own initiative yet <strong>with zero hallucination</strong>. It never makes up a price when data is missing — it guides the customer until the profile is complete, then presents a CRM-verified offer.',
-      'proj.whatsappcrm.h1': '<strong>Conditional selling + zero hallucination:</strong> generates prices and offers with CRM verification',
-      'proj.whatsappcrm.h2': '<strong>Asynchronous data miner:</strong> writes decision changes to the database in the background without slowing down the main chat',
-      'proj.whatsappcrm.h3': '<strong>Vision AI + document recognition:</strong> reads receipts and documents, and — aware of legal boundaries — leaves approval to a human',
-      'proj.whatsappcrm.h4': '<strong>Admin override:</strong> when an agent joins the chat, the AI suspends itself for 45 minutes',
-
-      /* --- Otonom YouTube İçerik Fabrikası --- */
-      'proj.youtubefactory.name': 'Autonomous YouTube Content Factory',
-      'proj.youtubefactory.subtitle': 'Afinitem · End-to-end video production & publishing pipeline',
-      'proj.youtubefactory.badge': 'End-to-End AI · Automation',
-      'proj.youtubefactory.desc': 'A content production architecture that runs without human intervention, automating the entire process from script generation to publishing on YouTube. The Gemini, Pixabay, TTS, and YouTube Data APIs are chained <strong>within a single n8n orchestration</strong> to feed a channel on a daily/weekly cadence.',
-      'proj.youtubefactory.h1': 'AI-assisted script generation + TTS voiceover and segment timing',
-      'proj.youtubefactory.h2': 'Gemini keyword extraction → collecting topic-relevant stock video via the Pixabay API',
-      'proj.youtubefactory.h3': 'Looped video assembly + subtitles + background music integration',
-      'proj.youtubefactory.h4': 'SEO-friendly metadata (title, description, tags) + automatic publishing via the YouTube Data API',
-
-      /* --- BERTurk --- */
-      'proj.berturk.name': 'BERTurk — Turkish Sentiment Analysis (Capstone Project)',
-      'proj.berturk.subtitle': 'Hotel reviews · multi-model comparison · metric integrity · XAI',
-      'proj.berturk.badge': 'R&D · Completed',
-      'proj.berturk.desc': 'A completed two-person undergraduate capstone project on three-class (negative / neutral / positive) sentiment analysis and <strong>explainable AI (XAI)</strong> over Turkish hotel reviews. The focus was not only high accuracy but <strong>building an honest evaluation framework that prevents data leakage</strong>: synthetic (AI-generated) samples were kept only in the training set, and the test set was isolated with 100% real user reviews. We experimentally demonstrated that when synthetic data leaks into the test set, the metric is artificially inflated (<em>metric leakage</em>).',
-      'proj.berturk.h1': 'Comparing four Transformer architectures under an identical protocol (BERTurk · ELECTRA-tr · mBERT · XLM-RoBERTa)',
-      'proj.berturk.h2': '<code>ai_only_in_train</code> isolation + three-method leakage audit (exact-match · normalized · Jaccard)',
-      'proj.berturk.h3': 'Weighted Cross Entropy for class imbalance + 751 human-written neutral reviews with contrastive conjunctions',
-      'proj.berturk.h4': 'Statistical validation (multi-seed · McNemar · 5-fold CV) + linguistic explainability with LIME / SHAP',
-      'proj.berturk.h5': 'End-to-end FastAPI + React demo (single-review prediction, LIME explanation, metric dashboard)',
 
       /* --- Full-Stack minor cards --- */
       'fs.intranet.name': 'Corporate Intranet Platform',
@@ -675,8 +677,407 @@
     }
   };
 
+  const projectCases = {
+    'derbygoal': {
+      images: ['assets/images/projects/derbygoal-01.webp', 'assets/images/projects/derbygoal-13.webp', 'assets/images/projects/derbygoal-03.webp'],
+      links: [
+        { href: 'https://derbygoal.com', label: { tr: 'Canlı web ürünü', en: 'Live web product' } },
+        { href: 'https://play.google.com/store/apps/details?id=com.derbygoal.app', label: { tr: 'Google Play', en: 'Google Play' } }
+      ],
+      flow: {
+        tr: ['Oyuncu|Hesap ve maç hamleleri', 'Saf TS motoru|Seed’li, deterministik state', 'Sunucu-otoriteli API|Atomik hamle doğrulama', 'Ably + Neon|Canlı yayın ve kalıcılık'],
+        en: ['Player|Account and match actions', 'Pure TS engine|Seeded, deterministic state', 'Server-authoritative API|Atomic move validation', 'Ably + Neon|Realtime events and persistence']
+      },
+      copy: {
+        tr: {
+          eyebrow: 'Canlı Ürün · Next.js + TypeScript',
+          title: 'DerbyGoal',
+          summary: '8.912 oyuncu ve 6.240 kulüp verisi üzerinde 10 oyun modlu futbol kartı ve tahmin oyunu. Dokuz mod gerçek zamanlı, sunucu-otoriteli multiplayer olarak çalışır.',
+          problem: 'Online maçlarda doğru cevabın istemciye erken sızmasını ve aynı anda gelen hamlelerin durumu bozmasını önlemek. Oyun motoru, atomik matchmaking, optimistic-lock sürüm kontrolü ve Ably push akışıyla hileye dayanıklı oturumlar tasarlandı.'
+        },
+        en: {
+          eyebrow: 'Live Product · Next.js + TypeScript',
+          title: 'DerbyGoal',
+          summary: 'A football card and prediction game with 10 modes, built on data for 8,912 players and 6,240 clubs. Nine modes run as real-time, server-authoritative multiplayer.',
+          problem: 'Preventing answers from leaking to clients before reveal and avoiding state corruption from concurrent moves. The game engine combines atomic matchmaking, optimistic-lock version checks, and Ably push for cheat-resistant sessions.'
+        }
+      }
+    },
+    'orbacle': {
+      images: [1, 2, 3, 4, 5, 6, 7, 8].map(n => `assets/images/projects/orbacle-0${n}.webp`),
+      links: [],
+      flow: {
+        tr: ['Kullanıcı|Soru ve dokunuş', 'Reanimated küre|Açılış sekansı ve nabız', 'Yerel içerik|Çevrimdışı, TR/EN', 'AsyncStorage|Yerel geçmiş'],
+        en: ['User|Question and touch', 'Reanimated orb|Opening sequence and pulse', 'Local content|Offline, TR/EN', 'AsyncStorage|Local history']
+      },
+      copy: {
+        tr: {
+          eyebrow: 'Mobil Ürün · Expo + TypeScript',
+          title: 'Orbacle',
+          summary: 'Expo SDK 54 ve katı tipli TypeScript ile geliştirilmiş, tamamen çevrim dışı çalışan minimalist kehanet uygulaması. Reanimated tabanlı kristal küre, TR/EN arayüz, yerel geçmiş ve EAS derleme profilleri içerir.',
+          problem: 'Ağ bağlantısı olmadan akıcı, katmanlı animasyonu erişilebilirlik ve iki dilli arayüzle birlikte korumak. Küre animasyonu Reanimated 4 ile yönetilir; yanıt geçmişi AsyncStorage üzerinde yerel olarak tutulur ve EAS profilleriyle geliştirme, ön izleme ve canlı sürümler ayrıştırılır.'
+        },
+        en: {
+          eyebrow: 'Mobile Product · Expo + TypeScript',
+          title: 'Orbacle',
+          summary: 'A fully offline minimalist divination app built with Expo SDK 54 and strict TypeScript. It features a Reanimated crystal ball, a TR/EN interface, local history, and EAS build profiles.',
+          problem: 'Keeping fluid, layered animation together with accessibility and a bilingual interface without any network connection. The orb is driven by Reanimated 4, answer history is stored locally in AsyncStorage, and EAS profiles separate development, preview, and production builds.'
+        }
+      }
+    },
+    'startmetrics': {
+      images: ['assets/images/projects/startmetrics-03.webp', 'assets/images/projects/startmetrics-10.webp'],
+      links: [
+        { href: 'https://start-metrics.vercel.app/', label: { tr: 'Canlı ürünü aç', en: 'Open live product' } },
+        { href: 'https://github.com/YZTABOOTCAMPGROUP123/StartMetrics', label: { tr: 'GitHub Repo', en: 'GitHub repository' } }
+      ],
+      flow: {
+        tr: ['50K veri seti|Girişim kayıtları', 'Random Forest|Risk sınıflandırma modeli', 'GPT-4o|Kanıta dayalı açıklama', 'Risk çıktısı|Skor ve gerekçeler'],
+        en: ['50K dataset|Startup records', 'Random Forest|Risk classification model', 'GPT-4o|Evidence-based explanation', 'Risk output|Score and rationale']
+      },
+      copy: {
+        tr: {
+          eyebrow: 'Canlı Ürün · Makine Öğrenmesi + LLM',
+          title: 'StartMetrics',
+          summary: '%40 kural tabanlı değerlendirme ve sızıntısız Random Forest (50.000 girişim verisi, 0.9305 ROC-AUC); %60 GPT-4o hibrit karar motoru ve PDF sertifikasyonu.',
+          problem: 'İstatistiksel risk skorunu kullanıcıya anlaşılır ve kanıta dayalı bir değerlendirmeye dönüştürmek. Sızıntısız Random Forest skoru ile GPT-4o karar/anlatım katmanı ayrıştırıldı; sonuç PDF sertifikasyonuna bağlandı.'
+        },
+        en: {
+          eyebrow: 'Live Product · Machine Learning + LLM',
+          title: 'StartMetrics',
+          summary: '40% rules and leakage-free Random Forest (50,000 startup records, 0.9305 ROC-AUC); a 60% GPT-4o hybrid decision engine with PDF certification.',
+          problem: 'Turning statistical risk into an understandable, evidence-based assessment. Leakage-free Random Forest scoring is separated from the GPT-4o decision and narrative layer, with results attached to PDF certification.'
+        }
+      }
+    },
+    'vardiya-plani': {
+      images: ['assets/images/projects/vardiya-plani-01.webp', 'assets/images/projects/vardiya-plani-02.webp', 'assets/images/projects/vardiya-plani-03.webp'],
+      links: [
+        { href: 'https://play.google.com/store/apps/details?id=com.demrivo.vardiyaplani', label: { tr: 'Google Play uygulaması', en: 'Google Play app' } },
+        { href: 'https://muhammedesatdemir.github.io/vardiya_plani/', label: { tr: 'Canlı web önizleme', en: 'Live web preview' } }
+      ],
+      flow: {
+        tr: ['Vardiya şablonu|Tekrarlanan gün düzeni', 'Cycle motoru|Ay sınırı ofseti', 'Yerel repository|Dosya ve bellek depoları', 'Takvim + CSV|Çevrimdışı plan ve aktarım'],
+        en: ['Shift template|Recurring day pattern', 'Cycle engine|Month-boundary offsets', 'Local repository|File and memory stores', 'Calendar + CSV|Offline plan and export']
+      },
+      copy: {
+        tr: {
+          eyebrow: 'Google Play · React Native + Expo',
+          title: 'Vardiya Planı',
+          summary: 'Vardiyalı çalışanlar için çevrimdışı kullanılabilen, aylık takvim ve CSV dışa aktarımı sunan local-first mobil uygulama.',
+          problem: 'Ay sınırlarında döngü (cycle) sürekliliğini korurken elle düzenlenen aralıkları ve kilitlenmiş günleri bozmamak. Hesaplama motoru ay geçişi ofsetini temel alır; File ve Memory repository arayüzleriyle aynı iş mantığı test edilebilir.'
+        },
+        en: {
+          eyebrow: 'Google Play · React Native + Expo',
+          title: 'Shift Planner',
+          summary: 'A local-first mobile app for shift workers, with offline monthly calendars and CSV export.',
+          problem: 'Maintaining shift-cycle continuity across month boundaries without overwriting manually revised ranges or locked days. The scheduling engine uses cycle offsets, while File and Memory repository implementations keep the business logic testable.'
+        }
+      }
+    },
+    'kura': {
+      images: ['assets/images/projects/kura-main.webp', 'assets/images/projects/kura-01.webp', 'assets/images/projects/kura-02.webp'],
+      links: [],
+      flow: {
+        tr: ['Resmi listeler|Hekimler ve pozisyonlar', 'Tercih toplama|Sıralı seçimler', 'Cascading atama|Kontenjana göre yerleştirme', 'Web + mobil|Ortak iş kuralları'],
+        en: ['Official lists|Physicians and positions', 'Preference intake|Ranked choices', 'Cascading placement|Capacity-aware assignment', 'Web + mobile|Shared business rules']
+      },
+      copy: {
+        tr: {
+          eyebrow: 'Ticari Ürün · Özel Repo · Afinitem',
+          title: 'Kura — Afinitem',
+          summary: 'Resmi hekim ve boş pozisyon listelerinden tercih toplayıp dinamik zincirleme yerleştirme yapan; FastAPI, web ve mobil paketlerini tek monorepo içinde sunan platform.',
+          problem: 'Sıralı tercihleri, pozisyon kontenjanlarını ve her atamanın sonraki tercihleri etkilediği cascading davranışını tutarlı biçimde çözmek. İş akışı asenkron API ve merkezi atama mantığı çevresinde düzenlenerek web ve mobil istemcilerin aynı kuralları kullanması sağlandı.'
+        },
+        en: {
+          eyebrow: 'Commercial Product · Private Repository · Afinitem',
+          title: 'Kura — Afinitem',
+          summary: 'A platform that collects preferences from official physician and open-position lists, then runs cascading placement across FastAPI, web, and mobile packages in one monorepo.',
+          problem: 'Resolving ranked preferences and position capacity consistently when each assignment changes the options available to later participants. The workflow centers on asynchronous APIs and shared placement logic so web and mobile clients follow the same rules.'
+        }
+      }
+    },
+    'nasavior': {
+      images: ['assets/images/projects/nasavior-mission-control.webp'],
+      links: [
+        { href: 'https://nasavior.streamlit.app/', label: { tr: 'Canlı Uygulama', en: 'Live application' } },
+        { href: 'https://www.spaceappschallenge.org/2026/find-a-team/nasavior', label: { tr: 'NASA Space Apps', en: 'NASA Space Apps' } },
+        { href: 'https://github.com/muhammedesatdemir/nasavior', label: { tr: 'GitHub Repo', en: 'GitHub repository' } }
+      ],
+      flow: {
+        tr: ['NASA PSI / NTRS|Deney kaynakları', 'Atıflı arama|Rank-BM25 ve referanslar', 'Ortam filtreleri|Veri boşluğu analizi', 'ISS · Ay · Mars|Yangın güvenliği atlası'],
+        en: ['NASA PSI / NTRS|Experiment sources', 'Cited search|Rank-BM25 and references', 'Environment filters|Data-gap analysis', 'ISS · Moon · Mars|Fire-safety atlas']
+      },
+      copy: {
+        tr: {
+          eyebrow: 'NASA Space Apps Challenge 2026 · Galactic Problem Solver',
+          title: 'Nasavior',
+          summary: '26 NASA yanma deneyini ve 55 ölçümü ISS, Ay ve Mars koşullarına göre özetleyen, sıralayan ve yorumlayan yangın güvenliği atlası.',
+          problem: 'Farklı kaynaklardaki deney verilerini uzay ortamına göre karşılaştırılabilir ve izlenebilir tutmak. Kaynak atıflı rank-bm25 araması, veri boşluğu analizi ve 98 otomatik test ile sonuçların doğrulanabilirliği korundu.'
+        },
+        en: {
+          eyebrow: 'NASA Space Apps Challenge 2026 · Galactic Problem Solver',
+          title: 'Nasavior',
+          summary: 'A fire-safety atlas that summarizes, ranks, and interprets 26 NASA combustion experiments and 55 measurements for ISS, Moon, and Mars conditions.',
+          problem: 'Making experiments from different sources comparable across space environments while keeping every result traceable. Cited rank-bm25 search, data-gap analysis, and 98 automated tests support verifiable results.'
+        }
+      }
+    },
+    'patent-ieee': {
+      images: [],
+      links: [
+        { href: 'https://ieeexplore.ieee.org/document/11727897', label: { tr: 'IEEE Xplore Bildiri', en: 'IEEE Xplore paper' } },
+        { href: 'https://github.com/muhammedesatdemir/turkish-hotel-sentiment-xai', label: { tr: 'GitHub Repo', en: 'GitHub repository' } }
+      ],
+      flow: {
+        tr: ['Araştırma|Yöntem ve kanıt', 'Patent başvurusu|2026/001506', 'Hakemli yayın|IEEE çalışması', 'IEEE Xplore|Belge 11727897'],
+        en: ['Research|Method and evidence', 'Patent application|2026/001506', 'Peer-reviewed paper|IEEE publication', 'IEEE Xplore|Document 11727897']
+      },
+      copy: {
+        tr: {
+          eyebrow: 'Patent No: 2026/001506 · IEEE Xplore: 11727897',
+          title: 'Türkçe Otel Yorumları Duygu Analizi & XAI',
+          summary: 'BERTurk ve LIME/SHAP tabanlı açıklanabilir yapay zeka ile duygu analizi ve sahte yorum tespiti; Patent Başvuru No: 2026/001506.',
+          problem: 'Model kararlarını yorumlanabilir hale getirirken Türkçe otel yorumlarındaki sahte içerikleri tespit etmek. BERTurk sınıflandırması LIME/SHAP açıklamalarıyla desteklenir ve araştırma çıktısı IEEE Xplore bildirisiyle yayınlanmıştır.'
+        },
+        en: {
+          eyebrow: 'Patent No: 2026/001506 · IEEE Xplore: 11727897',
+          title: 'Turkish Hotel Review Sentiment Analysis & XAI',
+          summary: 'BERTurk and LIME/SHAP explainable AI for sentiment analysis and fake-review detection; patent application no. 2026/001506.',
+          problem: 'Detecting fake Turkish hotel reviews while making model decisions interpretable. BERTurk classification is paired with LIME/SHAP explanations and the research is published as an IEEE Xplore paper.'
+        }
+      }
+    },
+    'merzigo-enterprise': {
+      images: [],
+      links: [],
+      flow: {
+        tr: ['React arayüz|İmzalı yükleme başlatma', '.NET 8 API|Kimlik ve iş kuralları', 'Ocelot + CQRS|Gateway ve komutlar', 'Cloudflare R2 / S3|Presigned URL aktarımı'],
+        en: ['React interface|Start signed upload', '.NET 8 API|Identity and business rules', 'Ocelot + CQRS|Gateway and commands', 'Cloudflare R2 / S3|Presigned URL transfer']
+      },
+      copy: {
+        tr: {
+          eyebrow: 'Kurumsal · Kapalı Kaynak (NDA)',
+          title: 'YouTube Kanal Yönetimi API & Operasyon Platformu',
+          summary: '.NET 8, Clean Architecture, CQRS, Ocelot API Gateway, Cloudflare R2/S3 presigned URL ve state-machine onay akışları.',
+          problem: 'Büyük dosyaların uygulama sunucusundan geçirilmesinin yarattığı bant genişliği ve ölçeklenme yükünü azaltmak. Dosya aktarımı imzalı, süreli URL ile depolamaya yönlendirilerek uygulama API’sinin medya baytlarını proxy etmesi önlendi.'
+        },
+        en: {
+          eyebrow: 'Enterprise · Closed Source (NDA)',
+          title: 'YouTube Channel Management API & Operations Platform',
+          summary: '.NET 8, Clean Architecture, CQRS, Ocelot API Gateway, Cloudflare R2/S3 presigned URLs, and state-machine approval workflows.',
+          problem: 'Reducing bandwidth and scaling pressure caused by passing large files through the application server. Signed, time-limited URLs direct uploads to object storage so the application API does not proxy media bytes.'
+        }
+      }
+    },
+    'script-to-sub': {
+      images: ['assets/images/projects/script-to-sub-01.webp'],
+      links: [{ href: 'https://github.com/muhammedesatdemir/ScriptToSub-AI', label: { tr: 'GitHub deposu', en: 'GitHub repository' } }],
+      flow: {
+        tr: ['Kullanıcı scripti|Kaynak metin', 'Whisper|Zaman kodlu altyazı', 'Gemini fallback|Türkçe düzeltme', 'ASS + FFmpeg|Render çıktısı'],
+        en: ['User script|Source text', 'Whisper|Timestamped subtitles', 'Gemini fallback|Turkish correction', 'ASS + FFmpeg|Rendered output']
+      },
+      copy: {
+        tr: {
+          eyebrow: 'AI · Türkçe Altyazı İşleme',
+          title: 'Script-to-Sub',
+          summary: 'Kullanıcı scriptiyle hizalı altyazı veya otonom transkripsiyon sunan, çoklu model fallback’li video işleme aracı.',
+          problem: 'Script-aware modda model transkripsiyonunun özgün metni değiştirmesini; otonom modda ise Türkçe düzeltmelerin zaman kodlarından kopmasını önlemek. İki modun sorumlulukları ayrıştırıldı ve fallback katmanı hataları sınıflandırıp tekrar deneyebiliyor.'
+        },
+        en: {
+          eyebrow: 'AI · Turkish Subtitle Processing',
+          title: 'Script-to-Sub',
+          summary: 'A multi-model-fallback video tool offering script-aligned subtitles or autonomous transcription.',
+          problem: 'Preventing model transcription from changing the source text in script-aware mode, and keeping Turkish corrections aligned to timestamps in autonomous mode. The modes separate these responsibilities, while fallback handling classifies errors and retries appropriately.'
+        }
+      }
+    },
+    'youtube-automation': {
+      images: ['assets/images/projects/youtube-automation-01.webp', 'assets/images/projects/youtube-automation-02.webp'],
+      links: [],
+      flow: {
+        tr: ['Gemini senaryo|İçerik taslağı', 'Stok medya + TTS|Görsel ve ses', 'FFmpeg birleştirme|Video ve altyazı', 'YouTube Data API|Metadata ve yayın'],
+        en: ['Gemini script|Content draft', 'Stock media + TTS|Visuals and voice', 'FFmpeg assembly|Video and subtitles', 'YouTube Data API|Metadata and publish']
+      },
+      copy: {
+        tr: {
+          eyebrow: 'Ticari Ürün · Özel Repo · Afinitem',
+          title: 'YouTube İçerik Fabrikası',
+          summary: 'Gemini 2.5 Flash + FLUX.1 Schnell + InsightFace + MoviePy ile uçtan uca 9:16 dikey video üretim otomasyonu.',
+          problem: 'Üretken görsel, ses ve video adımlarını tutarlı bir dikey video çıktısına dönüştürürken her aşamanın tekrar çalıştırılabilir olmasını sağlamak. Pipeline içerik, medya üretimi, render ve yayın adımlarını ayrı görevler halinde orkestre eder.'
+        },
+        en: {
+          eyebrow: 'Commercial Product · Private Repository · Afinitem',
+          title: 'YouTube Content Factory',
+          summary: 'End-to-end 9:16 vertical video automation using Gemini 2.5 Flash, FLUX.1 Schnell, InsightFace, and MoviePy.',
+          problem: 'Turning generated imagery, audio, and video into a consistent vertical-video output while keeping each stage restartable. The pipeline orchestrates content, media generation, rendering, and publishing as separate tasks.'
+        }
+      }
+    },
+    'whatsapp-crm': {
+      images: [1, 2, 3, 4, 5, 6, 7, 8].map(n => `assets/images/projects/whatsapp-automation-0${n}.webp`),
+      links: [],
+      flow: {
+        tr: ['WhatsApp|Müşteri konuşması', 'n8n + OpenAI|Koşullu asistan', 'Supabase CRM|Doğrulanmış kayıtlar', 'İnsan devri|Kontrollü satış'],
+        en: ['WhatsApp|Customer conversation', 'n8n + OpenAI|Conditional assistant', 'Supabase CRM|Verified records', 'Human handoff|Controlled sales']
+      },
+      copy: {
+        tr: {
+          eyebrow: 'Ticari Ürün · Kapalı Kaynak · Afinitem',
+          title: 'Otonom WhatsApp CRM & Satış Asistanı',
+          summary: 'n8n + OpenAI + Supabase orkestrasyonlu, CRM verisiyle doğrulanan koşullu satış asistanı. Müşteri markası ve konuşma verileri NDA gereği maskelenmiştir.',
+          problem: 'Fiyat ve ürün önerilerinin eksik CRM verisinden uydurulmasını önlemek. Asistan yalnızca doğrulanmış kayıtları kullanır; eksik profil verisinde müşteriyi yönlendirir ve gerektiğinde kontrolü insana devreder.'
+        },
+        en: {
+          eyebrow: 'Commercial Product · Closed Source · Afinitem',
+          title: 'Autonomous WhatsApp CRM & Sales Assistant',
+          summary: 'A conditional sales assistant orchestrated with n8n, OpenAI, and Supabase, with CRM-verified answers. Client identity and conversation details are masked under NDA.',
+          problem: 'Preventing prices and product recommendations from being invented when CRM data is incomplete. The assistant uses verified records, guides customers to complete missing profile data, and hands control to a person when needed.'
+        }
+      }
+    },
+    'social-aid': {
+      images: [],
+      links: [],
+      flow: {
+        tr: ['Başvuru|Vatandaş kaydı', 'Django 5 + DRF|API ve iş kuralları', 'RBAC|Rol bazlı erişim', 'React 18|İzleme arayüzü'],
+        en: ['Application|Citizen record', 'Django 5 + DRF|API and business rules', 'RBAC|Role-based access', 'React 18|Tracking interface']
+      },
+      copy: {
+        tr: {
+          eyebrow: 'Kamu Kurumu · İç Kullanım',
+          title: 'Sosyal Yardım Takip Sistemi',
+          summary: 'T.C. İletişim Başkanlığı için Django 5, Django REST Framework ve React 18 ile geliştirilen RBAC tabanlı başvuru yaşam döngüsü yönetimi.',
+          problem: 'Başvuruların farklı kullanıcı rolleri ve süreç durumları boyunca güvenli ve izlenebilir biçimde yönetilmesi. API ve arayüzde rol bazlı erişimle başvurunun yaşam döngüsü kuralları tutarlı şekilde uygulanır.'
+        },
+        en: {
+          eyebrow: 'Public Sector · Internal Use',
+          title: 'Social Assistance Tracking System',
+          summary: 'RBAC-based application lifecycle management for the Presidency of Communications, built with Django 5, Django REST Framework, and React 18.',
+          problem: 'Managing applications securely and traceably across different user roles and process states. Role-based access in the API and interface keeps lifecycle rules consistent.'
+        }
+      }
+    },
+    'belgem': {
+      images: [],
+      links: [],
+      flow: {
+        tr: ['Kullanıcı|Belge düzenleme', 'Vanilla JS|WYSIWYG etkileşimleri', 'İstemci tarafı|Veri işleme', 'Belge çıktısı|Kurumsal güvenlik'],
+        en: ['User|Document editing', 'Vanilla JS|WYSIWYG interactions', 'Client-side|Data processing', 'Document output|Enterprise security']
+      },
+      copy: {
+        tr: {
+          eyebrow: 'Kamu Kurumu · İç Kullanım',
+          title: 'Belgem — Güvenli Client-Side WYSIWYG Editör',
+          summary: 'T.C. İletişim Başkanlığı için, sıfır harici bağımlılıkla kurumsal veri güvenliğini önceliklendiren saf Vanilla JS belge editörü.',
+          problem: 'Hassas kurumsal içeriği dış servis ve üçüncü taraf editör bağımlılığı olmadan düzenlemek. Belge etkileşimleri istemci tarafında Vanilla JS ile işlenerek dış bağımlılık ve veri aktarımı gereksinimi ortadan kaldırılır.'
+        },
+        en: {
+          eyebrow: 'Public Sector · Internal Use',
+          title: 'Belgem — Secure Client-Side WYSIWYG Editor',
+          summary: 'A pure Vanilla JS document editor for the Presidency of Communications, prioritizing enterprise data security with zero external dependencies.',
+          problem: 'Editing sensitive enterprise content without external services or third-party editor dependencies. Document interactions run client-side in Vanilla JS, eliminating external dependencies and data transfer requirements.'
+        }
+      }
+    }
+  };
+
+  let activeCaseSlug = null;
+  let activeCaseTrigger = null;
+  let currentLang = 'tr';
+  const caseDialog = $('#caseDialog');
+  const caseCarousel = $('#caseCarousel');
+  const caseGallery = $('.case-carousel', caseDialog);
+  const caseLightbox = $('#caseLightbox');
+  const caseLightboxImage = $('#caseLightboxImage');
+  const isProjectSlug = slug => Object.prototype.hasOwnProperty.call(projectCases, slug);
+
+  const createFlowDiagram = (nodes) => {
+    const flow = document.createElement('span');
+    flow.className = 'arch-flow';
+    flow.setAttribute('role', 'list');
+    flow.setAttribute('aria-label', currentLang === 'en' ? 'System flow diagram' : 'Sistem akış diyagramı');
+    nodes.forEach((label, index) => {
+      const [title, detail = ''] = label.split('|', 2);
+      const node = document.createElement('span');
+      node.className = 'arch-node';
+      node.setAttribute('role', 'listitem');
+      const heading = document.createElement('strong');
+      heading.className = 'arch-node__title';
+      heading.textContent = title;
+      const description = document.createElement('span');
+      description.className = 'arch-node__detail';
+      description.textContent = detail;
+      node.append(heading, description);
+      flow.appendChild(node);
+      if (index < nodes.length - 1) {
+        const connector = document.createElement('span');
+        connector.className = 'arch-flow__connector';
+        connector.setAttribute('aria-hidden', 'true');
+        flow.appendChild(connector);
+      }
+    });
+    return flow;
+  };
+
+  const renderArchitecturePreviews = () => {
+    $$('[data-project-flow]').forEach(container => {
+      const slug = container.getAttribute('data-project-flow');
+      const project = projectCases[slug];
+      if (project) container.replaceChildren(createFlowDiagram(project.flow[currentLang]));
+    });
+  };
+
+  const renderCaseStudy = (slug) => {
+    const project = projectCases[slug];
+    if (!isProjectSlug(slug) || !caseDialog) return;
+    const copy = project.copy[currentLang];
+    $('#caseEyebrow').textContent = copy.eyebrow;
+    $('#caseTitle').textContent = copy.title;
+    $('#caseSummary').textContent = copy.summary;
+    $('#caseProblem').textContent = copy.problem;
+
+    const diagram = createFlowDiagram(project.flow[currentLang]);
+    const caseDiagram = $('#caseDiagram');
+    caseDiagram.replaceChildren(diagram);
+    caseCarousel.replaceChildren();
+    const images = project.images;
+    caseGallery.hidden = images.length === 0;
+    caseGallery.classList.toggle('is-single', images.length === 1);
+    images.forEach((src, index) => {
+      const slide = document.createElement('figure');
+      slide.className = 'case-carousel__slide';
+      slide.setAttribute('aria-label', `${copy.title} ${index + 1}/${images.length}`);
+      const image = document.createElement('img');
+      image.src = src;
+      image.alt = `${copy.title} — ${currentLang === 'en' ? 'screenshot' : 'ekran görüntüsü'} ${index + 1}`;
+      image.loading = 'lazy';
+      image.decoding = 'async';
+      image.tabIndex = 0;
+      image.setAttribute('role', 'button');
+      image.setAttribute('aria-label', `${I18N[currentLang]['case.zoom']}: ${image.alt}`);
+      slide.appendChild(image);
+      caseCarousel.appendChild(slide);
+    });
+    $$('.case-carousel__control', caseDialog).forEach(button => {
+      button.hidden = images.length < 2;
+    });
+
+    const links = $('#caseLinks');
+    links.replaceChildren();
+    project.links.forEach(item => {
+      const link = document.createElement('a');
+      link.href = item.href;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = item.label[currentLang];
+      links.appendChild(link);
+    });
+  };
+
   const applyI18n = (lang) => {
     const dict = I18N[lang] || I18N.tr;
+    currentLang = I18N[lang] ? lang : 'tr';
     $$('[data-i18n]').forEach(el => {
       const key = el.getAttribute('data-i18n');
       if (dict[key] != null) el.textContent = dict[key];
@@ -685,18 +1086,32 @@
       const key = el.getAttribute('data-i18n-html');
       if (dict[key] != null) el.innerHTML = dict[key];
     });
-    document.documentElement.setAttribute('lang', lang);
+    $$('[data-i18n-aria]').forEach(el => {
+      const key = el.getAttribute('data-i18n-aria');
+      if (dict[key] != null) el.setAttribute('aria-label', dict[key]);
+    });
+    $$('[data-i18n-title]').forEach(el => {
+      const key = el.getAttribute('data-i18n-title');
+      if (dict[key] != null) el.setAttribute('title', dict[key]);
+    });
+    $$('[data-i18n-alt]').forEach(el => {
+      const key = el.getAttribute('data-i18n-alt');
+      if (dict[key] != null) el.setAttribute('alt', dict[key]);
+    });
+    document.documentElement.setAttribute('lang', currentLang);
+    renderArchitecturePreviews();
+    if (activeCaseSlug) renderCaseStudy(activeCaseSlug);
 
     const yearEl = $('#year');
     if (yearEl) yearEl.textContent = new Date().getFullYear();
 
     $$('.lang-switch__btn').forEach(btn => {
-      const active = btn.getAttribute('data-lang') === lang;
+      const active = btn.getAttribute('data-lang') === currentLang;
       btn.classList.toggle('is-active', active);
       btn.setAttribute('aria-pressed', String(active));
     });
 
-    document.title = lang === 'en'
+    document.title = currentLang === 'en'
       ? 'Muhammed Esat Demir — Software Engineer'
       : 'Muhammed Esat Demir — Yazılım Mühendisi';
   };
@@ -712,6 +1127,158 @@
       applyI18n(lang);
     });
   });
+
+  /* ----------- Project filters and native case-study drawer ----------- */
+  const projectCards = $$('.bento-card');
+  /* Centers a lone last card when an odd number of half-width cards is visible. */
+  const balanceProjectGrid = () => {
+    let column = 0;
+    let last = null;
+    projectCards.forEach(card => {
+      card.classList.remove('is-solo');
+      if (card.hidden) return;
+      last = card;
+      column = card.classList.contains('bento-card--showcase') ? 0 : column ^ 1;
+    });
+    if (last && column === 1) last.classList.add('is-solo');
+  };
+  $$('.project-filter').forEach(button => {
+    button.addEventListener('click', () => {
+      const filter = button.getAttribute('data-filter') || 'all';
+      $$('.project-filter').forEach(item => {
+        const selected = item === button;
+        item.classList.toggle('is-active', selected);
+        item.setAttribute('aria-pressed', String(selected));
+      });
+      projectCards.forEach(card => {
+        const categories = (card.getAttribute('data-categories') || '').split(/\s+/);
+        card.hidden = filter !== 'all' && !categories.includes(filter);
+      });
+      balanceProjectGrid();
+    });
+  });
+  balanceProjectGrid();
+
+  const openCaseStudy = (slug, options = {}) => {
+    if (!isProjectSlug(slug) || !caseDialog) return;
+    activeCaseSlug = slug;
+    renderCaseStudy(slug);
+    if (options.pushState) {
+      const url = new URL(window.location.href);
+      url.searchParams.set('project', slug);
+      window.history.pushState({ project: slug }, '', url);
+    }
+    if (!caseDialog.open) {
+      caseDialog.showModal();
+      document.body.classList.add('has-case-dialog');
+    }
+    caseCarousel.scrollLeft = 0;
+  };
+
+  const closeCaseStudy = (updateUrl = true) => {
+    if (!caseDialog || !caseDialog.open) return;
+    if (updateUrl) {
+      const url = new URL(window.location.href);
+      if (url.searchParams.has('project')) {
+        url.searchParams.delete('project');
+        window.history.replaceState(window.history.state, '', url);
+      }
+    }
+    caseDialog.close();
+    activeCaseSlug = null;
+    document.body.classList.remove('has-case-dialog');
+    if (activeCaseTrigger && activeCaseTrigger.isConnected) activeCaseTrigger.focus();
+    activeCaseTrigger = null;
+  };
+
+  $$('[data-project-open]').forEach(button => {
+    button.addEventListener('click', () => {
+      activeCaseTrigger = button;
+      openCaseStudy(button.getAttribute('data-project-open'), { pushState: true });
+    });
+  });
+
+  $('#caseClose')?.addEventListener('click', () => closeCaseStudy());
+  caseDialog?.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    event.preventDefault();
+    closeCaseStudy();
+  });
+  caseDialog?.addEventListener('cancel', event => {
+    event.preventDefault();
+    closeCaseStudy();
+  });
+  caseDialog?.addEventListener('click', event => {
+    if (event.target !== caseDialog) return;
+    const bounds = caseDialog.getBoundingClientRect();
+    if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) {
+      closeCaseStudy();
+    }
+  });
+  caseDialog?.addEventListener('close', () => document.body.classList.remove('has-case-dialog'));
+
+  const scrollCarousel = direction => {
+    const firstSlide = $('.case-carousel__slide', caseCarousel);
+    if (!firstSlide) return;
+    caseCarousel.scrollBy({
+      left: direction * firstSlide.getBoundingClientRect().width,
+      behavior: prefersReduced ? 'auto' : 'smooth'
+    });
+  };
+  $('.case-carousel__control--prev')?.addEventListener('click', () => scrollCarousel(-1));
+  $('.case-carousel__control--next')?.addEventListener('click', () => scrollCarousel(1));
+  caseCarousel?.addEventListener('keydown', event => {
+    const focused = event.target.closest('img');
+    if (focused && (event.key === 'Enter' || event.key === ' ')) {
+      event.preventDefault();
+      openLightbox(focused);
+      return;
+    }
+    if (event.key === 'ArrowLeft') scrollCarousel(-1);
+    if (event.key === 'ArrowRight') scrollCarousel(1);
+  });
+  const openLightbox = image => {
+    if (!image || !caseLightbox || !caseLightboxImage) return;
+    caseLightboxImage.src = image.src;
+    caseLightboxImage.alt = image.alt;
+    if (!caseLightbox.open) caseLightbox.showModal();
+  };
+  caseCarousel?.addEventListener('click', event => openLightbox(event.target.closest('img')));
+  $('#caseLightboxClose')?.addEventListener('click', () => caseLightbox?.close());
+  caseLightbox?.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    event.preventDefault();
+    event.stopPropagation();
+    caseLightbox.close();
+  });
+  caseLightbox?.addEventListener('cancel', event => {
+    event.preventDefault();
+    caseLightbox.close();
+  });
+  caseLightbox?.addEventListener('click', event => {
+    if (event.target === caseLightbox) caseLightbox.close();
+  });
+  caseLightbox?.addEventListener('close', () => {
+    if (caseLightboxImage) caseLightboxImage.removeAttribute('src');
+  });
+
+  window.addEventListener('popstate', () => {
+    const slug = new URL(window.location.href).searchParams.get('project');
+    if (slug && isProjectSlug(slug)) {
+      openCaseStudy(slug);
+    } else if (caseDialog?.open) {
+      closeCaseStudy(false);
+    }
+  });
+
+  const initialProject = new URL(window.location.href).searchParams.get('project');
+  if (initialProject && isProjectSlug(initialProject)) {
+    openCaseStudy(initialProject);
+  } else if (initialProject) {
+    const url = new URL(window.location.href);
+    url.searchParams.delete('project');
+    window.history.replaceState(window.history.state, '', url);
+  }
 
   /* ----------- Year in footer ----------- */
   const yearEl = $('#year');
@@ -780,9 +1347,11 @@
     '.skill-card',
     '.langs',
     '.project',
+    '.bento-card',
     '.minor-card',
     '.edu-item',
     '.cert',
+    '.ref-card',
     '.contact-card'
   ].join(',');
 
