@@ -5,7 +5,8 @@ import { join } from 'node:path';
 const root = 'dist';
 const walk = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(d, e.name)) : [join(d, e.name)]));
 const files = walk(root);
-const html = files.filter((f) => f.endsWith('.html'));
+// Search Console ownership files are not pages.
+const html = files.filter((f) => f.endsWith('.html') && !/google[0-9a-f]+\.html$/.test(f));
 const errors = [];
 const fileFor = (path) => join(root, path.endsWith('/') ? path + 'index.html' : path);
 const forbidden = [/orbacle/i, /\bFaz 0\d/i, /\bPhase 0\d/i, /(\+90|\b0)\s?5\d{2}[\s-]?\d{3}[\s-]?\d{2}[\s-]?\d{2}\b/, /\.pdf"/i, /\bjunior\b/i, /Canlı Ürün · Web \+ Mobil/];
