@@ -23,6 +23,8 @@ for (const file of html) {
   for (const [tag] of s.matchAll(/<img\b[^>]*>/g))
     for (const attr of ['width=', 'height=', 'alt', 'loading='])
       if (!tag.includes(attr)) errors.push(`${file}: <img> without ${attr} ${tag.slice(0, 80)}`);
+  for (const [tag] of s.matchAll(/<a\s[^>]*href="https?:[^>]*>/g))
+    if (!tag.includes('target="_blank"')) errors.push(`${file}: external link in same tab ${tag.slice(0, 80)}`);
   if ((s.match(/<h1[\s>]/g) || []).length !== 1) errors.push(`${file}: needs exactly one h1`);
   if (file.endsWith('404.html')) continue;
   const alts = [...s.matchAll(/hreflang="(tr|en|x-default)" href="https:\/\/muhammedesatdemir\.com([^"]*)"/g)];

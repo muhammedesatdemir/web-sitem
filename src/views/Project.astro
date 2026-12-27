@@ -47,7 +47,7 @@ const description = d.summary.length > 158 ? d.summary.slice(0, d.summary.lastIn
       {p.live === false && <p class="note">{t.project.testing}</p>}
       {p.links.length > 0 && (
         <ul class="actions" aria-label={t.project.links}>
-          {p.links.map((l, n) => <li><a class:list={['btn', { 'btn--primary': n === 0 }]} href={l.href} rel="noopener">{t.links[l.kind]}<Icon name="external" /></a></li>)}
+          {p.links.map((l, n) => <li><a class:list={['btn', { 'btn--primary': n === 0 }]} href={l.href} target="_blank" rel="noopener">{t.links[l.kind]}<Icon name="external" /></a></li>)}
         </ul>
       )}
       <dl class="meta">

@@ -18,7 +18,7 @@ const apps = (await getProjects(lang)).filter((p) => p.group === 'apps');
   <div class="wrap page-head">
     <h1>{t.demrivo.headline}</h1>
     <p class="lede">{t.demrivo.lede}</p>
-    <div class="actions block"><a class="btn btn--primary" href={contact.play} rel="noopener">{t.demrivo.store}<Icon name="external" /></a></div>
+    <div class="actions block"><a class="btn btn--primary" href={contact.play} target="_blank" rel="noopener">{t.demrivo.store}<Icon name="external" /></a></div>
   </div>
   <section class="section band" aria-label={t.groups.apps}>
     <div class="wrap">

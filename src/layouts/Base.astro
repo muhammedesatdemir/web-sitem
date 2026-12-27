@@ -63,6 +63,10 @@ const nav = [
   <meta property="og:locale:alternate" content={ui[other].locale} />
   <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json" is:inline set:html={JSON.stringify(graph).replace(/</g, '\\u003c')} />
+  <script is:inline>
+    // Saved choice wins over the device setting; runs before first paint.
+    try { const s = localStorage.getItem('theme'); if (s === 'light' || s === 'dark') document.documentElement.dataset.theme = s; } catch {}
+  </script>
   <slot name="head" />
 </head>
 <body>
@@ -74,6 +78,7 @@ const nav = [
         {nav.map(([key, label, href]) => <a class="text-link" href={href} aria-current={section === key ? 'page' : undefined}>{label}</a>)}
         <a class="text-link" href="#iletisim">{t.nav.contact}</a>
         <a class="text-link lang" href={alternates ? alternates[other] : paths.home[other]} hreflang={other} lang={other} aria-label={`${t.switchTo} — ${t.switchLabel}`}>{t.switchTo}</a>
+        <button class="theme" type="button" aria-label={t.theme} title={t.theme} hidden><Icon name="moon" /><Icon name="sun" /></button>
       </nav>
     </div>
   </header>
@@ -84,12 +89,30 @@ const nav = [
       <p>{t.footer.lede}</p>
       <div class="actions">
         <a class="btn btn--primary mail" href={`mailto:${contact.email}`}><Icon name="mail" />{contact.email}</a>
-        <a class="btn" href={contact.linkedin} rel="me noopener">{t.footer.linkedin}<Icon name="external" /></a>
-        <a class="btn" href={contact.github} rel="me noopener">{t.footer.github}<Icon name="external" /></a>
-        <a class="btn" href={contact.play} rel="me noopener">{t.footer.play}<Icon name="external" /></a>
+        <a class="btn" href={contact.linkedin} target="_blank" rel="me noopener">{t.footer.linkedin}<Icon name="external" /></a>
+        <a class="btn" href={contact.github} target="_blank" rel="me noopener">{t.footer.github}<Icon name="external" /></a>
+        <a class="btn" href={contact.play} target="_blank" rel="me noopener">{t.footer.play}<Icon name="external" /></a>
       </div>
       <small>© {new Date().getFullYear()} Muhammed Esat Demir · {t.footer.place}</small>
     </div>
   </footer>
+  <script is:inline>
+    (() => {
+      const root = document.documentElement, btn = document.querySelector('.theme'), system = matchMedia('(prefers-color-scheme: dark)');
+      const isDark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : system.matches);
+      const sync = () => {
+        btn.setAttribute('aria-pressed', String(isDark()));
+        document.querySelectorAll('meta[name="theme-color"]').forEach((m) => (m.content = isDark() ? '#0f1310' : '#f7f7f2'));
+      };
+      btn.hidden = false;
+      btn.addEventListener('click', () => {
+        root.dataset.theme = isDark() ? 'light' : 'dark';
+        try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+        sync();
+      });
+      system.addEventListener('change', sync);
+      sync();
+    })();
+  </script>
 </body>
 </html>
