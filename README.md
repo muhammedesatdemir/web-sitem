@@ -31,8 +31,8 @@ npm run preview   # derlenen siteyi yerelde sunar
 
 ## Portre fotoğrafı
 
-`src/assets/private/vesikalik.webp` bilerek git dışındadır. Dosya yoksa site fotoğrafsız derlenir
-(ana sayfada baş harfler görünür). GitHub Actions ile yayında da fotoğraf bu yüzden **görünmez**.
+`src/assets/profile.webp` sitede kullanılan kırpılmış kopyadır ve git içindedir; orijinal `vesikalik.jpg`
+`.gitignore` ile dışarıda tutulur. Dosya yoksa ana sayfada baş harfler görünür.
 
 ## Yayın
 

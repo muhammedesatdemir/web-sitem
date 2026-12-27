@@ -17,8 +17,8 @@ const all = await getProjects(lang);
 const apps = all.filter((p) => p.group === 'apps');
 const rest = all.filter((p) => p.group !== 'apps' && !featured.includes(p.slug));
 const hero = pick(all, ['derbygoal', 'vardiya-plani', 'sunpath']);
-// The photo is deliberately kept out of git; builds without it show a monogram.
-const photo = Object.values(import.meta.glob<{ default: ImageMetadata }>('../assets/private/vesikalik.webp', { eager: true }))[0]?.default;
+// Only the cropped copy is in git; the original stays local. Without it a monogram shows.
+const photo = Object.values(import.meta.glob<{ default: ImageMetadata }>('../assets/profile.webp', { eager: true }))[0]?.default;
 ---
 <Base lang={lang} title={t.home.title} description={t.home.description} alternates={paths.home}
   jsonLd={[{ '@type': 'WebSite', name: 'Muhammed Esat Demir', url: new URL(paths.home[lang], Astro.site).href, inLanguage: lang }]}>

@@ -8,7 +8,7 @@ import { ui, paths, type Lang } from '../i18n/ui';
 
 const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
-const photo = Object.values(import.meta.glob<{ default: ImageMetadata }>('../assets/private/vesikalik.webp', { eager: true }))[0]?.default;
+const photo = Object.values(import.meta.glob<{ default: ImageMetadata }>('../assets/profile.webp', { eager: true }))[0]?.default;
 ---
 <Base lang={lang} title={t.about.title} description={t.about.description} alternates={paths.about} section="about"
   jsonLd={[

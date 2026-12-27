@@ -24,7 +24,7 @@ desktop.ini
 *.swp
 
 
-# Kişisel fotoğraf ve türevleri — GitHub'a ASLA gitmez
+# Orijinal fotoğraf GitHub'a gitmez; yayında yalnızca src/assets/profile.webp (kırpılmış kopya) kullanılır
 vesikalik*
 vesikalık*
 Vesikalik*
