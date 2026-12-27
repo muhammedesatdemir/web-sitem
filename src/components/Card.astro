@@ -1,0 +1,29 @@
+---
+import { Image } from 'astro:assets';
+import type { Entry } from '../data/content';
+import { projectPath, type Lang } from '../i18n/ui';
+
+interface Props { p: Entry; lang: Lang; level?: 2 | 3 }
+const { p, lang, level = 3 } = Astro.props;
+const H = `h${level}` as 'h2' | 'h3';
+const tall = p.shots.length > 0 && p.shots[0].height > p.shots[0].width;
+const shots = tall ? p.shots.slice(0, 3) : p.shots.slice(0, 1);
+---
+<article class="card">
+  {shots.length > 0 ? (
+    <div class="card__media">
+      {shots.map((s, i) => tall
+        ? <Image src={s} alt={p.data.shotAlts[i]} widths={[180, 300]} sizes="140px" class="tall" loading="lazy" />
+        : <Image src={s} alt={p.data.shotAlts[i]} widths={[480, 800, 1100]} sizes="(max-width: 760px) 90vw, 520px" class="wide" loading="lazy" />)}
+    </div>
+  ) : (
+    <div class="card__media card__media--text" aria-hidden="true">
+      <ol>{p.data.flow.slice(0, 4).map(([title]) => <li>{title}</li>)}</ol>
+    </div>
+  )}
+  <div class="card__body">
+    <span class="label">{p.data.label}</span>
+    <H><a href={projectPath(lang, p.slug)}>{p.data.title}</a></H>
+    <p>{p.data.summary}</p>
+  </div>
+</article>

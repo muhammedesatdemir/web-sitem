@@ -1,0 +1,95 @@
+---
+import '@fontsource-variable/bricolage-grotesque';
+import '@fontsource-variable/instrument-sans';
+import '../styles/global.css';
+import { ui, paths, contact, type Lang } from '../i18n/ui';
+import { personLd, paperLd } from '../data/seo';
+import Icon from '../components/Icon.astro';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  /** this page in both languages, e.g. { tr: '/demrivo/', en: '/en/demrivo/' } */
+  alternates?: Record<Lang, string>;
+  section?: 'projects' | 'demrivo' | 'about';
+  jsonLd?: object[];
+}
+const { lang, title, description, alternates, section, jsonLd = [] } = Astro.props;
+const t = ui[lang];
+const other: Lang = lang === 'tr' ? 'en' : 'tr';
+const abs = (p: string) => new URL(p, Astro.site).href;
+const canonical = alternates ? abs(alternates[lang]) : undefined;
+const og = abs(`/og-${lang}.jpg`);
+const graph = { '@context': 'https://schema.org', '@graph': [personLd(lang), paperLd, ...jsonLd] };
+const nav = [
+  ['projects', t.nav.projects, paths.projects[lang]],
+  ['demrivo', t.nav.demrivo, paths.demrivo[lang]],
+  ['about', t.nav.about, paths.about[lang]],
+] as const;
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <meta name="author" content="Muhammed Esat Demir" />
+  <meta name="theme-color" content="#f7f7f2" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f1310" media="(prefers-color-scheme: dark)" />
+  {alternates ? (
+    <>
+      <link rel="canonical" href={canonical} />
+      <link rel="alternate" hreflang="tr" href={abs(alternates.tr)} />
+      <link rel="alternate" hreflang="en" href={abs(alternates.en)} />
+      <link rel="alternate" hreflang="x-default" href={abs(alternates.tr)} />
+    </>
+  ) : <meta name="robots" content="noindex" />}
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Muhammed Esat Demir" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  {canonical && <meta property="og:url" content={canonical} />}
+  <meta property="og:image" content={og} />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content={`Muhammed Esat Demir — ${t.role}`} />
+  <meta property="og:locale" content={t.locale} />
+  <meta property="og:locale:alternate" content={ui[other].locale} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(graph).replace(/</g, '\\u003c')} />
+  <slot name="head" />
+</head>
+<body>
+  <a class="skip" href="#main">{t.skip}</a>
+  <header class="top">
+    <div class="wrap top__inner">
+      <a class="brand text-link" href={paths.home[lang]}>Muhammed Esat Demir</a>
+      <nav class="nav" aria-label={t.navLabel}>
+        {nav.map(([key, label, href]) => <a class="text-link" href={href} aria-current={section === key ? 'page' : undefined}>{label}</a>)}
+        <a class="text-link" href="#iletisim">{t.nav.contact}</a>
+        <a class="text-link lang" href={alternates ? alternates[other] : paths.home[other]} hreflang={other} lang={other} aria-label={`${t.switchTo} — ${t.switchLabel}`}>{t.switchTo}</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main"><slot /></main>
+  <footer class="foot" id="iletisim">
+    <div class="wrap">
+      <h2>{t.footer.title}</h2>
+      <p>{t.footer.lede}</p>
+      <div class="actions">
+        <a class="btn btn--primary mail" href={`mailto:${contact.email}`}><Icon name="mail" />{contact.email}</a>
+        <a class="btn" href={contact.linkedin} rel="me noopener">{t.footer.linkedin}<Icon name="external" /></a>
+        <a class="btn" href={contact.github} rel="me noopener">{t.footer.github}<Icon name="external" /></a>
+        <a class="btn" href={contact.play} rel="me noopener">{t.footer.play}<Icon name="external" /></a>
+      </div>
+      <small>© {new Date().getFullYear()} Muhammed Esat Demir · {t.footer.place}</small>
+    </div>
+  </footer>
+</body>
+</html>

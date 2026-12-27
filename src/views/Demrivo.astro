@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import Tile from '../components/Tile.astro';
+import Icon from '../components/Icon.astro';
+import { getProjects } from '../data/content';
+import { breadcrumbLd } from '../data/seo';
+import { ui, paths, contact, type Lang } from '../i18n/ui';
+
+const { lang } = Astro.props as { lang: Lang };
+const t = ui[lang];
+const apps = (await getProjects(lang)).filter((p) => p.group === 'apps');
+---
+<Base lang={lang} title={t.demrivo.title} description={t.demrivo.description} alternates={paths.demrivo} section="demrivo"
+  jsonLd={[
+    breadcrumbLd([['Muhammed Esat Demir', paths.home[lang]], ['Demrivo', paths.demrivo[lang]]]),
+    { '@type': 'Brand', name: 'Demrivo', url: contact.play, description: t.demrivo.description },
+  ]}>
+  <div class="wrap page-head">
+    <h1>{t.demrivo.headline}</h1>
+    <p class="lede">{t.demrivo.lede}</p>
+    <div class="actions block"><a class="btn btn--primary" href={contact.play} rel="noopener">{t.demrivo.store}<Icon name="external" /></a></div>
+  </div>
+  <section class="section band" aria-label={t.groups.apps}>
+    <div class="wrap">
+      <ul class="tiles tiles--wide">{apps.map((p) => <Tile p={p} lang={lang} describe />)}</ul>
+    </div>
+  </section>
+</Base>

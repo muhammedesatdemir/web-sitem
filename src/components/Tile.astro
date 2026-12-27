@@ -1,0 +1,17 @@
+---
+import { Image } from 'astro:assets';
+import type { Entry } from '../data/content';
+import { projectPath, ui, type Lang } from '../i18n/ui';
+
+interface Props { p: Entry; lang: Lang; describe?: boolean }
+const { p, lang, describe = false } = Astro.props;
+const t = ui[lang].demrivo;
+---
+<li class="tile">
+  <Image src={p.shots[0]} alt="" widths={[200, 360]} sizes="(max-width: 600px) 45vw, 210px" loading="lazy" />
+  <div>
+    <h3><a href={projectPath(lang, p.slug)}>{p.data.title}</a></h3>
+    <p class:list={{ testing: !p.live }}>{p.live ? t.live : t.testing} · Android</p>
+    {describe && <p class="desc">{p.data.summary}</p>}
+  </div>
+</li>

@@ -1,0 +1,74 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import Base from '../layouts/Base.astro';
+import { experience, education, skills, certsFeatured, certsMore, references } from '../data/profile';
+import { breadcrumbLd, PERSON_ID } from '../data/seo';
+import { ui, paths, type Lang } from '../i18n/ui';
+
+const { lang } = Astro.props as { lang: Lang };
+const t = ui[lang];
+const photo = Object.values(import.meta.glob<{ default: ImageMetadata }>('../assets/private/vesikalik.webp', { eager: true }))[0]?.default;
+---
+<Base lang={lang} title={t.about.title} description={t.about.description} alternates={paths.about} section="about"
+  jsonLd={[
+    breadcrumbLd([['Muhammed Esat Demir', paths.home[lang]], [t.about.headline, paths.about[lang]]]),
+    { '@type': 'ProfilePage', url: new URL(paths.about[lang], Astro.site).href, inLanguage: lang, mainEntity: { '@id': PERSON_ID } },
+  ]}>
+  <div class="wrap page-head"><h1>{t.about.headline}</h1></div>
+  <div class="wrap">
+    <div class:list={['intro', { 'intro--no-photo': !photo }]}>
+      <div>{t.about.intro.map((x) => <p class="lede">{x}</p>)}</div>
+      {photo && <Image src={photo} alt={t.about.photoAlt} widths={[280, 560, 720]} sizes="(max-width: 760px) 240px, 280px" class="portrait" loading="eager" />}
+    </div>
+  </div>
+
+  <section class="section" aria-labelledby="exp">
+    <div class="wrap">
+      <div class="head"><h2 id="exp">{t.about.experience}</h2></div>
+      <ul class="timeline">
+        {experience.map((e) => (
+          <li>
+            <span class="when">{e.date[lang]}<br />{e.place[lang]}</span>
+            <div><h3>{e.role[lang]} · {e.company[lang]}</h3><p>{e.text[lang]}</p></div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="skills">
+    <div class="wrap">
+      <div class="head"><h2 id="skills">{t.about.skills}</h2></div>
+      <div class="defs">{skills.map((s) => <div><h3>{s.name[lang]}</h3><p>{s.items}</p></div>)}</div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="edu">
+    <div class="wrap">
+      <div class="head"><h2 id="edu">{t.about.education}</h2></div>
+      <ul class="timeline">
+        {education.map((e) => <li><span class="when">{e.date[lang]}</span><div><h3>{e.name[lang]}</h3><p>{e.detail[lang]}</p></div></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="certs">
+    <div class="wrap">
+      <div class="head"><h2 id="certs">{t.about.certs}</h2></div>
+      <ul class="bullets">{certsFeatured.map((c) => <li>{c[lang]}</li>)}</ul>
+      <details>
+        <summary>{t.about.moreCerts}</summary>
+        <ul class="bullets">{certsMore.map((c) => <li>{c[lang]}</li>)}</ul>
+      </details>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="refs">
+    <div class="wrap">
+      <div class="head"><h2 id="refs">{t.about.refs}</h2></div>
+      <ul class="refs">{references.map((r) => <li><strong>{r.name}</strong><span>{r.role[lang]}</span></li>)}</ul>
+      <p class="small">{t.about.refsNote}</p>
+    </div>
+  </section>
+</Base>

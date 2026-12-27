@@ -1,0 +1,97 @@
+---
+import { Image, getImage } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { getProjects } from '../data/content';
+import { breadcrumbLd, PERSON_ID } from '../data/seo';
+import { ui, paths, projectPath, type Lang } from '../i18n/ui';
+
+const { lang, slug } = Astro.props as { lang: Lang; slug: string };
+const t = ui[lang];
+const all = await getProjects(lang);
+const i = all.findIndex((p) => p.slug === slug);
+const p = all[i];
+const d = p.data;
+const prev = all[(i - 1 + all.length) % all.length];
+const next = all[(i + 1) % all.length];
+const full = await Promise.all(p.shots.map((s) => getImage({ src: s, format: 'webp' })));
+const url = new URL(projectPath(lang, slug), Astro.site).href;
+const games = ['derbygoal', 'sunpath', 'dewstep', 'time-thief', 'time-market', 'slow-dodge', 'goal-pop'];
+const shared = ['englearn'];
+const description = d.summary.length > 158 ? d.summary.slice(0, d.summary.lastIndexOf(' ', 155)) + '…' : d.summary;
+---
+<Base lang={lang} title={`${d.title} — Muhammed Esat Demir`} description={description}
+  alternates={{ tr: projectPath('tr', slug), en: projectPath('en', slug) }} section="projects"
+  jsonLd={[
+    breadcrumbLd([['Muhammed Esat Demir', paths.home[lang]], [t.projects.headline, paths.projects[lang]], [d.title, projectPath(lang, slug)]]),
+    {
+      '@type': p.group === 'apps' ? 'SoftwareApplication' : 'CreativeWork',
+      name: d.title, description: d.summary, url, inLanguage: lang, keywords: p.stack.join(', '),
+      ...(p.group === 'apps' ? { operatingSystem: p.links.some((l) => l.kind === 'web') ? 'Android, Web' : 'Android', applicationCategory: games.includes(slug) ? 'GameApplication' : 'MobileApplication' } : {}),
+      [shared.includes(slug) || p.group !== 'apps' ? 'contributor' : 'author']: { '@id': PERSON_ID },
+      sameAs: p.links.filter((l) => l.kind !== 'linkedin').map((l) => l.href),
+    },
+  ]}>
+  <article class="wrap">
+    <nav class="crumbs" aria-label={t.project.crumbs}>
+      <ol>
+        <li><a class="text-link" href={paths.projects[lang]}>{t.projects.headline}</a></li>
+        <li aria-hidden="true">/</li>
+        <li aria-current="page">{d.title}</li>
+      </ol>
+    </nav>
+    <header class="detail-head">
+      <p class="label">{d.label}</p>
+      <h1>{d.title}</h1>
+      <p class="lede">{d.summary}</p>
+      {p.live === false && <p class="note">{t.project.testing}</p>}
+      {p.links.length > 0 && (
+        <ul class="actions" aria-label={t.project.links}>
+          {p.links.map((l, n) => <li><a class:list={['btn', { 'btn--primary': n === 0 }]} href={l.href} rel="noopener">{t.links[l.kind]}<Icon name="external" /></a></li>)}
+        </ul>
+      )}
+      <dl class="meta">
+        <div><dt>{t.project.role}</dt><dd>{d.role}</dd></div>
+        <div><dt>{t.project.stack}</dt><dd><ul class="tags">{p.stack.map((s) => <li>{s}</li>)}</ul></dd></div>
+      </dl>
+    </header>
+
+    {p.shots.length > 0 && (
+      <section aria-label={t.project.shots}>
+        <ul class="gallery" tabindex="0" aria-label={t.project.shots}>
+          {p.shots.map((s, n) => (
+            <li>
+              <a href={full[n].src} aria-label={`${t.project.enlarge}: ${d.shotAlts[n]}`}>
+                {s.height > s.width
+                  ? <Image src={s} alt={d.shotAlts[n]} widths={[260, 500, 780]} sizes="250px" class="tall" loading={n < 2 ? 'eager' : 'lazy'} />
+                  : <Image src={s} alt={d.shotAlts[n]} widths={[600, 1000, s.width]} sizes="(max-width: 760px) 84vw, 720px" class="wide" loading={n < 1 ? 'eager' : 'lazy'} />}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <div class="prose block">
+      <section><h2>{t.project.problem}</h2><p>{d.problem}</p></section>
+      <section><h2>{t.project.solution}</h2><p>{d.solution}</p></section>
+    </div>
+
+    <section class="block">
+      <h2>{t.project.highlights}</h2>
+      <ul class="bullets">{d.highlights.map((h) => <li>{h}</li>)}</ul>
+    </section>
+
+    {d.flow.length > 0 && (
+      <section class="block">
+        <h2>{t.project.flow}</h2>
+        <ol class="flow">{d.flow.map(([title, detail]) => <li><strong>{title}</strong><span>{detail}</span></li>)}</ol>
+      </section>
+    )}
+
+    <div class="pager">
+      <a class="text-link" href={projectPath(lang, prev.slug)}>← {t.project.prev}: {prev.data.title}</a>
+      <a class="text-link" href={projectPath(lang, next.slug)}>{t.project.next}: {next.data.title} →</a>
+    </div>
+  </article>
+</Base>

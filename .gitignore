@@ -22,3 +22,17 @@ Thumbs.db
 desktop.ini
 *.log
 *.swp
+
+
+# Kişisel fotoğraf ve türevleri — GitHub'a ASLA gitmez
+vesikalik*
+vesikalık*
+Vesikalik*
+**/vesikalik*
+**/vesikalık*
+src/assets/private/
+public/private/
+
+# Astro
+dist/
+.astro/

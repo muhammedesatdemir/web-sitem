@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { ui, paths } from '../i18n/ui';
+const t = ui.tr.notFound, e = ui.en.notFound;
+---
+<Base lang="tr" title={`${t.title} — Muhammed Esat Demir`} description={t.lede}>
+  <div class="wrap page-head section">
+    <h1>{t.title}</h1>
+    <p class="lede">{t.lede}</p>
+    <p class="lede" lang="en">{e.lede}</p>
+    <div class="actions block">
+      <a class="btn btn--primary" href={paths.home.tr}>{t.back}</a>
+      <a class="btn" href={paths.home.en} lang="en">{e.back}</a>
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,15 @@
+---
+import type { Entry } from '../data/content';
+import { projectPath, type Lang } from '../i18n/ui';
+
+interface Props { items: Entry[]; lang: Lang }
+const { items, lang } = Astro.props;
+---
+<ul class="rows">
+  {items.map((p) => (
+    <li class="row">
+      <h3><a href={projectPath(lang, p.slug)}>{p.data.title}</a></h3>
+      <p>{p.data.label}</p>
+    </li>
+  ))}
+</ul>
